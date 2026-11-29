@@ -1,0 +1,8 @@
+{
+  "local_start": "2026-11-02T01:33:46.775184+08:00",
+  "local_end": "2026-11-02T01:33:54.840229+08:00",
+  "returncode": 0,
+  "stderr": "close - IO is still pending on closed socket. read:1, write:1, io:000001FA686D1440\n",
+  "source": "collect-walk-crash-20261101.py (in-memory since 17:00 UTC, incident cap 12000)",
+  "executed_source_sha256": "d2e60e389ec38609a5c8496d02b82c920c5da6dea2882bd08e5d60dfe005f688"
+}

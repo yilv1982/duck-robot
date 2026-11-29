@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-02",
+  "files": [
+    {
+      "file": "test-readings-collection-20261102.json",
+      "original_sha256": "f68b1a64dc9f5b89d6875c3c0d27453ec0e6d65ce383df275ac864f3b04a187a",
+      "redacted_sha256": "510acbe5472ec42c411d534be5ff0463bd308dd99d7719b1d7bf69e672dfe8be",
+      "note": "仅网络名称和MAC脱敏；遥测、时间戳、boot ID与程序日志未改。原件留本机.git/private-test-readings-20261102。"
+    },
+    {
+      "file": "test-readings-incident-20261102.log",
+      "original_sha256": "613c2c893d6b55d950a38ab7859d730781f660a819ab9ceb4c02507a1e91356e",
+      "redacted_sha256": "7e663ebe803238528cc59a22c84abb65aa03dbe168c3632010b1fe46be2b7480",
+      "note": "仅网络名称和MAC脱敏；遥测、时间戳、boot ID与程序日志未改。原件留本机.git/private-test-readings-20261102。"
+    },
+    {
+      "file": "test-readings-current-kernel-20261102.log",
+      "original_sha256": "00c63d2c315b5a53d9c48312fb2e6b9eba90f19e4794832e6d10bb3274b69705",
+      "redacted_sha256": "2b5d0a59e9b783afe8b8677aa97f8974ca0b37724a6dfcae48c90b93eb529a3a",
+      "note": "仅网络名称和MAC脱敏；遥测、时间戳、boot ID与程序日志未改。原件留本机.git/private-test-readings-20261102。"
+    }
+  ]
+}

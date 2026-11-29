@@ -643,9 +643,9 @@ FF FF C8 11 00 CE FF B2 00 B5 00 C7 B0 7E B2 12 3A 73 80 80 5D
 ### 当日关键接口与限制
 
 - Manifest：`obs_len=61`、`action_len=14`、`control_hz=50`、`servos=hd1910`、`action_scale=1.0`、`normalization=embedded_in_onnx_once`。
-- Policy Home（弧度）及关节次序来自 `deployment-contract.json`，属于模型训练合同；不得覆盖本机 EEPROM 零点，也不能仅凭模型包推定当前机械姿势一致。
+- Policy Home（弧度）及关节次序来自 `deployment-contract.json`（官方模型包的部署合同，内含训练物理快照）；不得覆盖本机 EEPROM 零点，也不能仅凭模型包推定当前机械姿势一致。
 - 包声明腿/头额外滤波为直通 1.0；ONNX 没有把该过滤器嵌入图。运行端须读并落实完整合同，不能仅复制 `.onnx`。
-- 模型训练合同记录总质量 0.82 kg；与本项目 B 基线的原 Microduck 质量惯量沿用方式、场景和版本不同，部署前应确认本机机械结构是否对应模型。
+- 该包 `deployment-contract.json` 的 `model.total_mass_kg` 与 `training_physics.total_mass_kg` 均为 0.82 kg；`model.note` 明确“质量来自选定模型”，不是本机称重。官方训练来源为 `pollen-robotics/microduck_rl` 提交 `8d0db74916a4f833d1d9b95d6a1d7f4d13b9d5ec` / checkpoint 9599，目标固件 0.15.1；本机归档路径 `training/logs/b-feetech-walk-20261024/deployment-contract.json`（未跟踪旧目录，SHA-256 `8AC94B3903DC8AF0F75B41281FB245907C0CCCF85822530FF8848C8553391F1E`）。不能把 0.82 kg 当作本机实测质量；它与训练仓 `robot_walk.xml` 的 0.7372 kg 模型质量口径不同，部署或仿真对齐前应确认机械结构、称重和惯量。
 - 公开仓库的策略许可仅供个人非商业使用。不得把源仓其他部分默认为可复用或可商用。
 
 ### 当时后续条件（现状须重查）

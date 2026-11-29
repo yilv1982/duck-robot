@@ -1,0 +1,31 @@
+{
+  "recorded_local": "2026-11-02T01:40:48.089518+08:00",
+  "source": "用户本轮明确补充",
+  "statement": "第二段调高直流电源至7.7 V，限流4 A，未再出现主机主动断电，但IMU和部分舵机读取仍失败。",
+  "conditions": [
+    {
+      "segment": "此前基线",
+      "set_voltage_v": 7.4,
+      "current_limit_a": 3,
+      "source": "此前用户确认；不套用到调高后的第二段"
+    },
+    {
+      "segment": "本次用户所指第二段",
+      "set_voltage_v": 7.7,
+      "current_limit_a": 4,
+      "observed_automatic_poweroff": false,
+      "imu_and_some_servo_read_failures": true,
+      "source": "用户现场观察；无电源面板连续采样"
+    }
+  ],
+  "timing_boundary": "用户按段确认；没有电源调整准确时间、同步面板电压/电流、CC指示或失败原始帧，不能把单条日志与电源调整瞬间精确对齐。",
+  "read_only_followup": {
+    "source": "本轮SSH工具输出转录",
+    "local_time": "2026-11-02T01:39:31+08:00",
+    "board_time": "2026-11-01T17:39:32+00:00",
+    "uptime_minutes": 6,
+    "boot_id": "be81e8e6-cdbd-49f0-8500-337ff367f68d",
+    "reboot_since_0134_snapshot": false
+  },
+  "scope": "只读核对和记录用户反馈；没有调电源、改保护、重启服务或触发动作。"
+}

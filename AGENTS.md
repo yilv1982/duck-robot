@@ -8,6 +8,7 @@
 - **供电执行决定（2026-10-10）**：用户确认按 v2 单链路线继续，先按 HAT 测试单做基础检查，实测问题再决定调整；不把未证实的风险自动转成配电改造/新增采购。针序、极性和分阶段限流等基础安全检查仍保留，路线确认不等于实物验收。
 - **本项目记录不等于上游作者记录**：上游的到货、实测、整机运行及训练结果，不能写成本机已经完成。
 - **仿真显示边界（2026-10-21 用户确认）**：训练物理模型、任务与训练入口继续自建；显示层可按来源和许可复用上游精细网格、材质及挂接变换，保留来源说明和清单。显示资产不得参与碰撞或改变质量/惯量、关节与策略接口；不将外观复用写成已完成实物对齐，不修改只读参考库。
+- **机器人训练项目（2026-11-24 用户确认）**：[`duck-robot-training`](https://gitee.com/yilv1982/duck-robot-training)（本机同级目录 `../duck-robot-training`）是本项目的机器人训练项目，也是训练侧唯一现行仓库；训练代码、物理模型与参数、任务、回放、工作台、训练流程、环境登记、训练记录及产物均归其维护。主仓不再维护训练实现，训练任务进入该仓后按其 `AGENTS.md`、`docs/README.md` 和训练流程执行；模型与策略只用于仿真学习，不驱动实物。旧 `training/`、旧训练文档深链及主仓历史训练条目不作为现行训练入口。
 - 推荐阅读顺序：本文件 → [项目概览](README.md) → [里程碑](MILESTONES.md) → [进度与待办](PROGRESS.md) → [现行 BOM](BOM.md) → 本次涉及的专题文档、证据和原理图。
 - 文档冲突时按**实物版本、原始证据、验证条件及勘误记录**核对；不能仅凭文件名中的“现行”“定稿”或最后修改时间决定真伪。无法裁决则明确标记“待确认”，暂停依赖该结论的接线/上电操作。
 
@@ -16,7 +17,7 @@
 | 目录 | 用途与使用边界 |
 |---|---|
 | 仓库根目录 | 本项目规则、总览、当前采购清单和进度入口。 |
-| [`docs/`](docs/README.md) | 本项目方案、测试操作单、训练存档与技术文档；入口见 docs 索引。 |
+| [`docs/`](docs/README.md) | 本项目方案、测试操作单、图纸/照片索引与技术文档；入口见 docs 索引。 |
 | [`references/`](references/README.md) | 三个上游参考库的统一入口；子库只读，移动目录不授权修改其内部内容。 |
 | [`docs/references/`](docs/references/) | 调研记录和证据；按纯中文主题名建专题（不加日期），入口为 `research.md`；分类索引见 [README](docs/references/README.md)，旧目录名见[对照表](docs/references/目录改名对照.md)。 |
 | [`docs/archive/`](docs/archive/README.md) | 已移出入口的历史事件与过期指南；归档不删除原始证据。 |
@@ -28,8 +29,8 @@
 | [`hardware/banana_pcb/`](hardware/banana_pcb/README.md) | 本项目取电板工作副本、KiCad 工程和生产文件；来源见 `SOURCE.md` 与 `source-manifest.json`。 |
 | [`hardware/custom_hat/`](hardware/custom_hat/README.md) | 自主HAT工作目录；现行主工程原生连通/一致性检查通过，仍有电气设计、制造条件与首板验收待完成；旧生产文件停用，最新源版本、问题矩阵和副本检查流程见目录入口。 |
 | [`flash/`](flash/README.md) | 本项目 IMU 固件、烧录脚本、HEX 校验及验收工具。 |
-| [`duck-robot-training`](https://gitee.com/yilv1982/duck-robot-training) | **训练工程与资料已拆分（2026-11-10）**：训练代码、物理参数、任务、回放、训练流程/环境登记文档与产物归档在同级独立仓库；本仓不再保留 `training/`。训练仍只做仿真学习，不驱动实物。 |
-| [`scripts/`](scripts/README.md) | 本项目辅助脚本：图片标注、诊断、训练启动等；复用前核对路径和环境。 |
+| [`duck-robot-training`](https://gitee.com/yilv1982/duck-robot-training)（本机同级目录 `../duck-robot-training`） | **本项目机器人训练项目（2026-11-10 拆分，2026-11-24 明确）**：独立仓库，维护训练代码、物理参数、任务、回放、工作台、六步训练流程/环境登记、训练记录及产物；规则以该仓 `AGENTS.md` 为准。本仓不再跟踪或维护 `training/`；若本机仍有未跟踪的 `training/`（2026-11-24 测得约 11.9 GB），仅为旧运行产物/缓存，不得作为现行训练源码或流程入口，提交时不得纳入暂存。训练只做仿真学习，不驱动实物。 |
+| [`scripts/`](scripts/README.md) | 本项目辅助脚本：图片标注、诊断、历史训练脚本等；复用前核对路径和环境。 |
 | [`software/`](software/README.md) | 本机运行软件适配、补丁与部署索引；补丁目录不等于完整源码。 |
 | [`tools/`](tools/README.md) | 采购、烧录依赖与开发辅助；运行软件已迁 `software/`。 |
 | [`tools/jlc-order/`](tools/jlc-order/README.md) | 嘉立创 API 下单/查询工具、测试与示例配置；真实配置和调用台账不提交。 |
@@ -54,8 +55,7 @@
 | [README.md](README.md) | 项目总览、当前路线及参考库关系。 |
 | [PROGRESS.md](PROGRESS.md) | 本机进展、已到货/在途、未解决事项与后续步骤。 |
 | [BOM.md](BOM.md) | C 线物料、数量、状态及采购缺口。 |
-| [MILESTONES.md](MILESTONES.md) | 7 个里程碑、验收标准、当前状态与依赖顺序；完成需用户确认。 |
-| [real2sim2real 工具链计划](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/real2sim2real-toolchain-plan.md) | 自建工具链总体规划：real2sim 参数管线、训练管线、sim2real 部署与回灌闭环、分阶段计划（2026-10-22 立项，计划非完成记录）；已随训练拆分迁入训练仓。 |
+| [MILESTONES.md](MILESTONES.md) | 8 个里程碑、验收标准、当前状态与依赖顺序；完成需用户确认。 |
 | [简单 Spec 开发流程](docs/spec-process.md) | 功能开发五阶段（需求确认 → 文档确认 → 修改方案 → 编码 → 提交）与 spec 落盘模板（2026-10-23 立项）。 |
 | [供电架构 v2](docs/power-architecture-v2.md) | 当前供电架构讨论基线，**不代表 HAT V1.2 或整机带载已验证**；须结合下面的复核记录。 |
 | [供电与 HAT 实物复核](docs/references/供电与扩展板实物复核/research.md) | 电流预算、分支前提、两口/八焊盘识别、LDO 标注及尚未验证的风险。 |
@@ -77,6 +77,21 @@
 | [IMU 烧录入口](flash/README.md) | 固件包、DAPLink/STLink 操作与 imu200 验收。 |
 | [PCB 下单工具](tools/jlc-order/README.md) | API 使用、安全机制、参数模板和测试。 |
 
+### 机器人训练项目（duck-robot-training）
+
+以下入口属于训练仓；本机优先读同级工作副本 `../duck-robot-training`，网页版使用下方 gitee 链接。主仓只维护稳定入口和边界，不复制训练命令、参数或流程。原 real2sim2real 工具链计划、A/B 训练说明与旧训练 spec/调研正文已随训练仓 2026-11-11 精简移除，仅保留在其 Git 历史，不再列为现行入口。
+
+| 入口 | 简要说明 |
+|---|---|
+| [训练项目总览](https://gitee.com/yilv1982/duck-robot-training/blob/main/README.md) | 训练仓定位、范围与总入口；先读此页再进子文档。 |
+| [训练项目规则](https://gitee.com/yilv1982/duck-robot-training/blob/main/AGENTS.md) | 训练仓的授权、文档、证据、平台与提交规则；训练任务以该仓规则为准。 |
+| [训练文档导航](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/README.md) | 训练文档职责、模块 spec 与操作/来源文档索引。 |
+| [六步训练流程](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/训练流程.md) | ①策略需求 → ②任务定义 → ③训练环境组装 → ④训练方案 → ⑤执行训练 → ⑥策略交付；新训、续训、调参、对照及含 PPO 更新的短跑均适用。 |
+| [训练进度](https://gitee.com/yilv1982/duck-robot-training/blob/main/PROGRESS.md) | 训练侧当前能力、未决事项与最近运行；运行细节仍以本地记录和原始数据为准。 |
+| [训练代码与工作台](https://gitee.com/yilv1982/duck-robot-training/blob/main/training/README.md) / [工作台说明](https://gitee.com/yilv1982/duck-robot-training/blob/main/training/dashboard/README.md) | 依赖、目录、CLI 与工作台启动/操作；本机环境按跨环境文档登记。 |
+| [核心训练设计](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/modules/training/spec.md) / [经验沉淀](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/modules/workflow/spec.md) | 当前任务/接口、动作与奖励、能力边界，以及下一轮如何复用经验。 |
+| [跨环境训练](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/跨环境训练.md) | 环境登记、换机与产物存取；不在主仓复制本机路径。 |
+
 ### 上游技术参考与历史存档
 
 | 入口 | 简要说明 |
@@ -86,8 +101,7 @@
 | [C 线舵机调试器](references/microduck-community-kit/software/hls_servo_debugger/README.md) | 舵机扫描、参数配置与点检参考。 |
 | [HD-1910 厂商资料](references/microduck-replica/tools/FeeTech_HD1910M_Servo/README.md) | C001 规格书、接口、电流及通信资料；核对手中型号/批次后使用。 |
 | [B 线电控采购](references/microduck-replica/docs/电控采购清单.md) / [不打 HAT 方案](references/microduck-replica/docs/不打HAT.md) | 选型和替代接法参考，不是本机物料状态。 |
-| [A 线阶段基线](docs/route-a-baseline-20260928.md) / [A 线 BOM](docs/bom-route-a-20260928.md) | 已存档的 XL330 路线，仅回退时使用。 |
-| [A 训练](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/a-training.md) / [A 验收数据](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/a-training-validation.json) / [B 训练](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/b-training.md) | 历史训练环境、结果和复现条件；已迁入训练仓，不等于当前机器已部署。 |
+| [A 线阶段基线](docs/route-a-baseline-20260928.md) / [A 线 BOM](docs/bom-route-a-20260928.md) | 已存档的 XL330 路线，仅回退时使用；A/B 训练说明与验收数据已随训练仓精简移除，仅存其 Git 历史，不作为现行入口。 |
 | [供电 v1](docs/power-architecture-v1.md) | 已被取代的历史方案，不得继续作为接线操作依据。 |
 
 ## 四、强制协作规则
@@ -168,12 +182,12 @@
 - **借用参数必须标来源与适用边界**（如"v1 复刻固件槽宽 300µs"不等于出厂固件参数）。
 - 用户抽查"这是实测还是假说"时，须显式回答该结论的等级与依据。
 
-### 10. 所有训练必须走训练流程（2026-11-09 用户指示）
+### 10. 所有训练必须走训练流程（2026-11-09 用户指示；2026-11-24 对齐训练项目）
 
-- **所有训练均须纳入[已确认的训练流程](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/specs/20261105-自主训练平台/spec.md)**：①策略需求 → ②任务定义与验收标准 → ③训练环境组装 → ④训练方案 → ⑤执行训练 → ⑥独立评估与回放 → ⑦策略交付；涉及实物时扩展⑧部署验证 → ⑨数据回灌。新训、续训、重训、调参、对照实验及包含训练更新的短跑/测速均适用，不因规模小、使用临时脚本或更换计算节点而绕过流程。
-- 启动前须明确所属任务、当前步骤、已验证输入、训练配置与预算、预期产物和验收标准，并落盘到对应任务记录。已有确认及仍有效的验证结果直接复用；续训或调参从受影响的步骤继续，输入变化时重新验证受影响的下游结果，不重复索要已获授权。
-- 每一步按“输入验证 → 执行 → 输出验证”推进，开始与完成时按流程说明步骤编号、名称、作用、产物及验证结果；必需项未通过或待确认时，不跳步启动依赖训练，也不宣称该步骤完成。训练结束不等于行为验收通过。
-- 训练流程与第8条的功能开发 Spec 流程分别适用，不相互替代；训练中的代码修改仍遵守开发规则。训练配置、日志、检查点、评估结果及失败原因须可追溯，并同步相关训练入口和进度记录。
+- **所有训练均在机器人训练项目 [`duck-robot-training`](https://gitee.com/yilv1982/duck-robot-training) 内执行，并纳入其[六步训练流程](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/训练流程.md)**：①策略需求 → ②任务定义 → ③训练环境组装 → ④训练方案 → ⑤执行训练 → ⑥策略交付。新训、续训、重训、调参、对照实验及包含训练更新的短跑/测速均适用，不因规模小、使用临时脚本或更换计算节点而绕过流程。原七步枚举已由训练仓现行六步替代。
+- 启动前须明确所属任务、当前步骤、已验证输入、训练配置与预算、预期产物和验收标准，并落盘到训练仓对应运行记录。已有确认及仍有效的验证结果直接复用；续训或调参从受影响的步骤继续，输入变化时重新验证受影响的下游结果，不重复索要已获授权。
+- 每一步按“输入验证 → 执行 → 输出验证”推进，开始与完成时按流程说明步骤编号、名称、作用、产物及验证结果；必需项未通过或待确认时，不跳步启动依赖训练，也不宣称该步骤完成。训练结束、奖励上升或 checkpoint 存在不等于行为验收通过。
+- 训练只做仿真学习，不驱动实物；涉及实物部署验证或数据回灌时，按主仓硬件/部署规则另行确认，不把训练产物直接当作上机许可。训练中的代码修改同时遵守训练仓 `AGENTS.md`；训练配置、日志、检查点、评估结果及失败原因须可追溯，并同步训练仓入口和进度记录。
 
 ## 五、Windows 与安全边界
 

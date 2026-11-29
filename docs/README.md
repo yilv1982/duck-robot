@@ -1,6 +1,6 @@
 # docs 目录索引
 
-本目录放本项目自己的方案、测试单、训练存档、图纸/照片索引和调研证据；上游只读资料在 [references](../references/README.md)，本机调研在 [docs/references](references/README.md)。
+本目录放本项目自己的方案、测试单、图纸/照片索引和调研证据；训练实现、流程与记录在独立项目 [duck-robot-training](https://gitee.com/yilv1982/duck-robot-training)，上游只读资料在 [references](../references/README.md)，本机调研在 [docs/references](references/README.md)。
 
 ## 阅读顺序
 
@@ -19,10 +19,10 @@
 
 ## 根级文档
 
-- 流程与计划：[硬件模块研发流程](hardware-module-development-workflow.md)、[PCB 全流程运行手册](pcb-production-runbook.md)、[Spec 流程](spec-process.md)、[real2sim2real 工具链计划](real2sim2real-toolchain-plan.md)
+- 流程与计划：[硬件模块研发流程](hardware-module-development-workflow.md)、[PCB 全流程运行手册](pcb-production-runbook.md)、[Spec 流程](spec-process.md)
 - 供电：[v2 架构](power-architecture-v2.md)（讨论基线）、[v1](power-architecture-v1.md)（历史）、[过流保护](overcurrent-protection.md)
 - 测试单：[HAT V1.2](hat-v1.2-test.md)（历史版）、[IMU 台架](imu-gd32-bench-test.md)（历史版）、[降压模块](buck-module-test.md)
-- 训练：[A 线](a-training.md)、[B 线](b-training.md)、[A 线验收数据](a-training-validation.json)
+- 训练：训练代码、物理模型/任务、回放、工作台、六步流程与记录在独立项目 [duck-robot-training](https://gitee.com/yilv1982/duck-robot-training)；本仓 `training/`、A/B 训练说明与验收数据不再作为现行入口。
 - 工具/映射：[台架工具](bench-tools.md)、[舵机 ID 映射](servo-id-mapping.md)
 - 回退：[A 线基线](route-a-baseline-20260928.md)、[A 线 BOM](bom-route-a-20260928.md)
 

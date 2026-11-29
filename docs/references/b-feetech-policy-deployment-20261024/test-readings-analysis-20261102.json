@@ -1,0 +1,160 @@
+{
+  "clock_note": "Labels are board timestamps converted to UTC+8; reboot clock resets/NTP corrections mean exact cross-boot wall ordering is not guaranteed. File append order preserved.",
+  "events": [
+    {
+      "source_line": 20,
+      "board_timestamp": "2026-11-01T17:19:07.413000+00:00",
+      "beijing_clock_label": "2026-11-02T01:19:07.413000+08:00",
+      "line": "2026-11-01T17:19:07.413+00:00 [命令] ← 开始走 成功 · 10 ms · enabled — driving · 步骤：robot.enable · 原文：{\"accepted\": true, \"reason\": \"enabled — driving\"}"
+    },
+    {
+      "source_line": 36,
+      "board_timestamp": "2026-11-01T17:21:01.334000+00:00",
+      "beijing_clock_label": "2026-11-02T01:21:01.334000+08:00",
+      "line": "2026-11-01T17:21:01.334+00:00 [电池] 电量估算起步：卸力时 7.40 V → 约 28% · 建议：查表估的，误差约 ±15%；读数校准 +0.00 V · 现场：{\"mode\": \"calm\", \"pct\": 28, \"cls\": \"rest\", \"source\": \"robotd\", \"basis_v\": 7.4, \"cal\": 0.0, \"calm_points\": 1, \"samples\": 30}"
+    },
+    {
+      "source_line": 47,
+      "board_timestamp": "2026-11-01T17:21:20.457000+00:00",
+      "beijing_clock_label": "2026-11-02T01:21:20.457000+08:00",
+      "line": "2026-11-01T17:21:20.457+00:00 [命令] ← 开始走 成功 · 11 ms · enabled — driving · 步骤：robot.enable · 原文：{\"accepted\": true, \"reason\": \"enabled — driving\"}"
+    },
+    {
+      "source_line": 51,
+      "board_timestamp": "2026-11-01T17:21:40.498000+00:00",
+      "beijing_clock_label": "2026-11-02T01:21:40.498000+08:00",
+      "line": "2026-11-01T17:21:40.498+00:00 [电池][警告] 电压读数一下子掉了 1 V 以上 · 原文：这一秒 6.30 V，最近一分钟中位 7.39 V；15 颗：[6.3, 6.2, 6.2, 6.1, 6.2, 6.3, 6.6, 6.8, 7.0, 6.7, 6.3, 6.3, 6.3, 6.2, 6.2] · 建议：一两秒的话不影响电量估算；经常出现要查电池接头和总线（看 15 颗原值分得清是真掉电还是读坏了） · 现场：{\"cls\": \"light\", \"source\": \"robotd\"}"
+    },
+    {
+      "source_line": 52,
+      "board_timestamp": "2026-11-01T17:22:01.608000+00:00",
+      "beijing_clock_label": "2026-11-02T01:22:01.608000+08:00",
+      "line": "2026-11-01T17:22:01.608+00:00 [电池][警告] 电量到提醒线 30%：现在约 28% · 建议：准备充电；卸力时 7.40 V · 现场：{\"mode\": \"calm\", \"pct\": 28, \"cls\": \"light\", \"source\": \"robotd\", \"basis_v\": 7.4, \"cal\": 0.0, \"calm_points\": 10, \"samples\": 71}"
+    },
+    {
+      "source_line": 56,
+      "board_timestamp": "2026-11-01T17:22:20.971000+00:00",
+      "beijing_clock_label": "2026-11-02T01:22:20.971000+08:00",
+      "line": "2026-11-01T17:22:20.971+00:00 [命令] ← 停下（站好） 成功 · 7 ms · disabled — returning to the home pose · 步骤：robot.enable · 原文：{\"accepted\": true, \"reason\": \"disabled — returning to the home pose\"}"
+    },
+    {
+      "source_line": 62,
+      "board_timestamp": "2026-11-01T17:23:40.613000+00:00",
+      "beijing_clock_label": "2026-11-02T01:23:40.613000+08:00",
+      "line": "2026-11-01T17:23:40.613+00:00 [命令] ← 躺姿起身 成功 · 9 ms · 步骤：robot.recover · 原文：{\"accepted\": true, \"request_id\": 9548467}"
+    },
+    {
+      "source_line": 64,
+      "board_timestamp": "2026-11-01T17:23:40.733000+00:00",
+      "beijing_clock_label": "2026-11-02T01:23:40.733000+08:00",
+      "line": "2026-11-01T17:23:40.733+00:00 [命令][错误] ← 恢复心跳 没成功：主程序没接受：恢复已结束；旧心跳不能重新启动 · 7 ms · 卡在：robot.recover · 原文：{\"accepted\": false, \"reason\": \"恢复已结束；旧心跳不能重新启动\"} · 建议：主程序没接受：恢复已结束；旧心跳不能重新启动"
+    },
+    {
+      "source_line": 93,
+      "board_timestamp": "2026-11-01T17:24:03.509000+00:00",
+      "beijing_clock_label": "2026-11-02T01:24:03.509000+08:00",
+      "line": "2026-11-01T17:24:03.509+00:00 [命令] ← 开始走 成功 · 7 ms · enabled — driving · 步骤：robot.enable · 原文：{\"accepted\": true, \"reason\": \"enabled — driving\"}"
+    },
+    {
+      "source_line": 160,
+      "board_timestamp": "2026-11-01T17:26:01.511000+00:00",
+      "beijing_clock_label": "2026-11-02T01:26:01.511000+08:00",
+      "line": "2026-11-01T17:26:01.511+00:00 [命令] ← 开始走 成功 · 9 ms · enabled — driving · 步骤：robot.enable · 原文：{\"accepted\": true, \"reason\": \"enabled — driving\"}"
+    },
+    {
+      "source_line": 167,
+      "board_timestamp": "2026-11-01T17:27:21.458000+00:00",
+      "beijing_clock_label": "2026-11-02T01:27:21.458000+08:00",
+      "line": "2026-11-01T17:27:21.458+00:00 [电池] 电量估算起步：走路中 7.12 V（负载电压，偏低） → 约 9% · 建议：查表估的，误差约 ±15%；读数校准 +0.00 V · 现场：{\"mode\": \"load_rough\", \"pct\": 9, \"cls\": \"heavy\", \"source\": \"robotd\", \"basis_v\": 7.122, \"cal\": 0.0, \"calm_points\": 0, \"samples\": 30}"
+    },
+    {
+      "source_line": 168,
+      "board_timestamp": "2026-11-01T17:28:09.691000+00:00",
+      "beijing_clock_label": "2026-11-02T01:28:09.691000+08:00",
+      "line": "2026-11-01T17:28:09.691+00:00 [电池][错误] 电压很低：最近 30 秒都在 6.9 V 以下（最低 6.28 V） · 建议：先停下、坐下，准备充电；只警告：没电时鸭子不会自己停，用完关电源、拔电池（挂着卸力也在耗电） · 现场：{\"mode\": \"load_rough\", \"pct\": 2, \"cls\": \"heavy\", \"source\": \"robotd\", \"basis_v\": 6.5, \"cal\": 0.0, \"calm_points\": 0, \"samples\": 63}"
+    }
+  ],
+  "spike": {
+    "reference_one_minute_median_v": 7.39,
+    "reported_one_second_v": 6.3,
+    "servo_volts": [
+      6.3,
+      6.2,
+      6.2,
+      6.1,
+      6.2,
+      6.3,
+      6.6,
+      6.8,
+      7.0,
+      6.7,
+      6.3,
+      6.3,
+      6.3,
+      6.2,
+      6.2
+    ],
+    "min_v": 6.1,
+    "max_v": 7.0,
+    "median_v": 6.3,
+    "count": 15
+  },
+  "later_low_voltage": {
+    "logged_clock": "2026-11-02T01:28:09.691+08:00",
+    "software_window_s": 30,
+    "threshold_v": 6.9,
+    "minimum_aggregate_v": 6.28
+  },
+  "current_snapshot": {
+    "beijing_time": "2026-11-02T01:34:13.043266+08:00",
+    "policy_enabled": false,
+    "torque_enabled": false,
+    "torque_state_confirmed": false,
+    "voltage_ema_v": 7.423078089161469,
+    "servo_volts_min": 7.300000000000001,
+    "servo_volts_max": 7.5,
+    "current_available": false,
+    "current_ma_null_count": 15,
+    "current_raw_min": 2,
+    "current_raw_max": 6,
+    "cpu_temp_c": 64.444,
+    "motor_max_c": 45.0,
+    "imu_ready": true,
+    "all_joints_fresh": true,
+    "control_hz": 50.0444511987663,
+    "read_total": 2935,
+    "failed_reads": 1,
+    "last_failure": {
+      "elapsed_us": 23873,
+      "error": "bus transaction failed: Feetech Sync Read timeout; missing IDs [12, 13, 14]",
+      "missing_ids": [
+        12,
+        13,
+        14
+      ],
+      "read": 36
+    }
+  },
+  "protected_file_comparison": {
+    "baseline_time": "2026-11-01T17:11:10.550938+00:00",
+    "count": 41,
+    "changed": [],
+    "program_changes": []
+  },
+  "recent_boot_entries": [
+    " -4 9347aa9cd72840b7a6222580c1e92eb7 Sun 2026-11-01 15:55:10 UTC Sun 2026-11-01 17:19:05 UTC",
+    " -3 327e05b9bd6a41999ae99f5e68e98222 Sun 2026-11-01 17:19:05 UTC Sun 2026-11-01 17:23:40 UTC",
+    " -2 a70a0f93d332406aa75bad464ee4af40 Sun 2026-11-01 17:23:40 UTC Sun 2026-11-01 17:23:49 UTC",
+    " -1 b2c690a6c1444955b6cf9c0129d5f11d Sun 2026-11-01 17:25:33 UTC Sun 2026-11-01 17:27:21 UTC",
+    "  0 be81e8e6cdbd49f08500337ff367f68d Sun 2026-11-01 17:27:51 UTC Sun 2026-11-01 17:33:47 UTC"
+  ],
+  "unavailable": "Previous four boot system/robotd journals unavailable; no calibrated current or power supply total current/CC data; no raw per-frame telemetry during the reported test.",
+  "user_supply_followup": {
+    "source_file": "test-readings-supply-update-20261102.json",
+    "second_segment_set_voltage_v": 7.7,
+    "second_segment_current_limit_a": 4,
+    "poweroff_absent_user_report": true,
+    "read_failures_persist_user_report": true,
+    "not_a_synchronized_scope_or_current_measurement": true
+  }
+}

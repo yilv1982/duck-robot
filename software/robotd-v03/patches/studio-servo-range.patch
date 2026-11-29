@@ -1,0 +1,104 @@
+--- a/web/servo.js
++++ b/web/servo.js
+@@ -255,6 +255,93 @@
+     ${main}
+   </div>`;
+ }
++
++const RANGE_KEY = 'studio.manualServoRange.v1';
++
++function HandRange({ sv }) {
++  const [ranges, setRanges] = useState(() => {
++    try { return JSON.parse(sessionStorage.getItem(RANGE_KEY)) || {}; }
++    catch { return {}; }
++  });
++  const [recording, setRecording] = useState(false);
++  const [expanded, setExpanded] = useState(false);
++  const rows = sv?.rows || [];
++  const live = sv?.state === 'open' && !sv.sim && !sv.diagnostic;
++  const measurable = (row) => row.fresh && row.torque === 0 && Number.isFinite(row.deg);
++  const available = live && rows.some(measurable);
++  const hasData = Object.keys(ranges).length > 0;
++
++  useEffect(() => {
++    try { sessionStorage.setItem(RANGE_KEY, JSON.stringify(ranges)); } catch {}
++  }, [ranges]);
++
++  useEffect(() => {
++    if (!recording) return;
++    if (!live) {
++      setRecording(false);
++      return;
++    }
++    setRanges((previous) => {
++      let next = previous;
++      for (const row of sv.rows || []) {
++        if (!measurable(row)) continue;
++        const old = previous[row.id];
++        if (old && row.deg >= old.min && row.deg <= old.max) continue;
++        if (next === previous) next = { ...previous };
++        next[row.id] = {
++          name: row.cn,
++          min: old ? Math.min(old.min, row.deg) : row.deg,
++          max: old ? Math.max(old.max, row.deg) : row.deg,
++        };
++      }
++      return next;
++    });
++  }, [sv, recording, live]);
++
++  function exportRanges() {
++    const lines = ['ID,关节,最小角度(°),最大角度(°)'];
++    for (const [id, range] of Object.entries(ranges)) {
++      lines.push([id, range.name, range.min, range.max].join(','));
++    }
++    const url = URL.createObjectURL(new Blob(['\uFEFF', lines.join('\r\n')], { type: 'text/csv;charset=utf-8' }));
++    const a = document.createElement('a');
++    a.href = url;
++    a.download = '舵机手动行程.csv';
++    a.click();
++    setTimeout(() => URL.revokeObjectURL(url), 1000);
++  }
++
++  function start() {
++    setExpanded(true);
++    setRecording(true);
++  }
++  const angle = (value) => Number.isFinite(value) ? value.toFixed(1) + '°' : '—';
++  return html`<section class="board sv-card">
++    <h2>手动测行程</h2>
++    <p class="sv-small">${recording
++      ? '记录中 · 手动转动已松开的关节，在两端各停一下。'
++      : '托稳机身，在关节显示「松」时用手缓慢转动，只测能顺畅活动的范围。'}</p>
++    <div class="sv-ctrl">
++      ${recording
++        ? html`<button class="btn-dark" onClick=${() => setRecording(false)}>停止记录</button>`
++        : html`<button class="btn-dark" disabled=${!available} onClick=${start}>${hasData ? '继续记录' : '开始记录'}</button>`}
++      ${hasData && !recording ? html`<button class="btn-light" onClick=${() => setExpanded(!expanded)}>${expanded ? '收起结果' : '查看结果'}</button>
++        <button class="btn-light" onClick=${exportRanges}>导出 CSV</button>
++        <button class="btn-light" onClick=${() => { if (window.confirm('清空这次测得的关节范围？')) setRanges({}); }}>清空记录</button>` : null}
++    </div>
++    ${!available ? html`<p class="sv-small" role="status">等待已卸力舵机的实时反馈</p>` : null}
++    ${expanded && (recording || hasData) ? html`<div class="sv-table-box"><table class="sv-table num">
++      <thead><tr><th>关节</th><th class="r">当前</th><th class="r">最小</th><th class="r">最大</th></tr></thead>
++      <tbody>${IDS.map((id) => {
++        const r = rows.find((row) => row.id === id);
++        const range = ranges[id];
++        return html`<tr key=${id}><td>${id} · ${r?.cn || range?.name || NAME_OF[id]}</td>
++          <td class="r">${angle(live && r?.fresh ? r.deg : null)}</td><td class="r">${angle(range?.min)}</td><td class="r">${angle(range?.max)}</td></tr>`;
++      })}</tbody>
++    </table></div>` : null}
++  </section>`;
++}
++
+ 
+ function CalibCard({ open, op, selected, onSelect, rows }) {
+   const [ids, setIds] = useState('20-24,30-34,10-14');
+@@ -544,6 +631,7 @@
+         ${pose === 'zero' ? html`<${Why} />` : null}
+       </div>
+       <div class="sv-right">
++        <${HandRange} sv=${sv} />
+         <${CalibCard} open=${open} op=${op} selected=${selected} onSelect=${onSelect} rows=${sv?.rows} />
+         <${ServoList} key=${'list' + syncKey} sv=${sv || { rows: [] }} open=${open} selected=${selected} onSelect=${onSelect} op=${op} follow=${follow} setHint=${setHint} />
+       </div>

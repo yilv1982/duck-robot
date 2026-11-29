@@ -1,0 +1,42 @@
+{
+  "date_local": "2026-11-03",
+  "timezone": "Asia/Shanghai",
+  "evidence_type": "用户现场测量转述；助手未接仪器或机器人",
+  "condition": {
+    "controller_connected": false,
+    "servo_state": "按上文继续卸力复测理解，本条未另重述",
+    "reported_supply_current_a": 0.33,
+    "current_provenance": "用户同日随后明确补充：第三次测量电流也是 0.33。",
+    "voltage_reference": "沿用此前确认的各插座当地 V+ 对当地 GND",
+    "supply_settings_from_session": {"voltage_v": 7.4, "current_limit_a": 5.0}
+  },
+  "readings": [
+    {"location_user_label": "入口电源", "voltage_v": 7.37},
+    {"location_user_label": "3P 口", "voltage_v": 7.34},
+    {"location_user_label": "头部舵机", "voltage_v": 7.31},
+    {"location_user_label": "颈部", "voltage_v": 7.20},
+    {"location_user_label": "脚踝", "voltage_v": 7.17}
+  ],
+  "arithmetic_differences_v": {
+    "entry_minus_hat_3p": 0.03,
+    "hat_3p_minus_head": 0.03,
+    "head_minus_neck": 0.11,
+    "neck_minus_ankle": 0.03,
+    "entry_minus_ankle": 0.20,
+    "hat_3p_minus_ankle": 0.17
+  },
+  "comparison": {
+    "first_no_controller": "unloaded-voltage-20261103.json",
+    "with_controller": "controller-load-voltage-20261103.json",
+    "entry_minus_ankle_in_order_v": [0.23, 0.24, 0.20],
+    "head_minus_neck_in_order_v": [0.11, 0.10, 0.11],
+    "current_in_order_a": [0.33, 0.59, 0.33]
+  },
+  "limitations": [
+    "本次电流 0.33 A 已由用户单独确认；属于供电总读数，仍不是各段线电流。",
+    "三次为顺序测量，缺同步采样、仪表精度与逐段电流；不能由三组记录数量满足三点门槛就拟合阻值。",
+    "第一次无主控与本次无主控的头、颈、脚踝读数相同，但入口与 3P 读数不同；这不是独立证据证明接点电阻改变。",
+    "主控接入组相对两个无主控组的入口至脚踝差额增量分别 0.01/0.04 V，不能把某一差值当成稳定因果效应。",
+    "头颈测点间差 0.10～0.11 V 可供后续分段观察，尚未直接跨接该段全部接头测压降，不能判哪个接头异常。"
+  ]
+}

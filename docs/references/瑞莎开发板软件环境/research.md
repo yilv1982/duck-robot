@@ -1,6 +1,16 @@
 # Radxa Zero 3 机器人软件环境核查（2026-10-14）
 
+> **2026-11-27 网络地址更新**：[用户确认] Radxa 地址改为 `192.168.5.33`；本机 Windows 为 `192.168.5.10/24`。[本机实测] SSH 22 可登录 `radxa-zero3`，Studio `http://192.168.5.33:8000/` HTTP 200，`microduck-studio` 与 `robotd` 均 active；`wlan0` 为 DHCP 动态地址 `192.168.5.33/24`，不再是本文 2026-10-25 记录的静态 `192.168.1.35/24`。本机 SSH 别名已改到新地址；旧 `.35` 记录仅作历史，若地址再次变化以现场为准。
+
 ## 问题与范围
+
+**2026-11-29 Studio 手柄配对。** [实测] 内核识别 UART 蓝牙适配器 hci0，启动 bluetooth 服务后为 UP RUNNING。Studio 的特权助手调用 `/usr/local/bin/robotctl pad pair`，本机原缺 configd 单元及 `/run/configd.sock`。已从主控配套源码编译安装 ARM64 configd 并启用开机启动，套接字权限 root:radxa 0660，变更类调用沿用原特权助手。robotctl 报 API v42、configd 报 v43，现场 pad status 和 25 秒配对搜索均已收到结构化回复。随后 DualSense 配对成功。板上已有 padd 二进制，缺少服务单元和运行账户。安装后以独立账户 padd、主组 radxa 和附加组 input 运行，匹配本机主控套接字与输入设备权限。服务配置为随 robotd 启停。[实测] robotctl pad status 返回 driver=active，DualSense 为 paired、trusted、connected。padd 日志确认从 /dev/input/event5 读取手柄。此次未重启主控验证校准交接，未发送上力或动作指令。
+
+[实测] Radxa 重启后 bluetooth.service 未启动。已设为 enabled 并启动，hci0 恢复，DualSense 配对记录仍在，当时未连接。
+
+**2026-11-29 本地坐站策略上机前核对。** [实测] 经 SSH 读取 `radxa-zero3` 的 `robot.busStatus` 与 `robot.health`，Studio 返回 HTTP 200。该次采样中 IMU 就绪、关节反馈新鲜，控制循环约 50 Hz，`homed=false`，机身倾角约 93°，`active_model=null`。这些值仅描述采样时刻。
+
+板上已加载的 `Mjlab-SitStand-Flat-MicroDuck` 在其 `deployment-contract.json` 中声明 61 维输入、14 维输出。[静态核验] 训练仓交付的 HD1910 SitStand（运行 `02578f`）使用 63 维输入、14 维输出，姿态命令、过渡相位、分阶段参考姿态与残差控制均参与执行。该权重尚待主控适配和实机验收。本次仅读取设备状态与配置。
 
 板子重刷 rsdk-b1 镜像救活并配好网络/SSH 后，核查机器人软件环境（Python、串口、工具链、总线接口）是否满足 C 线（飞特 HD-1910 + HAT + robotd）部署需要。初次为远程只读检查；同日随后补装软件并启用 UART2 overlay，见下方处理表。2026-10-15 仅据同页记录勘误时序，未复测 Radxa。
 

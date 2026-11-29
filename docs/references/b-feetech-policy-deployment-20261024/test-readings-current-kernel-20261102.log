@@ -1,0 +1,790 @@
+2026-11-01T17:27:51.504237+0000 radxa-zero3 systemd-journald[294]: Failed to read journal file /var/log/journal/4072b9ac967843b6b876f4c9d26fa67b/user-1000.journal for rotation, trying to move it out of the way: Device or resource busy
+2026-11-01T17:27:51.584879+0000 radxa-zero3 kernel: zram: Added device: zram0
+2026-11-01T17:27:51.604798+0000 radxa-zero3 kernel: zram0: detected capacity change from 0 to 4016544
+2026-11-01T17:27:51.711731+0000 radxa-zero3 kernel: of_dma_request_slave_channel: dma-names property of node '/serial@fe650000' missing or empty
+2026-11-01T17:27:51.711871+0000 radxa-zero3 kernel: dw-apb-uart fe650000.serial: failed to request DMA, use interrupt mode
+2026-11-01T17:27:51.713040+0000 radxa-zero3 kernel: of_dma_request_slave_channel: dma-names property of node '/serial@fe660000' missing or empty
+2026-11-01T17:27:51.713175+0000 radxa-zero3 kernel: dw-apb-uart fe660000.serial: failed to request DMA, use interrupt mode
+2026-11-01T17:27:51.724107+0000 radxa-zero3 kernel: Adding 2008268k swap on /dev/zram0.  Priority:100 extents:1 across:2008268k SS
+2026-11-01T17:27:52.297085+0000 radxa-zero3 kernel: rockchip-pm-domain fdd90000.power-management:power-controller: Looking up gpu-supply from device tree
+2026-11-01T17:27:52.297448+0000 radxa-zero3 kernel: rockchip-pm-domain fdd90000.power-management:power-controller: Looking up gpu-supply property in node /power-management@fdd90000/power-controller failed
+2026-11-01T17:27:52.297636+0000 radxa-zero3 kernel: panfrost fde60000.gpu: clock rate = 594000000
+2026-11-01T17:27:52.298537+0000 radxa-zero3 kernel: panfrost fde60000.gpu: bus_clock rate = 500000000
+2026-11-01T17:27:52.299395+0000 radxa-zero3 kernel: panfrost fde60000.gpu: Looking up mali-supply from device tree
+2026-11-01T17:27:52.300214+0000 radxa-zero3 kernel: panfrost fde60000.gpu: mali-g52 id 0x7402 major 0x1 minor 0x0 status 0x0
+2026-11-01T17:27:52.301244+0000 radxa-zero3 kernel: panfrost fde60000.gpu: features: 00000000,00000cf7, issues: 00000000,00000400
+2026-11-01T17:27:52.302145+0000 radxa-zero3 kernel: panfrost fde60000.gpu: Features: L2:0x07110206 Shader:0x00000002 Tiler:0x00000209 Mem:0x1 MMU:0x00002823 AS:0xff JS:0x7
+2026-11-01T17:27:52.303054+0000 radxa-zero3 kernel: panfrost fde60000.gpu: shader_present=0x1 l2_present=0x1
+2026-11-01T17:27:52.324798+0000 radxa-zero3 kernel: [drm] Initialized panfrost 1.2.0 20180908 for fde60000.gpu on minor 1
+2026-11-01T17:27:52.420806+0000 radxa-zero3 kernel: aic8800_bsp: loading out-of-tree module taints kernel.
+2026-11-01T17:27:52.421144+0000 radxa-zero3 kernel: aicbsp_init
+2026-11-01T17:27:52.421239+0000 radxa-zero3 kernel: RELEASE_DATE:2024_1119_06da8476
+2026-11-01T17:27:52.421306+0000 radxa-zero3 kernel: aicbsp_resv_mem_init 
+2026-11-01T17:27:52.473119+0000 radxa-zero3 kernel: input: rockchip-hdmi rockchip-hdmi as /devices/platform/hdmi-sound/sound/card0/input4
+2026-11-01T17:27:52.492972+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_mod_init()
+2026-11-01T17:27:52.493346+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx v6.4.3.0 - - 241c091M (master)
+2026-11-01T17:27:52.493447+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        RELEASE_DATE:2024_1119_06da8476 
+2026-11-01T17:27:52.493515+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array Enter 
+2026-11-01T17:27:52.493578+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[0]:00000000ad69c24b 
+2026-11-01T17:27:52.493642+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[1]:0000000006025bf9 
+2026-11-01T17:27:52.493800+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[2]:00000000080989e6 
+2026-11-01T17:27:52.493866+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[3]:000000005ef89d9c 
+2026-11-01T17:27:52.493930+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[4]:00000000b5ce6df4 
+2026-11-01T17:27:52.493991+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[5]:0000000074c064ae 
+2026-11-01T17:27:52.494054+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[6]:00000000224b71a7 
+2026-11-01T17:27:52.494116+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[7]:00000000a266243a 
+2026-11-01T17:27:52.494179+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[8]:00000000dd17cc8a 
+2026-11-01T17:27:52.494240+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[9]:00000000965a9a45 
+2026-11-01T17:27:52.494302+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[10]:00000000dec3c4cd 
+2026-11-01T17:27:52.494364+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[11]:000000002a5e9754 
+2026-11-01T17:27:52.494473+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[12]:00000000649f7f16 
+2026-11-01T17:27:52.494539+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[13]:00000000790b3775 
+2026-11-01T17:27:52.494604+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[14]:00000000dcd5efca 
+2026-11-01T17:27:52.494667+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[15]:00000000402f3433 
+2026-11-01T17:27:52.494729+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[16]:00000000cc82b284 
+2026-11-01T17:27:52.494791+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[17]:0000000035a72971 
+2026-11-01T17:27:52.494854+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[18]:00000000e28902ea 
+2026-11-01T17:27:52.494916+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[19]:000000009090ab98 
+2026-11-01T17:27:52.494979+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[20]:00000000d71bddf5 
+2026-11-01T17:27:52.495083+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[21]:000000001b5dc18c 
+2026-11-01T17:27:52.495146+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[22]:00000000eb75673f 
+2026-11-01T17:27:52.495208+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[23]:0000000055154715 
+2026-11-01T17:27:52.495270+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[24]:00000000ce0553ea 
+2026-11-01T17:27:52.495333+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[25]:0000000079270a2a 
+2026-11-01T17:27:52.495394+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[26]:0000000063109334 
+2026-11-01T17:27:52.495456+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[27]:000000007f7aa247 
+2026-11-01T17:27:52.495520+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[28]:00000000266e1782 
+2026-11-01T17:27:52.495583+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[29]:00000000212c53b6 
+2026-11-01T17:27:52.495645+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[30]:00000000fb7095e0 
+2026-11-01T17:27:52.495757+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[31]:000000003f58015b 
+2026-11-01T17:27:52.495821+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[32]:00000000750c6c94 
+2026-11-01T17:27:52.495883+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[33]:0000000073efea1f 
+2026-11-01T17:27:52.495945+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[34]:000000006de841f3 
+2026-11-01T17:27:52.496007+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[35]:00000000538654c8 
+2026-11-01T17:27:52.496069+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[36]:00000000c96bb7a0 
+2026-11-01T17:27:52.496131+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[37]:00000000631e8e2f 
+2026-11-01T17:27:52.496193+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[38]:0000000022484502 
+2026-11-01T17:27:52.496254+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[39]:0000000072f8e97c 
+2026-11-01T17:27:52.496315+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array Exit 
+2026-11-01T17:27:52.496377+0000 radxa-zero3 kernel: aicbsp: aicbsp_set_subsys, subsys: AIC_WIFI, state to: 1
+2026-11-01T17:27:52.496479+0000 radxa-zero3 kernel: aicbsp: aicbsp_set_subsys, power state change to 1 dure to AIC_WIFI
+2026-11-01T17:27:52.496541+0000 radxa-zero3 kernel: aicbsp: aicbsp_platform_power_on
+2026-11-01T17:27:52.600784+0000 radxa-zero3 kernel: aicbsp: aicbsp_sdio_probe:1 vid:0xC8A1  did:0x0082
+2026-11-01T17:27:52.601041+0000 radxa-zero3 kernel: aicbsp: aicbsp_sdio_probe:2 vid:0xC8A1  did:0x0182
+2026-11-01T17:27:52.601121+0000 radxa-zero3 kernel: aicbsp: aicbsp_sdio_probe after replace:1
+2026-11-01T17:27:52.601184+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        aicwf_sdio_chipmatch USE AIC8800D80
+2026-11-01T17:27:52.601250+0000 radxa-zero3 kernel: aicbsp: aicbsp_get_feature, set FEATURE_SDIO_CLOCK 150 MHz
+2026-11-01T17:27:52.601312+0000 radxa-zero3 kernel: aicbsp: aicwf_sdio_reg_init
+2026-11-01T17:27:52.616775+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        aicbsp: aicbsp_driver_fw_init, chip rev: 7
+2026-11-01T17:27:52.617036+0000 radxa-zero3 kernel: rwnx_load_firmware :firmware path = /lib/firmware/aic8800_fw/SDIO/aic8800D80/fw_patch_table_8800d80_u02.bin  
+2026-11-01T17:27:52.617125+0000 radxa-zero3 kernel: file md5:2a860bc9f2ec72ed45ed20c464ec66ba
+2026-11-01T17:27:52.617192+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        aicbt_patch_info_unpack head_t->len:6 base_len:4 
+2026-11-01T17:27:52.617382+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        aicbt_patch_info_unpack memcpy_len:5 
+2026-11-01T17:27:52.617459+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        aicbt_patch_info_unpack adid_addrinf:1e77b8 addr_adid:201940 
+2026-11-01T17:27:52.617522+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        aicbt_patch_info_unpack id:0 addr:20b43c 
+2026-11-01T17:27:52.617586+0000 radxa-zero3 kernel: rwnx_plat_bin_fw_upload_android
+2026-11-01T17:27:52.617648+0000 radxa-zero3 kernel: rwnx_load_firmware :firmware path = /lib/firmware/aic8800_fw/SDIO/aic8800D80/fw_adid_8800d80_u02.bin  
+2026-11-01T17:27:52.620787+0000 radxa-zero3 kernel: file md5:f546881a81b960d89a672578eb45a809
+2026-11-01T17:27:52.621071+0000 radxa-zero3 kernel: rwnx_plat_bin_fw_upload_android
+2026-11-01T17:27:52.621157+0000 radxa-zero3 kernel: rwnx_load_firmware :firmware path = /lib/firmware/aic8800_fw/SDIO/aic8800D80/fw_patch_8800d80_u02.bin  
+2026-11-01T17:27:52.624987+0000 radxa-zero3 kernel: file md5:6ef0dc3eb798477555461169a77ed4f8
+2026-11-01T17:27:52.660981+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        aicbt_ext_patch_data_load ext_patch_file_name:fw_patch_8800d80_u02_ext0.bin ext_patch_id:0 ext_patch_addr:20b43c 
+2026-11-01T17:27:52.661226+0000 radxa-zero3 kernel: rwnx_plat_bin_fw_upload_android
+2026-11-01T17:27:52.661302+0000 radxa-zero3 kernel: rwnx_load_firmware :firmware path = /lib/firmware/aic8800_fw/SDIO/aic8800D80/fw_patch_8800d80_u02_ext0.bin  
+2026-11-01T17:27:52.664813+0000 radxa-zero3 kernel: file md5:2110a40c713998d743127d65239a71fe
+2026-11-01T17:27:52.692807+0000 radxa-zero3 kernel: aicbt_patch_table_load bt btmode[3]:5 
+2026-11-01T17:27:52.693050+0000 radxa-zero3 kernel: aicbt_patch_table_load bt uart_baud[3]:1500000 
+2026-11-01T17:27:52.693138+0000 radxa-zero3 kernel: aicbt_patch_table_load bt uart_flowctrl[3]:1 
+2026-11-01T17:27:52.693204+0000 radxa-zero3 kernel: aicbt_patch_table_load bt lpm_enable[3]:0 
+2026-11-01T17:27:52.693268+0000 radxa-zero3 kernel: aicbt_patch_table_load bt tx_pwr[3]:28463 
+2026-11-01T17:27:52.697008+0000 radxa-zero3 kernel: aicbsp: bt patch version: - Nov 18 2024 16:37:52 - git 1a301b6
+2026-11-01T17:27:52.697313+0000 radxa-zero3 kernel: rwnx_plat_bin_fw_upload_android
+2026-11-01T17:27:52.697395+0000 radxa-zero3 kernel: rwnx_load_firmware :firmware path = /lib/firmware/aic8800_fw/SDIO/aic8800D80/fmacfw_8800d80_u02.bin  
+2026-11-01T17:27:52.712855+0000 radxa-zero3 kernel: file md5:bfab40aa1988fa3f1e8af84c26423ab3
+2026-11-01T17:27:52.812844+0000 radxa-zero3 kernel: rd_version_val=06090101
+2026-11-01T17:27:52.832812+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        aicwf_sdio_probe:1
+2026-11-01T17:27:52.833045+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        Class=7
+2026-11-01T17:27:52.833113+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        sdio vendor ID: 0xc8a1
+2026-11-01T17:27:52.833175+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        sdio device ID: 0x0082
+2026-11-01T17:27:52.833236+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        Function#: 1
+2026-11-01T17:27:52.833297+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        aicwf_sdio_chipmatch USE AIC8800D80
+2026-11-01T17:27:52.833358+0000 radxa-zero3 kernel: aicbsp: aicbsp_get_feature, set FEATURE_SDIO_CLOCK 150 MHz
+2026-11-01T17:27:52.833419+0000 radxa-zero3 kernel: aicsdio: aicwf_sdio_reg_init
+2026-11-01T17:27:52.840789+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio ready
+2026-11-01T17:27:52.841036+0000 radxa-zero3 kernel: aicwf_prealloc_init enter
+2026-11-01T17:27:52.841125+0000 radxa-zero3 kernel: pre alloc rxbuff list len: 30
+2026-11-01T17:27:52.841298+0000 radxa-zero3 kernel: aicbsp: aicbsp_resv_mem_alloc_skb, alloc resv_mem_txdata succuss, id: 0, size: 98304
+2026-11-01T17:27:52.841363+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_bustx_thread the policy of current thread is:1
+2026-11-01T17:27:52.841426+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_bustx_thread the rt_priority of current thread is:1
+2026-11-01T17:27:52.841490+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_bustx_thread the current pid is:456
+2026-11-01T17:27:52.841554+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_busrx_thread the policy of current thread is:1
+2026-11-01T17:27:52.841647+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_busrx_thread the rt_priority of current thread is:1
+2026-11-01T17:27:52.841710+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_busrx_thread the current pid is:457
+2026-11-01T17:27:52.841772+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_platform_init()
+2026-11-01T17:27:52.841834+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_cfg80211_init()
+2026-11-01T17:27:52.841895+0000 radxa-zero3 kernel: aicbsp: aicbsp_get_feature, set FEATURE_SDIO_CLOCK 150 MHz
+2026-11-01T17:27:52.841955+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_cfg80211_init sizeof(struct rwnx_hw):19192 
+2026-11-01T17:27:52.842017+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_init_aic()
+2026-11-01T17:27:52.842077+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_cmd_mgr_init()
+2026-11-01T17:27:52.842138+0000 radxa-zero3 kernel: tcp_ack_init 
+2026-11-01T17:27:52.842197+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        aicwf_prealloc_txq_alloc size is diff will to be kzalloc 
+2026-11-01T17:27:52.842290+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        aicwf_prealloc_txq_alloc txq kzalloc successful 
+2026-11-01T17:27:52.842353+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_dbg_mem_read_req()
+2026-11-01T17:27:52.842415+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (1025)DBG_MEM_READ_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:52.842478+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.842541+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x401 
+2026-11-01T17:27:52.842603+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.842663+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_dbg_mem_read_req()
+2026-11-01T17:27:52.842723+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (1025)DBG_MEM_READ_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:52.842784+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.842845+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x401 
+2026-11-01T17:27:52.842929+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.842997+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        FDRV chip_id=7, chip_sub_id=2!!
+2026-11-01T17:27:52.843060+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_platform_on()
+2026-11-01T17:27:52.843122+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        userconfig file path:aic_userconfig_8800d80.txt 
+2026-11-01T17:27:52.843185+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        ### Load file aic_userconfig_8800d80.txt
+2026-11-01T17:27:52.843248+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_load_firmware :firmware path = /lib/firmware/aic8800_fw/SDIO/aic8800D80/aic_userconfig_8800d80.txt  
+2026-11-01T17:27:52.843316+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        file md5:4c1619f2ad65562412588a297dfbc86f
+2026-11-01T17:27:52.843379+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        ### Load file done: aic_userconfig_8800d80.txt, size=2724
+2026-11-01T17:27:52.843443+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_userconfig_parsing3: AIC USERCONFIG 2022/0803/1707
+2026-11-01T17:27:52.843506+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_userconfig_parsing3: txpwr_lvl
+2026-11-01T17:27:52.843648+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=enable value=1
+2026-11-01T17:27:52.843759+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_1m_2g4 value=18
+2026-11-01T17:27:52.843831+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_2m_2g4 value=18
+2026-11-01T17:27:52.843951+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_5m5_2g4 value=18
+2026-11-01T17:27:52.844022+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_11m_2g4 value=18
+2026-11-01T17:27:52.844086+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_6m_2g4 value=18
+2026-11-01T17:27:52.844150+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_9m_2g4 value=18
+2026-11-01T17:27:52.844213+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_12m_2g4 value=18
+2026-11-01T17:27:52.844276+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_18m_2g4 value=18
+2026-11-01T17:27:52.844340+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_24m_2g4 value=16
+2026-11-01T17:27:52.844403+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_36m_2g4 value=16
+2026-11-01T17:27:52.844466+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_48m_2g4 value=15
+2026-11-01T17:27:52.844592+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_54m_2g4 value=15
+2026-11-01T17:27:52.844655+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs0_2g4 value=18
+2026-11-01T17:27:52.844857+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs1_2g4 value=18
+2026-11-01T17:27:52.844938+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs2_2g4 value=18
+2026-11-01T17:27:52.845015+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs3_2g4 value=18
+2026-11-01T17:27:52.845081+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs4_2g4 value=16
+2026-11-01T17:27:52.845145+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs5_2g4 value=16
+2026-11-01T17:27:52.845207+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs6_2g4 value=15
+2026-11-01T17:27:52.845270+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs7_2g4 value=15
+2026-11-01T17:27:52.845332+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs8_2g4 value=14
+2026-11-01T17:27:52.845394+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs9_2g4 value=14
+2026-11-01T17:27:52.845565+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs0_2g4 value=18
+2026-11-01T17:27:52.845634+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs1_2g4 value=18
+2026-11-01T17:27:52.845697+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs2_2g4 value=18
+2026-11-01T17:27:52.845759+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs3_2g4 value=18
+2026-11-01T17:27:52.845820+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs4_2g4 value=16
+2026-11-01T17:27:52.845882+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs5_2g4 value=16
+2026-11-01T17:27:52.845944+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs6_2g4 value=15
+2026-11-01T17:27:52.846007+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs7_2g4 value=15
+2026-11-01T17:27:52.846069+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs8_2g4 value=14
+2026-11-01T17:27:52.846130+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs9_2g4 value=14
+2026-11-01T17:27:52.846246+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs10_2g4 value=13
+2026-11-01T17:27:52.846311+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs11_2g4 value=13
+2026-11-01T17:27:52.846375+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_6m_5g value=18
+2026-11-01T17:27:52.846438+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_9m_5g value=18
+2026-11-01T17:27:52.846511+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_12m_5g value=18
+2026-11-01T17:27:52.846583+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_18m_5g value=18
+2026-11-01T17:27:52.846646+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_24m_5g value=16
+2026-11-01T17:27:52.846709+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_36m_5g value=16
+2026-11-01T17:27:52.846772+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_48m_5g value=15
+2026-11-01T17:27:52.846835+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_54m_5g value=15
+2026-11-01T17:27:52.846898+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs0_5g value=18
+2026-11-01T17:27:52.847024+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs1_5g value=18
+2026-11-01T17:27:52.847099+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs2_5g value=18
+2026-11-01T17:27:52.847166+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs3_5g value=18
+2026-11-01T17:27:52.847231+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs4_5g value=16
+2026-11-01T17:27:52.847295+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs5_5g value=16
+2026-11-01T17:27:52.847360+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs6_5g value=15
+2026-11-01T17:27:52.847426+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs7_5g value=15
+2026-11-01T17:27:52.847489+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs8_5g value=14
+2026-11-01T17:27:52.847552+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs9_5g value=14
+2026-11-01T17:27:52.847615+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs0_5g value=18
+2026-11-01T17:27:52.847679+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs1_5g value=18
+2026-11-01T17:27:52.847805+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs2_5g value=18
+2026-11-01T17:27:52.847874+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs3_5g value=18
+2026-11-01T17:27:52.847937+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs4_5g value=16
+2026-11-01T17:27:52.848001+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs5_5g value=16
+2026-11-01T17:27:52.848085+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs6_5g value=14
+2026-11-01T17:27:52.848151+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs7_5g value=14
+2026-11-01T17:27:52.848219+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs8_5g value=13
+2026-11-01T17:27:52.848284+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs9_5g value=13
+2026-11-01T17:27:52.848351+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs10_5g value=12
+2026-11-01T17:27:52.848414+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs11_5g value=12
+2026-11-01T17:27:52.848480+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_userconfig_parsing3: txpwr_lvl_adj
+2026-11-01T17:27:52.848614+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_enable value=0
+2026-11-01T17:27:52.848680+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_2g4_chan_1_4 value=0
+2026-11-01T17:27:52.848794+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_2g4_chan_5_9 value=0
+2026-11-01T17:27:52.848859+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_2g4_chan_10_13 value=0
+2026-11-01T17:27:52.848923+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_5g_chan_42 value=0
+2026-11-01T17:27:52.848984+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_5g_chan_58 value=0
+2026-11-01T17:27:52.849047+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_5g_chan_106 value=0
+2026-11-01T17:27:52.849110+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_5g_chan_122 value=0
+2026-11-01T17:27:52.849180+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_5g_chan_138 value=0
+2026-11-01T17:27:52.849247+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_5g_chan_155 value=0
+2026-11-01T17:27:52.849310+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_userconfig_parsing3: txpwr_loss
+2026-11-01T17:27:52.849480+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=loss_enable_2g4 value=0
+2026-11-01T17:27:52.849565+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=loss_value_2g4 value=2
+2026-11-01T17:27:52.849633+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=loss_enable_5g value=0
+2026-11-01T17:27:52.849698+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=loss_value_5g value=5
+2026-11-01T17:27:52.849762+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_userconfig_parsing3: txpwr_ofst
+2026-11-01T17:27:52.849825+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_enable value=0
+2026-11-01T17:27:52.849888+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_11b_chan_1_4 value=0
+2026-11-01T17:27:52.849950+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_11b_chan_5_9 value=0
+2026-11-01T17:27:52.850012+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_11b_chan_10_13 value=0
+2026-11-01T17:27:52.850074+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_ofdm_highrate_chan_1_4 value=0
+2026-11-01T17:27:52.850188+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_ofdm_highrate_chan_5_9 value=0
+2026-11-01T17:27:52.850253+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_ofdm_highrate_chan_10_13 value=0
+2026-11-01T17:27:52.850317+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_ofdm_lowrate_chan_1_4 value=0
+2026-11-01T17:27:52.850380+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_ofdm_lowrate_chan_5_9 value=0
+2026-11-01T17:27:52.850449+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_ofdm_lowrate_chan_10_13 value=0
+2026-11-01T17:27:52.850515+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_lowrate_chan_42 value=0
+2026-11-01T17:27:52.850579+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_lowrate_chan_58 value=0
+2026-11-01T17:27:52.850644+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_lowrate_chan_106 value=0
+2026-11-01T17:27:52.850708+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_lowrate_chan_122 value=0
+2026-11-01T17:27:52.850773+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_lowrate_chan_138 value=0
+2026-11-01T17:27:52.850838+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_lowrate_chan_155 value=0
+2026-11-01T17:27:52.851132+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_highrate_chan_42 value=0
+2026-11-01T17:27:52.851250+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_highrate_chan_58 value=0
+2026-11-01T17:27:52.851318+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_highrate_chan_106 value=0
+2026-11-01T17:27:52.851385+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_highrate_chan_122 value=0
+2026-11-01T17:27:52.851451+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_highrate_chan_138 value=0
+2026-11-01T17:27:52.851617+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_highrate_chan_155 value=0
+2026-11-01T17:27:52.851719+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_midrate_chan_42 value=0
+2026-11-01T17:27:52.851787+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_midrate_chan_58 value=0
+2026-11-01T17:27:52.851853+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_midrate_chan_106 value=0
+2026-11-01T17:27:52.851918+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_midrate_chan_122 value=0
+2026-11-01T17:27:52.851984+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_midrate_chan_138 value=0
+2026-11-01T17:27:52.852048+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_midrate_chan_155 value=0
+2026-11-01T17:27:52.852114+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_userconfig_parsing3: xtal cap
+2026-11-01T17:27:52.852180+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=xtal_enable value=0
+2026-11-01T17:27:52.852244+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=xtal_cap value=24
+2026-11-01T17:27:52.852308+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=xtal_cap_fine value=31
+2026-11-01T17:27:52.852434+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        userconfig download complete
+2026-11-01T17:27:52.852499+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (124)MM_SET_STACK_START_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:52.852564+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.852627+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x7c 
+2026-11-01T17:27:52.852691+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.852802+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        is 5g support = 1, vendor_info = 0x00
+2026-11-01T17:27:52.852866+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (129)MM_GET_FW_VERSION_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:52.852932+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.852995+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x81 
+2026-11-01T17:27:52.853058+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.853121+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        Firmware Version: di Nov 08 2024 09:59:29 - g33833fe
+2026-11-01T17:27:52.853185+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_txpwr_lvl_v3_req()
+2026-11-01T17:27:52.853247+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:enable:1
+2026-11-01T17:27:52.853412+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_1m_2g4:18
+2026-11-01T17:27:52.853479+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_2m_2g4:18
+2026-11-01T17:27:52.853543+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_5m5_2g4:18
+2026-11-01T17:27:52.853607+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_11m_2g4:18
+2026-11-01T17:27:52.853674+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_6m_2g4:18
+2026-11-01T17:27:52.853746+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_9m_2g4:18
+2026-11-01T17:27:52.853808+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_12m_2g4:18
+2026-11-01T17:27:52.853872+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_18m_2g4:18
+2026-11-01T17:27:52.853936+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_24m_2g4:16
+2026-11-01T17:27:52.854000+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_36m_2g4:16
+2026-11-01T17:27:52.854065+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_48m_2g4:15
+2026-11-01T17:27:52.854192+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_54m_2g4:15
+2026-11-01T17:27:52.854263+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs0_2g4:18
+2026-11-01T17:27:52.854339+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs1_2g4:18
+2026-11-01T17:27:52.854403+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs2_2g4:18
+2026-11-01T17:27:52.854470+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs3_2g4:18
+2026-11-01T17:27:52.854536+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs4_2g4:16
+2026-11-01T17:27:52.854600+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs5_2g4:16
+2026-11-01T17:27:52.854665+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs6_2g4:15
+2026-11-01T17:27:52.854729+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs7_2g4:15
+2026-11-01T17:27:52.854793+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs8_2g4:14
+2026-11-01T17:27:52.854857+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs9_2g4:14
+2026-11-01T17:27:52.855002+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs0_2g4:18
+2026-11-01T17:27:52.855073+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs1_2g4:18
+2026-11-01T17:27:52.855136+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs2_2g4:18
+2026-11-01T17:27:52.855201+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs3_2g4:18
+2026-11-01T17:27:52.855265+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs4_2g4:16
+2026-11-01T17:27:52.855328+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs5_2g4:16
+2026-11-01T17:27:52.855393+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs6_2g4:15
+2026-11-01T17:27:52.855456+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs7_2g4:15
+2026-11-01T17:27:52.855519+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs8_2g4:14
+2026-11-01T17:27:52.855586+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs9_2g4:14
+2026-11-01T17:27:52.855650+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs10_2g4:13
+2026-11-01T17:27:52.855806+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs11_2g4:13
+2026-11-01T17:27:52.855880+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_1m_5g:-128
+2026-11-01T17:27:52.855947+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_2m_5g:-128
+2026-11-01T17:27:52.856013+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_5m5_5g:-128
+2026-11-01T17:27:52.856077+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_11m_5g:-128
+2026-11-01T17:27:52.856142+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_6m_5g:18
+2026-11-01T17:27:52.856206+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_9m_5g:18
+2026-11-01T17:27:52.856272+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_12m_5g:18
+2026-11-01T17:27:52.856335+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_18m_5g:18
+2026-11-01T17:27:52.856401+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_24m_5g:16
+2026-11-01T17:27:52.856466+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_36m_5g:16
+2026-11-01T17:27:52.856592+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_48m_5g:15
+2026-11-01T17:27:52.856658+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_54m_5g:15
+2026-11-01T17:27:52.856775+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs0_5g:18
+2026-11-01T17:27:52.856844+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs1_5g:18
+2026-11-01T17:27:52.856908+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs2_5g:18
+2026-11-01T17:27:52.856973+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs3_5g:18
+2026-11-01T17:27:52.857038+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs4_5g:16
+2026-11-01T17:27:52.857101+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs5_5g:16
+2026-11-01T17:27:52.857165+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs6_5g:15
+2026-11-01T17:27:52.857229+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs7_5g:15
+2026-11-01T17:27:52.857292+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs8_5g:14
+2026-11-01T17:27:52.857495+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs9_5g:14
+2026-11-01T17:27:52.857587+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs0_5g:18
+2026-11-01T17:27:52.857653+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs1_5g:18
+2026-11-01T17:27:52.857717+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs2_5g:18
+2026-11-01T17:27:52.857780+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs3_5g:18
+2026-11-01T17:27:52.857845+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs4_5g:16
+2026-11-01T17:27:52.857909+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs5_5g:16
+2026-11-01T17:27:52.857974+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs6_5g:14
+2026-11-01T17:27:52.858040+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs7_5g:14
+2026-11-01T17:27:52.858121+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs8_5g:13
+2026-11-01T17:27:52.858186+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs9_5g:13
+2026-11-01T17:27:52.858317+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs10_5g:12
+2026-11-01T17:27:52.858390+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs11_5g:12
+2026-11-01T17:27:52.858457+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        get_userconfig_txpwr_loss:loss_enable_2g4: 0, val_2g4: 2, loss_enable_5g: 0, val_5g: 5
+2026-11-01T17:27:52.858526+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:enable:1
+2026-11-01T17:27:52.858590+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_1m_2g4:18
+2026-11-01T17:27:52.858655+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_2m_2g4:18
+2026-11-01T17:27:52.858721+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_5m5_2g4:18
+2026-11-01T17:27:52.858785+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_11m_2g4:18
+2026-11-01T17:27:52.858851+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_6m_2g4:18
+2026-11-01T17:27:52.858918+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_9m_2g4:18
+2026-11-01T17:27:52.859072+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_12m_2g4:18
+2026-11-01T17:27:52.859163+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_18m_2g4:18
+2026-11-01T17:27:52.859227+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_24m_2g4:16
+2026-11-01T17:27:52.859293+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_36m_2g4:16
+2026-11-01T17:27:52.859356+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_48m_2g4:15
+2026-11-01T17:27:52.859419+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_54m_2g4:15
+2026-11-01T17:27:52.859482+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs0_2g4:18
+2026-11-01T17:27:52.859546+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs1_2g4:18
+2026-11-01T17:27:52.859609+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs2_2g4:18
+2026-11-01T17:27:52.859672+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs3_2g4:18
+2026-11-01T17:27:52.859735+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs4_2g4:16
+2026-11-01T17:27:52.859872+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs5_2g4:16
+2026-11-01T17:27:52.859947+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs6_2g4:15
+2026-11-01T17:27:52.860012+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs7_2g4:15
+2026-11-01T17:27:52.860078+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs8_2g4:14
+2026-11-01T17:27:52.860157+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs9_2g4:14
+2026-11-01T17:27:52.860278+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs0_2g4:18
+2026-11-01T17:27:52.860343+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs1_2g4:18
+2026-11-01T17:27:52.860408+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs2_2g4:18
+2026-11-01T17:27:52.860473+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs3_2g4:18
+2026-11-01T17:27:52.860536+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs4_2g4:16
+2026-11-01T17:27:52.860599+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs5_2g4:16
+2026-11-01T17:27:52.860662+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs6_2g4:15
+2026-11-01T17:27:52.860770+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs7_2g4:15
+2026-11-01T17:27:52.860837+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs8_2g4:14
+2026-11-01T17:27:52.860900+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs9_2g4:14
+2026-11-01T17:27:52.861067+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs10_2g4:13
+2026-11-01T17:27:52.861134+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs11_2g4:13
+2026-11-01T17:27:52.861197+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_1m_5g:-128
+2026-11-01T17:27:52.861259+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_2m_5g:-128
+2026-11-01T17:27:52.861322+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_5m5_5g:-128
+2026-11-01T17:27:52.861385+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_11m_5g:-128
+2026-11-01T17:27:52.861460+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_6m_5g:18
+2026-11-01T17:27:52.861523+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_9m_5g:18
+2026-11-01T17:27:52.861586+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_12m_5g:18
+2026-11-01T17:27:52.861650+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_18m_5g:18
+2026-11-01T17:27:52.861715+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_24m_5g:16
+2026-11-01T17:27:52.861833+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_36m_5g:16
+2026-11-01T17:27:52.861902+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_48m_5g:15
+2026-11-01T17:27:52.861965+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_54m_5g:15
+2026-11-01T17:27:52.862029+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs0_5g:18
+2026-11-01T17:27:52.862091+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs1_5g:18
+2026-11-01T17:27:52.862153+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs2_5g:18
+2026-11-01T17:27:52.862217+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs3_5g:18
+2026-11-01T17:27:52.862280+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs4_5g:16
+2026-11-01T17:27:52.862342+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs5_5g:16
+2026-11-01T17:27:52.862405+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs6_5g:15
+2026-11-01T17:27:52.862469+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs7_5g:15
+2026-11-01T17:27:52.862577+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs8_5g:14
+2026-11-01T17:27:52.862641+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs9_5g:14
+2026-11-01T17:27:52.862705+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs0_5g:18
+2026-11-01T17:27:52.862768+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs1_5g:18
+2026-11-01T17:27:52.862831+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs2_5g:18
+2026-11-01T17:27:52.862912+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs3_5g:18
+2026-11-01T17:27:52.862975+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs4_5g:16
+2026-11-01T17:27:52.863038+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs5_5g:16
+2026-11-01T17:27:52.863100+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs6_5g:14
+2026-11-01T17:27:52.863164+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs7_5g:14
+2026-11-01T17:27:52.863227+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs8_5g:13
+2026-11-01T17:27:52.863335+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs9_5g:13
+2026-11-01T17:27:52.863401+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs10_5g:12
+2026-11-01T17:27:52.863466+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs11_5g:12
+2026-11-01T17:27:52.863531+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (120)MM_SET_TXPWR_IDX_LVL_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:52.863600+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.863672+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x78 
+2026-11-01T17:27:52.863737+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.863800+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_txpwr_ofst2x_req()
+2026-11-01T17:27:52.863861+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_ofst2x_in_fdrv:enable      :0
+2026-11-01T17:27:52.863924+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        pwrofst2x 2.4g: [0]:11b, [1]:ofdm_highrate, [2]:ofdm_lowrate
+                                                      chan=        1-4        5-9        10-13
+2026-11-01T17:27:52.863992+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+                                                      [0] =
+2026-11-01T17:27:52.864055+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864173+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864236+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864297+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+                                                      [1] =
+2026-11-01T17:27:52.864360+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864421+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864481+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864543+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+                                                      [2] =
+2026-11-01T17:27:52.864605+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864665+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864856+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864927+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+                                                    pwrofst2x 5g: [0]:ofdm_lowrate, [1]:ofdm_highrate, [2]:ofdm_midrate
+                                                      chan=        36-50        51-64        98-114        115-130        131-146        147-166
+2026-11-01T17:27:52.864999+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+                                                      [0] =
+2026-11-01T17:27:52.865066+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865126+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865186+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865259+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865415+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865483+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865544+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+                                                      [1] =
+2026-11-01T17:27:52.865608+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865671+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865732+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865795+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865856+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865915+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865977+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+                                                      [2] =
+2026-11-01T17:27:52.866040+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.866103+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.866163+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.866224+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.866285+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.866351+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.866419+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+2026-11-01T17:27:52.866485+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_ofst2x_req:Do not use txpwr_ofst2x
+2026-11-01T17:27:52.866609+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_msg_free()
+2026-11-01T17:27:52.866678+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_txpwr_lvl_adj_req()
+2026-11-01T17:27:52.866742+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:enable:0
+2026-11-01T17:27:52.866805+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_2g4_chan_1_4:0
+2026-11-01T17:27:52.866866+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_2g4_chan_5_9:0
+2026-11-01T17:27:52.866929+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_2g4_chan_10_13:0
+2026-11-01T17:27:52.866993+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_5g_chan_42:0
+2026-11-01T17:27:52.867056+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_5g_chan_58:0
+2026-11-01T17:27:52.867119+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_5g_chan_106:0
+2026-11-01T17:27:52.867181+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_5g_chan_122:0
+2026-11-01T17:27:52.867244+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_5g_chan_138:0
+2026-11-01T17:27:52.867361+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_5g_chan_155:0
+2026-11-01T17:27:52.867429+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_msg_free()
+2026-11-01T17:27:52.867492+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_rf_calib_req()
+2026-11-01T17:27:52.867556+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_xtal_cap:enable       :0
+2026-11-01T17:27:52.867620+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_xtal_cap:xtal_cap     :0
+2026-11-01T17:27:52.867685+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_xtal_cap:xtal_cap_fine:0
+2026-11-01T17:27:52.867751+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (106)MM_SET_RF_CALIB_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:52.867817+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.867883+0000 radxa-zero3 kernel: aicbsp: sdio_err:<aicwf_sdio_bus_pwrctl,1404>: bus down
+2026-11-01T17:27:53.124847+0000 radxa-zero3 kernel: [BT_RFKILL]: rfkill_rk_set_power: set bt wake_host high!
+2026-11-01T17:27:53.180853+0000 radxa-zero3 kernel: [BT_RFKILL]: rfkill_rk_set_power: set bt wake_host input!
+2026-11-01T17:27:53.181105+0000 radxa-zero3 kernel: [BT_RFKILL]: ENABLE UART_RTS
+2026-11-01T17:27:53.288875+0000 radxa-zero3 kernel: [BT_RFKILL]: DISABLE UART_RTS
+2026-11-01T17:27:53.289125+0000 radxa-zero3 kernel: [BT_RFKILL]: bt turn on power
+2026-11-01T17:27:53.289207+0000 radxa-zero3 kernel: [BT_RFKILL]: Request irq for bt wakeup host
+2026-11-01T17:27:53.292802+0000 radxa-zero3 kernel: [BT_RFKILL]: ** disable irq
+2026-11-01T17:27:53.721489+0000 radxa-zero3 kernel: FAT-fs (mmcblk0p1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+2026-11-01T17:27:53.768917+0000 radxa-zero3 kernel: FAT-fs (mmcblk0p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+2026-11-01T17:27:53.769165+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x6a 
+2026-11-01T17:27:53.773402+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.773651+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_get_macaddr_req()
+2026-11-01T17:27:53.773848+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (116)MM_GET_MAC_ADDR_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.773928+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.791162+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x74 
+2026-11-01T17:27:53.791478+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.791591+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get macaddr: [MAC_REDACTED]
+2026-11-01T17:27:53.791665+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_reset()
+2026-11-01T17:27:53.791731+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (1)MM_RESET_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.791796+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.791861+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1 
+2026-11-01T17:27:53.791926+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.791989+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_version_req()
+2026-11-01T17:27:53.792052+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (5)MM_VERSION_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.792117+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.792180+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x5 
+2026-11-01T17:27:53.792379+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.792449+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_set_vers()
+2026-11-01T17:27:53.798279+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_me_config_req()
+2026-11-01T17:27:53.798530+0000 radxa-zero3 kernel: ieee80211 phy0: HT supp 1, VHT supp 1, HE supp 1
+2026-11-01T17:27:53.806244+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (5121)ME_CONFIG_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.806481+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.806585+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1401 
+2026-11-01T17:27:53.806804+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.806935+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_me_chan_config_req()
+2026-11-01T17:27:53.807136+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (5123)ME_CHAN_CONFIG_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.807285+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.807360+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1403 
+2026-11-01T17:27:53.807466+0000 radxa-zero3 kernel: Bluetooth: Core ver 2.22
+2026-11-01T17:27:53.807533+0000 radxa-zero3 kernel: NET: Registered PF_BLUETOOTH protocol family
+2026-11-01T17:27:53.807596+0000 radxa-zero3 kernel: Bluetooth: HCI device and connection manager initialized
+2026-11-01T17:27:53.807659+0000 radxa-zero3 kernel: Bluetooth: HCI socket layer initialized
+2026-11-01T17:27:53.807773+0000 radxa-zero3 kernel: Bluetooth: L2CAP socket layer initialized
+2026-11-01T17:27:53.807848+0000 radxa-zero3 kernel: Bluetooth: SCO socket layer initialized
+2026-11-01T17:27:53.807927+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.808342+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        getRegdomainFromRwnxDB set ccode:00 
+2026-11-01T17:27:53.808443+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_get_countrycode_channels support channel:1 2 3 4 5 6 7 8 9 10 11 12 13 14 36 40 44 48 52 56 60 64 100 104 108 112 116 120 124 128 132 136 140 144 149 153 157 161 165 
+2026-11-01T17:27:53.808951+0000 radxa-zero3 kernel: ieee80211 phy0: 
+                                                    *******************************************************
+                                                    ** CAUTION: USING PERMISSIVE CUSTOM REGULATORY RULES **
+                                                    *******************************************************
+2026-11-01T17:27:53.812520+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_me_chan_config_req()
+2026-11-01T17:27:53.812745+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (5123)ME_CHAN_CONFIG_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.812888+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.812968+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1403 
+2026-11-01T17:27:53.813035+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.813101+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_dbgfs_register()
+2026-11-01T17:27:53.813170+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_interface_add: wlan%d, 2, 10
+2026-11-01T17:27:53.813236+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        interface add:78 22 88 75 bf ea
+2026-11-01T17:27:53.832770+0000 radxa-zero3 kernel: Bluetooth: HCI UART driver ver 2.3
+2026-11-01T17:27:53.832969+0000 radxa-zero3 kernel: Bluetooth: HCI UART protocol H4 registered
+2026-11-01T17:27:53.833055+0000 radxa-zero3 kernel: Bluetooth: HCI UART protocol ATH3K registered
+2026-11-01T17:27:53.833124+0000 radxa-zero3 kernel: Bluetooth: HCI UART protocol Three-wire (H5) registered
+2026-11-01T17:27:53.833189+0000 radxa-zero3 kernel: Bluetooth: HCI UART protocol Intel registered
+2026-11-01T17:27:53.833253+0000 radxa-zero3 kernel: Bluetooth: HCI UART protocol Broadcom registered
+2026-11-01T17:27:53.868809+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:53.869068+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        New interface create wlan0 
+2026-11-01T17:27:53.889255+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:53.984849+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_open()
+2026-11-01T17:27:53.985478+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_start()
+2026-11-01T17:27:53.985624+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (3)MM_START_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.985701+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.985770+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x3 
+2026-11-01T17:27:53.989059+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.989311+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_coex_req()
+2026-11-01T17:27:53.989404+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (102)MM_SET_COEX_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.989473+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.989538+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x66 
+2026-11-01T17:27:53.989602+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.989665+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_open rwnx_vif->drv_flags:4
+2026-11-01T17:27:53.989727+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_add_if()
+2026-11-01T17:27:53.989907+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (7)MM_ADD_IF_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.989979+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.990042+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x7 
+2026-11-01T17:27:53.990104+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.990164+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_open sta create vif in rwnx_hw->vif_table[0] 
+2026-11-01T17:27:53.996836+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.021136+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.021419+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.025046+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.025350+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.030239+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.133929+0000 radxa-zero3 kernel: rwnx_virtual_interface_add: 10, p2p-dev-wlan0
+2026-11-01T17:27:54.134330+0000 radxa-zero3 kernel: rwnx_virtual_interface_add, ifname=p2p-dev-wlan0, wdev=00000000aed5b707, vif_idx=1
+2026-11-01T17:27:54.134496+0000 radxa-zero3 kernel: p2p dev addr=78 22 88 75 bf eb
+2026-11-01T17:27:54.134780+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.134890+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.218774+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.219052+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.219190+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.219279+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.219358+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.219427+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.219494+0000 radxa-zero3 kernel: P2P interface started
+2026-11-01T17:27:54.248881+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_cfg80211_scan()
+2026-11-01T17:27:54.249124+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_scanu_req()
+2026-11-01T17:27:54.249215+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:1(2412) 
+2026-11-01T17:27:54.249434+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:2(2417) 
+2026-11-01T17:27:54.249550+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:3(2422) 
+2026-11-01T17:27:54.249621+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:4(2427) 
+2026-11-01T17:27:54.249686+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:5(2432) 
+2026-11-01T17:27:54.249749+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:6(2437) 
+2026-11-01T17:27:54.249812+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:7(2442) 
+2026-11-01T17:27:54.249875+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:8(2447) 
+2026-11-01T17:27:54.249936+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:9(2452) 
+2026-11-01T17:27:54.250000+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:10(2457) 
+2026-11-01T17:27:54.250067+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:11(2462) 
+2026-11-01T17:27:54.250132+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:12(2467) 
+2026-11-01T17:27:54.250278+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:13(2472) 
+2026-11-01T17:27:54.250346+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:14(2484) 
+2026-11-01T17:27:54.250411+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:36(5180) 
+2026-11-01T17:27:54.250475+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:40(5200) 
+2026-11-01T17:27:54.250539+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:44(5220) 
+2026-11-01T17:27:54.250603+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:48(5240) 
+2026-11-01T17:27:54.250667+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:52(5260) 
+2026-11-01T17:27:54.250731+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:56(5280) 
+2026-11-01T17:27:54.250795+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:60(5300) 
+2026-11-01T17:27:54.250861+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:64(5320) 
+2026-11-01T17:27:54.250925+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:100(5500) 
+2026-11-01T17:27:54.250989+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:104(5520) 
+2026-11-01T17:27:54.251118+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:108(5540) 
+2026-11-01T17:27:54.251186+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:112(5560) 
+2026-11-01T17:27:54.251249+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:116(5580) 
+2026-11-01T17:27:54.251313+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:120(5600) 
+2026-11-01T17:27:54.251377+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:124(5620) 
+2026-11-01T17:27:54.251441+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:128(5640) 
+2026-11-01T17:27:54.251505+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:132(5660) 
+2026-11-01T17:27:54.251571+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:136(5680) 
+2026-11-01T17:27:54.251634+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:140(5700) 
+2026-11-01T17:27:54.251701+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:144(5720) 
+2026-11-01T17:27:54.251765+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:149(5745) 
+2026-11-01T17:27:54.251830+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:153(5765) 
+2026-11-01T17:27:54.251954+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:157(5785) 
+2026-11-01T17:27:54.252021+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:161(5805) 
+2026-11-01T17:27:54.252085+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:165(5825) 
+2026-11-01T17:27:54.252149+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (4105)SCANU_START_CFM_ADDTIONAL reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:54.252214+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:54.252278+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1009 
+2026-11-01T17:27:54.252344+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:54.253064+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.256873+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.276794+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.304907+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.340996+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.376877+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.408844+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.416852+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.444845+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.448782+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.485054+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.500914+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.513147+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.517097+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.524802+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.536799+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.544809+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.548976+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.568964+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.580795+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.589185+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.600792+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.604794+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.642557+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.644811+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.664943+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.696861+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.728794+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.784851+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.820811+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.821099+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.821226+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.821304+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.824903+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.876837+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.908859+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.912906+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.924835+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.964810+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.000817+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.001101+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.024868+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.036840+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.068839+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.104893+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.140890+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.176899+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.181057+0000 radxa-zero3 kernel: dwhdmi-rockchip fe0a0000.hdmi: Rate 0 missing; compute N dynamically
+2026-11-01T17:27:55.182175+0000 radxa-zero3 kernel: dwhdmi-rockchip fe0a0000.hdmi: Rate 0 missing; compute N dynamically
+2026-11-01T17:27:55.183251+0000 radxa-zero3 kernel: dwhdmi-rockchip fe0a0000.hdmi: Rate 0 missing; compute N dynamically
+2026-11-01T17:27:55.184358+0000 radxa-zero3 kernel: dwhdmi-rockchip fe0a0000.hdmi: Rate 0 missing; compute N dynamically
+2026-11-01T17:27:55.211566+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.244807+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.280938+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.316956+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.348756+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.384825+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.420777+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.456877+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.488842+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.524799+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.560808+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.561318+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.561472+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.580955+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.589006+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.597011+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.648787+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.704909+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.760943+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.796999+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.797635+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1001 
+2026-11-01T17:27:55.797892+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_rx_scanu_start_cfm()
+2026-11-01T17:27:55.889189+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_cfg80211_scan()
+2026-11-01T17:27:55.889364+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_scanu_req()
+2026-11-01T17:27:55.889470+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (4104)SCANU_VENDOR_IE_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:55.889548+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:55.889620+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1008 
+2026-11-01T17:27:55.889691+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:55.889758+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:36(5180) 
+2026-11-01T17:27:55.889826+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (4105)SCANU_START_CFM_ADDTIONAL reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:55.889896+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:55.889965+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1009 
+2026-11-01T17:27:55.890032+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:55.892821+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.893130+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.896984+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.900780+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.916854+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.928827+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.940737+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.944855+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.945269+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.945424+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1001 
+2026-11-01T17:27:55.945498+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_rx_scanu_start_cfm()
+2026-11-01T17:27:55.948773+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_cfg80211_connect()
+2026-11-01T17:27:55.949007+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_set_conn_state drv_conn_state:0000000037a99585 RWNX_DRV_STATUS_DISCONNECTED --> RWNX_DRV_STATUS_CONNECTING 
+2026-11-01T17:27:55.949093+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_sm_connect_req()
+2026-11-01T17:27:55.949160+0000 radxa-zero3 kernel: rwnx_send_sm_connect_req drv_vif_index:0 connect to [WIFI_SSID_REDACTED](10) channel:5180 auth_type:0
+2026-11-01T17:27:55.949223+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (6145)SM_CONNECT_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:55.949289+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:55.949355+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1801 
+2026-11-01T17:27:55.949576+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:55.953234+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.953383+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:56.180817+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x44 
+2026-11-01T17:27:56.193006+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1802 
+2026-11-01T17:27:56.193559+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_rx_sm_connect_ind()
+2026-11-01T17:27:56.193683+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_rx_sm_connect_ind ind->status_code:0 
+2026-11-01T17:27:56.193754+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_rx_sm_connect_ind ind->roamed:0 ind->status_code:0 rwnx_vif->drv_conn_state:2
+2026-11-01T17:27:56.193824+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_set_conn_state drv_conn_state:0000000037a99585 RWNX_DRV_STATUS_CONNECTING --> RWNX_DRV_STATUS_CONNECTED 
+2026-11-01T17:27:56.193892+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_rx_sm_connect_ind cfg80211_connect_result pass, rwnx_vif->drv_conn_state:3
+2026-11-01T17:27:56.200874+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        need cfm ethertype:    8e88,user_idx=1, skb=0000000090603572
+2026-11-01T17:27:56.201442+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_host_tx_cfm_handler:used_idx=0, 0x00000000b3c1e842, status=9
+2026-11-01T17:27:56.284905+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        need cfm ethertype:    8e88,user_idx=2, skb=000000005f089156
+2026-11-01T17:27:56.285405+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_cfg80211_add_key()
+2026-11-01T17:27:56.285591+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_key_add()
+2026-11-01T17:27:56.285675+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_key_add: sta_idx:0 key_idx:0 inst_nbr:0 cipher:2 key_len:16
+2026-11-01T17:27:56.285743+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (37)MM_KEY_ADD_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:56.285815+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.285883+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x25 
+2026-11-01T17:27:56.285949+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.286017+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_host_tx_cfm_handler:used_idx=1, 0x00000000b3c1e842, status=9
+2026-11-01T17:27:56.286083+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_cfg80211_add_key()
+2026-11-01T17:27:56.286422+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_key_add()
+2026-11-01T17:27:56.286546+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_key_add: sta_idx:255 key_idx:2 inst_nbr:0 cipher:2 key_len:16
+2026-11-01T17:27:56.286616+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (37)MM_KEY_ADD_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:56.286692+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.286761+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x25 
+2026-11-01T17:27:56.286830+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.286896+0000 radxa-zero3 kernel: IPv6: ADDRCONF(NETDEV_CHANGE): wlan0: link becomes ready
+2026-11-01T17:27:56.288814+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_cfg_rssi_req()
+2026-11-01T17:27:56.289254+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (134)MM_CFG_RSSI_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:56.289473+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.289589+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x86 
+2026-11-01T17:27:56.289886+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.289970+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (118)MM_GET_STA_INFO_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:56.290040+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.290203+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x76 
+2026-11-01T17:27:56.290270+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.290337+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_fill_station_info ModTx(2):5 TxIndex:11 ModRx(0):0 RxHTIndex:0 RxVHTIndex:0 RxHEIndex:0 RSSI:-31 
+2026-11-01T17:27:56.290404+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:56.292877+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_me_set_control_port_req()
+2026-11-01T17:27:56.294357+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (5125)ME_SET_CONTROL_PORT_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:56.294702+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.294803+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1405 
+2026-11-01T17:27:56.294874+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:57.640914+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        reord_init_sta:78:22:88:75:bf:ea
+2026-11-01T17:28:01.292918+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        flush:tid=7
+2026-11-01T17:28:01.293524+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x140b 
+2026-11-01T17:28:01.293623+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_rx_me_tx_credits_update_ind()
+2026-11-01T17:28:04.008890+0000 radxa-zero3 kernel: platform mtd_vendor_storage: deferred probe pending
+2026-11-01T17:28:21.429120+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x140b 
+2026-11-01T17:28:21.430087+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_rx_me_tx_credits_update_ind()

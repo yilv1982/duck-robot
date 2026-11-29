@@ -1,0 +1,31 @@
+{
+  "date_local": "2026-11-03",
+  "topic": "负载电流、导线电阻与接触电阻的压降关系",
+  "retrieval_method": "Python urllib direct HTTPS; extracted visible page text, no new physical measurements",
+  "web_tool_boundary": "本次 web.run 搜索和打开未取得可供引用的可见结果；以下内容通过直接 HTTPS 独立核对。",
+  "sources": [
+    {
+      "publisher": "NI",
+      "title": "Cabling and Current-Resistance Loss Considerations for Programmable DC Power Supplies and Precision DC Sources",
+      "url": "https://www.ni.com/en/shop/electronic-test-instrumentation/power-supplies-and-loads/what-are-programmable-power-supplies/cabling-and-current-resistance-loss-considerations-for-programma.html",
+      "result": "retrieved",
+      "page_updated_label": "Updated Sep 23, 2026",
+      "locations": ["Current-Resistance Loss", "Calculating Maximum Voltage Drop"],
+      "verified_summary": "连接电源与负载的导线会产生由导线电阻及通过电流决定的压降；线规和长度影响导线电阻。应按导线电流和电阻计算压降。",
+      "boundary": "一般供电测量资料，不是本机线规、电流、接头阻值或电源型号验收。"
+    },
+    {
+      "publisher": "Fluke",
+      "title": "Diagnosing Voltage Drops: Electrical Automotive Troubleshooting",
+      "url": "https://www.fluke.com/en-us/learn/blog/automotive/electrical-automotive-troubleshooting",
+      "result": "retrieved",
+      "locations": ["Ohm's Law: V = I × R", "Symptoms of Voltage Drop", "Resistance in conductors", "Ground-side voltage drop"],
+      "verified_summary": "直流压降按欧姆定律计算；腐蚀、松动连接或导线损伤会增加电阻，负极回路的压降也需排查。",
+      "boundary": "汽车案例只支持一般电路与测量原则；不把其负载电流、具体阈值及固定负载举例套给本机舵机。"
+    }
+  ],
+  "unverified": [
+    "未取得本机动作电流、接点电压或波形。",
+    "未据上述资料认定本机存在某个松动或氧化接头。"
+  ]
+}

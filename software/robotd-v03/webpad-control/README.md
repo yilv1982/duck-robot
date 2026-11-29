@@ -8,7 +8,7 @@
 - 当前加载开关 true；动态动作开关仍 false、确认卸力，六模型已加载、五绑定无错。robotd/Studio active/enabled。重启始终先卸力，用户需显式站起/开始走；本工具不代执行。
 - 最终配置备份：`/etc/robot/feetech-ft5/backup-before-webpad-policy-20261101T080359146909Z/`。若将来回退，须先查当时用户动作/支撑、并发参数与标定，不能直接覆盖整份旧文件。
 
-网页入口 `http://192.168.1.35:8000/#/pad` 无需蓝牙配对。图中 A=地面捡取、X=前滚翻、LB/RB=左右脚踢、十字键下=起坐。键盘 W/S 前后、A/D 平移、Q/E 转向；Esc 松开速度输入，空格／Select 为卸力。
+网页入口 `http://192.168.5.33:8000/#/pad`（2026-11-27 新地址；旧 `192.168.1.35` 作废）无需蓝牙配对。图中 A=地面捡取、X=前滚翻、LB/RB=左右脚踢、十字键下=起坐。键盘 W/S 前后、A/D 平移、Q/E 转向；Esc 松开速度输入，空格／Select 为卸力。
 
 - [需求、授权与方案](../../../docs/specs/20261101-webpad-policy-enable/spec.md)
 - [研究、来源与全部证据](../../../docs/references/飞特策略模型上机核对/webpad-models-check-20261101.md)

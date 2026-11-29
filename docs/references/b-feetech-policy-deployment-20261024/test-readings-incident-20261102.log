@@ -1,0 +1,1450 @@
+2026-11-01T17:08:18.636170+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:08:18.631+00:00 [robotd] 开始订阅实时状态（10 Hz，1 个页面在看）
+2026-11-01T17:08:18.958104+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:08:18.954+00:00 [手柄] 手柄按键绑定：a=ground_pick、x=roulade、lb=kick_left、rb=kick_right、dpad_down=sit_toggle · 步骤：pad.bindings
+2026-11-01T17:08:18.963617+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:08:18.962+00:00 [手柄][警告] 读不到手柄按键（padd 旁路）：连不上 padd 的按键旁路（/run/padd/pad.sock）：padd 可能没在跑，或者这版 padd 没开旁路；网页上看不到实时按键，手柄本身照常能用 · 卡在：pad.input · 建议：padd 只在主程序跑着时才在
+2026-11-01T17:08:20.712169+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:08:20.710+00:00 [连接] 页面断开（电脑 192.168.1.34，还剩 3 个）
+2026-11-01T17:08:21.516723+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:08:21.514+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 4 个）
+2026-11-01T17:08:25.255526+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:08:25.254+00:00 [命令] → 站起来（电脑 192.168.1.34） · 步骤：robot.init
+2026-11-01T17:08:25.265060+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:08:25.260+00:00 [命令] ← 站起来 成功 · 5 ms · 步骤：robot.init · 原文：{"accepted": true}
+2026-11-01T17:08:34.158460+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:08:34.156+00:00 [命令] → 开始走（电脑 192.168.1.34） · 步骤：robot.enable · 原文：{"on": true, "toggle": false}
+2026-11-01T17:08:34.169304+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:08:34.167+00:00 [命令] ← 开始走 成功 · 10 ms · enabled — driving · 步骤：robot.enable · 原文：{"accepted": true, "reason": "enabled — driving"}
+2026-11-01T17:08:37.644328+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:08:37.640+00:00 [手柄] 网页遥控开始开（电脑 192.168.1.34，robot.move）
+2026-11-01T17:08:40.187543+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:08:40.184+00:00 [手柄] 网页遥控松开了
+2026-11-01T17:08:57.336022+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:08:57.332+00:00 [手柄] 电脑 192.168.1.34离开了手柄区：滚出了手柄这一块
+2026-11-01T17:09:14.394086+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:09:14.392+00:00 [电池][警告] 15 颗舵机都读不到电压超过 10 秒：电量重新估算 · 建议：舵机断电了（拔电池、换电池）或者总线断了；读数回来后先显示「估算中」30 秒 · 现场：{"last_pct": 8}
+2026-11-01T17:09:41.878983+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:09:41.875+00:00 [手柄][警告] 读不到手柄按键（padd 旁路）：连不上 padd 的按键旁路（/run/padd/pad.sock）：padd 可能没在跑，或者这版 padd 没开旁路；网页上看不到实时按键，手柄本身照常能用 · 卡在：pad.input · 建议：padd 只在主程序跑着时才在
+2026-11-01T17:09:47.305859+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:09:47.304+00:00 [命令] → 停下：先把速度清零（电脑 192.168.1.34） · 步骤：robot.stop
+2026-11-01T17:09:47.316601+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:09:47.312+00:00 [命令] ← 停下：先把速度清零 成功 · 8 ms · 步骤：robot.stop · 原文：{"accepted": true}
+2026-11-01T17:09:47.321892+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:09:47.320+00:00 [命令] → 停下（站好）（电脑 192.168.1.34） · 步骤：robot.enable · 原文：{"on": false, "toggle": false}
+2026-11-01T17:09:47.331214+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:09:47.328+00:00 [命令] ← 停下（站好） 成功 · 7 ms · disabled — returning to the home pose · 步骤：robot.enable · 原文：{"accepted": true, "reason": "disabled — returning to the home pose"}
+2026-11-01T17:10:00.045224+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:10:00.037+00:00 [手柄] 电脑 192.168.1.34离开了手柄区：滚出了手柄这一块
+2026-11-01T17:10:00.540163+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:10:00.538+00:00 [电池] 电量估算起步：走路中 6.80 V（负载电压，偏低） → 约 2% · 建议：查表估的，误差约 ±15%；读数校准 +0.00 V · 现场：{"mode": "load_rough", "pct": 2, "cls": "heavy", "source": "robotd", "basis_v": 6.8, "cal": 0.0, "calm_points": 0, "samples": 16}
+2026-11-01T17:10:13.567228+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:10:13.566+00:00 [robotd] 没人在看了，停止订阅
+2026-11-01T17:10:30.627700+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:10:30.624+00:00 [电池][错误] 电压很低：最近 30 秒都在 6.9 V 以下（最低 6.62 V） · 建议：先停下、坐下，准备充电；只警告：没电时鸭子不会自己停，用完关电源、拔电池（挂着卸力也在耗电） · 现场：{"mode": "load_rough", "pct": 2, "cls": "light", "source": "robotd", "basis_v": 6.622, "cal": 0.0, "calm_points": 0, "samples": 44}
+2026-11-01T17:10:43.956701+0000 radxa-zero3 sshd[893]: Received disconnect from 192.168.1.34 port 53331:11: disconnected by user
+2026-11-01T17:10:43.957626+0000 radxa-zero3 sshd[893]: Disconnected from user radxa 192.168.1.34 port 53331
+2026-11-01T17:11:00.730752+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:11:00.722+00:00 [电池][警告] 电量到提醒线 30%：现在约 1% · 建议：准备充电；站着 / 坐着时 6.63 V · 现场：{"mode": "calm", "pct": 1, "cls": "light", "source": "robotd", "basis_v": 6.633, "cal": 0.0, "calm_points": 15, "samples": 73}
+2026-11-01T17:11:10.521386+0000 radxa-zero3 sudo[911]:    radxa : PWD=/home/radxa ; USER=root ; COMMAND=/usr/bin/python3 -c 'import
+2026-11-01T17:11:10.521435+0000 radxa-zero3 sudo[911]:    radxa : (command continued) base64;exec(compile(base64.b64decode(\'IiIiUmVhZC1vbmx5IGluY2lkZW50IGNvbGxlY3Rpb24gb24gUmFkeGE7IEpTT04gdG8gc3Rkb3V0LCBubyBSUEMgb3IgYWN0aW9ucy4iIiIKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUsIHRpbWV6b25lCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3VicHJvY2VzcwoKCmRlZiBjb21tYW5kKGFyZ3YsIHRpbWVvdXQ9MTUpOgogICAgdHJ5OgogICAgICAgIHAgPSBzdWJwcm9jZXNzLnJ1bihhcmd2LCBjYXB0dXJlX291dHB1dD1UcnVlLCB0aW1lb3V0PXRpbWVvdXQpCiAgICAgICAgcmV0dXJuIHsiYXJndiI6IGFyZ3YsICJyYyI6IHAucmV0dXJuY29kZSwKICAgICAgICAgICAgICAgICJzdGRvdXQiOiBwLnN0ZG91dC5kZWNvZGUoInV0Zi04IiwgInJlcGxhY2UiKSwKICAgICAgICAgICAgICAgICJzdGRlcnIiOiBwLnN0ZGVyci5kZWNvZGUoInV0Zi04IiwgInJlcGxhY2UiKX0KICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICByZXR1cm4geyJhcmd2IjogYXJndiwgImVycm9yIjogc3RyKGUpfQoKCmRlZiByZWFkKHBhdGgsIGxpbWl0PTJfMDAwXzAwMCk6CiAgICB0cnk6CiAgICAgICAgcCA9IFBhdGgocGF0aCkKICAgICAgICB3aXRoIHAub3BlbigicmIiKSBhcyBmOgogICAgICAgICAgICBzaXplI
+2026-11-01T17:11:10.521454+0000 radxa-zero3 sudo[911]:    radxa : (command continued) D0gcC5zdGF0KCkuc3Rfc2l6ZQogICAgICAgICAgICBpZiBzaXplID4gbGltaXQ6CiAgICAgICAgICAgICAgICBmLnNlZWsoc2l6ZSAtIGxpbWl0KQogICAgICAgICAgICBkYXRhID0gZi5yZWFkKGxpbWl0KQogICAgICAgIHJldHVybiB7InNpemUiOiBzaXplLCAidGFpbF9vbmx5Ijogc2l6ZSA+IGxpbWl0LAogICAgICAgICAgICAgICAgInRleHQiOiBkYXRhLmRlY29kZSgidXRmLTgiLCAicmVwbGFjZSIpfQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgIHJldHVybiB7ImVycm9yIjogc3RyKGUpfQoKCm91dCA9IHsidXRjIjogZGF0ZXRpbWUubm93KHRpbWV6b25lLnV0YykuaXNvZm9ybWF0KCksICJjb21tYW5kcyI6IHt9LCAiZmlsZXMiOiB7fX0KY29tbWFuZHMgPSB7CiAgICAiY2xvY2siOiBbImRhdGUiLCAiLUlzZWNvbmRzIl0sCiAgICAidXB0aW1lIjogWyJ1cHRpbWUiXSwKICAgICJib290cyI6IFsiam91cm5hbGN0bCIsICItLWxpc3QtYm9vdHMiLCAiLS1uby1wYWdlciJdLAogICAgInNlcnZpY2VzIjogWyJzeXN0ZW1jdGwiLCAic2hvdyIsICJyb2JvdGQuc2VydmljZSIsICJtaWNyb2R1Y2stc3R1ZGlvLnNlcnZpY2UiLAogICAgICAgICAgICAgICAgICItcCIsICJNYWluUElEIiwgIi1wIiwgIkFjdGl2ZVN0YXRlIiwgIi1wIiwgIlVuaXRGaWxlU3RhdGUiLCAiLXAiLCAiTlJlc3RhcnRzIiwKICAgICAgI
+2026-11-01T17:11:10.521505+0000 radxa-zero3 sudo[911]:    radxa : (command continued) CAgICAgICAgICAiLXAiLCAiUmVzdWx0IiwgIi1wIiwgIkV4ZWNNYWluU3RhdHVzIiwgIi1wIiwgIkV4ZWNNYWluQ29kZSIsCiAgICAgICAgICAgICAgICAgIi1wIiwgIkV4ZWNNYWluU3RhcnRUaW1lc3RhbXAiLCAiLXAiLCAiRXhlY1N0YXJ0IiwgIi1wIiwgIldvcmtpbmdEaXJlY3RvcnkiXSwKICAgICJpbmNpZGVudCI6IFsiam91cm5hbGN0bCIsICItLXNpbmNlIiwgIjIwMjYtMTEtMDEgMTY6MzA6MDAgVVRDIiwgIi0tbm8tcGFnZXIiLCAiLW8iLCAic2hvcnQtaXNvLXByZWNpc2UiLCAiLW4iLCAiNzAwMCJdLAogICAgInByZXZpb3VzX2tlcm5lbCI6IFsiam91cm5hbGN0bCIsICItYiIsICItMSIsICItayIsICItLW5vLXBhZ2VyIiwgIi1vIiwgInNob3J0LWlzby1wcmVjaXNlIiwgIi1uIiwgIjE4MDAiXSwKICAgICJjdXJyZW50X2tlcm5lbCI6IFsiam91cm5hbGN0bCIsICItYiIsICIwIiwgIi1rIiwgIi0tbm8tcGFnZXIiLCAiLW8iLCAic2hvcnQtaXNvLXByZWNpc2UiLCAiLW4iLCAiMTAwMCJdLAogICAgImNvcmVfbGlzdCI6IFsiY29yZWR1bXBjdGwiLCAiLS1uby1wYWdlciIsICJsaXN0IiwgIi0tc2luY2UiLCAiMjAyNi0xMS0wMSAxNjozMDowMCBVVEMiXSwKICAgICJsYXN0IjogWyJsYXN0IiwgIi14IiwgIi1uIiwgIjE1Il0sCiAgICAibWVtb3J5IjogWyJmcmVlIiwgIi1tIl0sCiAgICAic3RvcmFnZSI6IFsiZGYiL
+2026-11-01T17:11:10.521525+0000 radxa-zero3 sudo[911]:    radxa : (command continued) CAiLWgiLCAiLyIsICIvdmFyL2xvZyIsICIvaG9tZS9yYWR4YS9zdHVkaW8tZGV2L2xvZ3MiXSwKICAgICJqb3VybmFsX2NvbmZpZyI6IFsic3lzdGVtZC1hbmFseXplIiwgImNhdC1jb25maWciLCAic3lzdGVtZC9qb3VybmFsZC5jb25mIl0sCn0KZm9yIGtleSwgYXJndiBpbiBjb21tYW5kcy5pdGVtcygpOgogICAgb3V0WyJjb21tYW5kcyJdW2tleV0gPSBjb21tYW5kKGFyZ3YpCmZvciBuYW1lIGluIFsiL3Byb2Mvc3lzL2tlcm5lbC9yYW5kb20vYm9vdF9pZCIsICIvcHJvYy91cHRpbWUiLCAiL2V0Yy9yb2JvdC9mZWV0ZWNoLWZ0NS9yb2JvdGQudG9tbCJdOgogICAgb3V0WyJmaWxlcyJdW25hbWVdID0gcmVhZChuYW1lKQpmb3IgZGlyZWN0b3J5LCBwYXR0ZXJuIGluIFsKICAgICgiL2hvbWUvcmFkeGEvc3R1ZGlvLWRldi9sb2dzIiwgInN0dWRpby0yMDI2LTExLTBbMTJdLmxvZyIpLAogICAgKCIvc3lzL2ZzL3BzdG9yZSIsICIqIiksICgiL3Zhci9saWIvc3lzdGVtZC9wc3RvcmUiLCAiKiIpLAogICAgKCIvc3lzL2NsYXNzL3RoZXJtYWwiLCAidGhlcm1hbF96b25lKi90ZW1wIiksCiAgICAoIi9zeXMvY2xhc3MvdGhlcm1hbCIsICJ0aGVybWFsX3pvbmUqL3RyaXBfcG9pbnRfKl90ZW1wIiksCiAgICAoIi9zeXMvY2xhc3MvdGhlcm1hbCIsICJ0aGVybWFsX3pvbmUqL3RyaXBfcG9pbnRfKl90eXBlIiksCiAgICAoIi9zeXMvZ
+2026-11-01T17:11:10.521539+0000 radxa-zero3 sudo[911]:    radxa : (command continued) GV2aWNlcy9zeXN0ZW0vY3B1L2NwdWZyZXEiLCAicG9saWN5Ki9zY2FsaW5nX2N1cl9mcmVxIiksCl06CiAgICB0cnk6CiAgICAgICAgcGF0aHMgPSBzb3J0ZWQoUGF0aChkaXJlY3RvcnkpLmdsb2IocGF0dGVybikpCiAgICAgICAgb3V0LnNldGRlZmF1bHQoImxpc3RpbmdzIiwge30pW2RpcmVjdG9yeSArICIvIiArIHBhdHRlcm5dID0gW3N0cihwKSBmb3IgcCBpbiBwYXRoc10KICAgICAgICBmb3IgcCBpbiBwYXRoczoKICAgICAgICAgICAgaWYgcC5pc19maWxlKCk6CiAgICAgICAgICAgICAgICBvdXRbImZpbGVzIl1bc3RyKHApXSA9IHJlYWQocCkKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBvdXQuc2V0ZGVmYXVsdCgibGlzdGluZ19lcnJvcnMiLCB7fSlbZGlyZWN0b3J5XSA9IHN0cihlKQpiaW5hcnkgPSBQYXRoKCIvb3B0L3JvYm90L2RhZW1vbi9jdXJyZW50L2Jpbi9yb2JvdGQiKQp0cnk6CiAgICBvdXRbImJpbmFyeSJdID0geyJwYXRoIjogc3RyKGJpbmFyeS5yZXNvbHZlKCkpLCAic2hhMjU2IjogaGFzaGxpYi5zaGEyNTYoYmluYXJ5LnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCl9CmV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgIG91dFsiYmluYXJ5Il0gPSB7ImVycm9yIjogc3RyKGUpfQpwcmludChqc29uLmR1bXBzKG91dCwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikpCg==\'),"read
+2026-11-01T17:11:10.521553+0000 radxa-zero3 sudo[911]:    radxa : (command continued) only-fall-collector","exec"))'
+2026-11-01T17:11:10.523773+0000 radxa-zero3 sudo[911]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-01T17:11:10.816463+0000 radxa-zero3 sshd[906]: Received disconnect from 192.168.1.34 port 54070:11: disconnected by user
+2026-11-01T17:11:10.816843+0000 radxa-zero3 sshd[906]: Disconnected from user radxa 192.168.1.34 port 54070
+2026-11-01T17:11:11.666767+0000 radxa-zero3 sudo[911]: pam_unix(sudo:session): session closed for user root
+2026-11-01T17:11:11.675321+0000 radxa-zero3 sshd[909]: Received disconnect from 192.168.1.34 port 54071:11: disconnected by user
+2026-11-01T17:11:11.675709+0000 radxa-zero3 sshd[909]: Disconnected from user radxa 192.168.1.34 port 54071
+2026-11-01T17:11:37.428410+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:11:37.427+00:00 [robotd] 开始订阅实时状态（10 Hz，1 个页面在看）
+2026-11-01T17:11:37.772772+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:11:37.768+00:00 [手柄][警告] 读不到手柄按键（padd 旁路）：连不上 padd 的按键旁路（/run/padd/pad.sock）：padd 可能没在跑，或者这版 padd 没开旁路；网页上看不到实时按键，手柄本身照常能用 · 卡在：pad.input · 建议：padd 只在主程序跑着时才在
+2026-11-01T17:11:37.929135+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:11:37.927+00:00 [手柄] 电脑 192.168.1.34离开了手柄区：滚出了手柄这一块
+2026-11-01T17:11:45.376462+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:11:45.365+00:00 [手柄] 电脑 192.168.1.34离开了手柄区：切到了别的页（#/logs）
+2026-11-01T17:11:45.888050+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:11:45.885+00:00 [电池][错误] 电量到红线 15%：现在约 1% · 建议：该充电了；只警告：没电时鸭子不会自己停，用完关电源、拔电池（挂着卸力也在耗电） · 现场：{"mode": "calm", "pct": 1, "cls": "heavy", "source": "robotd", "basis_v": 6.844, "cal": 0.0, "calm_points": 50, "samples": 117}
+2026-11-01T17:12:43.527201+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:12:43.525+00:00 [robotd] 没人在看了，停止订阅
+2026-11-01T17:13:11.127029+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:13:11.122+00:00 [robotd] 开始订阅实时状态（10 Hz，1 个页面在看）
+2026-11-01T17:13:12.375895+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:13:12.373+00:00 [命令] → 卸力（电脑 192.168.1.34） · 步骤：robot.relax
+2026-11-01T17:13:12.391255+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:13:12.390+00:00 [命令] ← 卸力 成功 · 16 ms · 已发出，等回读确认 · 步骤：robot.relax · 原文：{"accepted": true}
+2026-11-01T17:13:12.528199+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:13:12.525+00:00 [安全] 卸力已确认（按下到确认 152 ms） · 步骤：busStatus 回读
+2026-11-01T17:13:19.146720+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:13:19.145+00:00 [手柄][警告] 读不到手柄按键（padd 旁路）：连不上 padd 的按键旁路（/run/padd/pad.sock）：padd 可能没在跑，或者这版 padd 没开旁路；网页上看不到实时按键，手柄本身照常能用 · 卡在：pad.input · 建议：padd 只在主程序跑着时才在
+2026-11-01T17:13:31.125738+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:13:31.118+00:00 [手柄] 电脑 192.168.1.34离开了手柄区：滚出了手柄这一块
+2026-11-01T17:13:31.908513+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:13:31.907+00:00 [命令] → 卸力（电脑 192.168.1.34） · 步骤：robot.relax
+2026-11-01T17:13:31.932721+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:13:31.931+00:00 [命令] ← 卸力 成功 · 23 ms · 已发出，等回读确认 · 步骤：robot.relax · 原文：{"accepted": true}
+2026-11-01T17:13:31.956144+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:13:31.954+00:00 [安全] 卸力已确认（按下到确认 47 ms） · 步骤：busStatus 回读
+2026-11-01T17:13:43.699847+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:13:43.696+00:00 [命令] → 站起来（电脑 192.168.1.34） · 步骤：robot.init
+2026-11-01T17:13:43.714061+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:13:43.712+00:00 [命令] ← 站起来 成功 · 15 ms · 步骤：robot.init · 原文：{"accepted": true}
+2026-11-01T17:16:50.477412+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:16:50.475+00:00 [手柄] 电脑 192.168.1.34离开了手柄区：页面转到后台
+2026-11-01T17:16:50.594780+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:16:50.590+00:00 [电池] 电压回到 7.14 V，负载线提醒收起 · 现场：{"mode": "calm", "pct": 5, "cls": "heavy", "source": "robotd", "basis_v": 7.011, "cal": 0.0, "calm_points": 29, "samples": 347}
+2026-11-01T17:17:00.569557+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:17:00.566+00:00 [robotd] 没人在看了，停止订阅
+-- Boot 327e05b9bd6a41999ae99f5e68e98222 --
+2026-11-01T17:19:04.695229+0000 radxa-zero3 systemd[531]: Queued start job for default target default.target.
+2026-11-01T17:19:04.727606+0000 radxa-zero3 systemd[531]: Created slice app.slice - User Application Slice.
+2026-11-01T17:19:04.731213+0000 radxa-zero3 systemd[531]: Created slice session.slice - User Core Session Slice.
+2026-11-01T17:19:04.739711+0000 radxa-zero3 systemd[531]: drkonqi-coredump-cleanup.timer - Cleanup lingering KCrash metadata was skipped because of an unmet condition check (ConditionPathExistsGlob=/home/radxa/.cache/kcrash-metadata/*.ini).
+2026-11-01T17:19:04.740087+0000 radxa-zero3 systemd[531]: Reached target paths.target - Paths.
+2026-11-01T17:19:04.740444+0000 radxa-zero3 systemd[531]: Reached target timers.target - Timers.
+2026-11-01T17:19:04.760593+0000 radxa-zero3 systemd[531]: Starting dbus.socket - D-Bus User Message Bus Socket...
+2026-11-01T17:19:04.781077+0000 radxa-zero3 systemd[531]: Listening on drkonqi-coredump-launcher.socket - Socket to launch DrKonqi for a systemd-coredump crash.
+2026-11-01T17:19:04.783007+0000 radxa-zero3 systemd[531]: Listening on pipewire-pulse.socket - PipeWire PulseAudio.
+2026-11-01T17:19:04.785568+0000 radxa-zero3 systemd[531]: Listening on pipewire.socket - PipeWire Multimedia System Socket.
+2026-11-01T17:19:04.786765+0000 radxa-zero3 systemd[531]: Listening on pk-debconf-helper.socket - debconf communication socket.
+2026-11-01T17:19:04.807235+0000 radxa-zero3 systemd[531]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+2026-11-01T17:19:04.813560+0000 radxa-zero3 systemd[531]: Reached target sockets.target - Sockets.
+2026-11-01T17:19:04.813796+0000 radxa-zero3 systemd[531]: Reached target basic.target - Basic System.
+2026-11-01T17:19:04.814271+0000 radxa-zero3 systemd[531]: drkonqi-coredump-cleanup.service - Cleanup lingering KCrash metadata was skipped because of an unmet condition check (ConditionPathExistsGlob=/home/radxa/.cache/kcrash-metadata/*.ini).
+2026-11-01T17:19:04.845990+0000 radxa-zero3 systemd[531]: Started pipewire.service - PipeWire Multimedia Service.
+2026-11-01T17:19:04.852885+0000 radxa-zero3 systemd[531]: Started wireplumber.service - Multimedia Service Session Manager.
+2026-11-01T17:19:04.860852+0000 radxa-zero3 systemd[531]: Started pipewire-pulse.service - PipeWire PulseAudio.
+2026-11-01T17:19:04.861735+0000 radxa-zero3 systemd[531]: Reached target default.target - Main User Target.
+2026-11-01T17:19:04.862203+0000 radxa-zero3 systemd[531]: Startup finished in 1.050s.
+-- Boot 9347aa9cd72840b7a6222580c1e92eb7 --
+2026-11-01T17:19:04.976814+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:19:04.974+00:00 [robotd] 开始订阅实时状态（10 Hz，1 个页面在看）
+-- Boot 327e05b9bd6a41999ae99f5e68e98222 --
+2026-11-01T17:19:05.077488+0000 radxa-zero3 systemd[531]: Starting dbus.service - D-Bus User Message Bus...
+2026-11-01T17:19:05.164957+0000 radxa-zero3 systemd[531]: Started dbus.service - D-Bus User Message Bus.
+2026-11-01T17:19:05.171682+0000 radxa-zero3 pipewire[561]: mod.rt: Can't find org.freedesktop.portal.Desktop. Is xdg-desktop-portal running?
+2026-11-01T17:19:05.171837+0000 radxa-zero3 pipewire[561]: mod.rt: found session bus but no portal
+2026-11-01T17:19:05.185405+0000 radxa-zero3 wireplumber[562]: Can't find org.freedesktop.portal.Desktop. Is xdg-desktop-portal running?
+2026-11-01T17:19:05.185516+0000 radxa-zero3 wireplumber[562]: found session bus but no portal
+2026-11-01T17:19:05.186896+0000 radxa-zero3 pipewire-pulse[563]: mod.rt: Can't find org.freedesktop.portal.Desktop. Is xdg-desktop-portal running?
+2026-11-01T17:19:05.187045+0000 radxa-zero3 pipewire-pulse[563]: mod.rt: found session bus but no portal
+2026-11-01T17:19:05.228272+0000 radxa-zero3 systemd[531]: Reached target bluetooth.target - Bluetooth.
+-- Boot 9347aa9cd72840b7a6222580c1e92eb7 --
+2026-11-01T17:19:05.324684+0000 radxa-zero3 python3.13[480]: 2026-11-01T17:19:05.319+00:00 [手柄] 电脑 192.168.1.34离开了手柄区：页面转到后台
+-- Boot 327e05b9bd6a41999ae99f5e68e98222 --
+2026-11-01T17:19:05.500057+0000 radxa-zero3 pipewire[561]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:19:05.500560+0000 radxa-zero3 pipewire[561]: mod.rt: could not set nice-level to -11: Permission denied
+2026-11-01T17:19:05.518820+0000 radxa-zero3 wireplumber[562]: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:19:05.519281+0000 radxa-zero3 wireplumber[562]: could not set nice-level to -11: Permission denied
+2026-11-01T17:19:05.534342+0000 radxa-zero3 pipewire-pulse[563]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:19:05.534754+0000 radxa-zero3 pipewire-pulse[563]: mod.rt: could not set nice-level to -11: Permission denied
+2026-11-01T17:19:05.598884+0000 radxa-zero3 wireplumber[562]: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:19:05.599035+0000 radxa-zero3 wireplumber[562]: could not make thread 600 realtime using RTKit: Permission denied
+2026-11-01T17:19:05.637773+0000 radxa-zero3 pipewire[561]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:19:05.637902+0000 radxa-zero3 pipewire[561]: mod.rt: could not make thread 605 realtime using RTKit: Permission denied
+2026-11-01T17:19:05.676543+0000 radxa-zero3 pipewire-pulse[563]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:19:05.676702+0000 radxa-zero3 pipewire-pulse[563]: mod.rt: could not make thread 608 realtime using RTKit: Permission denied
+2026-11-01T17:19:05.767177+0000 radxa-zero3 wireplumber[562]: SPA handle 'api.libcamera.enum.manager' could not be loaded; is it installed?
+2026-11-01T17:19:05.767282+0000 radxa-zero3 wireplumber[562]: PipeWire's libcamera SPA missing or broken. libcamera not supported.
+2026-11-01T17:19:05.975795+0000 radxa-zero3 wireplumber[562]: GetManagedObjects() failed: org.freedesktop.DBus.Error.NameHasNoOwner
+2026-11-01T17:19:12.886993+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:19:12.886+00:00 [系统] 依赖：starlette 0.46.1 · uvicorn 0.32.0 · 来自 /home/radxa/studio-dev/deps
+2026-11-01T17:19:12.895005+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:19:12.894+00:00 [系统] 没设密码：同一个网络里打开网页就能用（想加密码：更多 → 登录密码） · 建议：网页里设，或者用 radxa 用户运行：python3 -I /home/radxa/studio-dev/run.py set-password（别用 sudo）
+2026-11-01T17:19:13.449180+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:19:13.411+00:00 [系统] 网页地址：http://<鸭子 IP>:8000/
+2026-11-01T17:19:13.957906+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:19:13.957+00:00 [系统] Studio 0.1.0-dev 启动 · Python 3.13.18 · radxa-zero3
+2026-11-01T17:19:13.974430+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:19:13.973+00:00 [手柄][警告] configd 的 system.info 读不到 · 原文：/run/configd.sock 不在（主程序没在跑） · 建议：有的鸭子关掉了 configd；不影响站和走，只是手柄那一栏显示「不知道」
+2026-11-01T17:19:13.977585+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:19:13.976+00:00 [手柄][警告] configd 的 pad.status 读不到 · 原文：/run/configd.sock 不在（主程序没在跑） · 建议：有的鸭子关掉了 configd；不影响站和走，只是手柄那一栏显示「不知道」
+2026-11-01T17:19:14.103602+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:19:14.102+00:00 [robotd][警告] 主程序的接口版本是 43，Studio 按 42 写的 · 建议：一般能用；哪个功能出错，会在那个功能上报出来
+2026-11-01T17:19:14.149481+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:19:14.148+00:00 [robotd] 连上主程序（接口 v43，版本 0.15.1）
+2026-11-01T17:19:14.165651+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:19:14.164+00:00 [robotd][警告] 主程序版本 0791fcd-feetech-qinmo-control.47+duck-recovery.1 Studio 还没核对过 · 建议：只读显示和卸力照常；以后的运动按钮会先置灰
+2026-11-01T17:19:14.271642+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:19:14.270+00:00 [手柄] Studio 连上主程序：发了一次 robot.pose {"active": false}（清掉上一次可能留下的身体模式）
+2026-11-01T17:21:01.335466+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:01.334+00:00 [电池] 电量估算起步：卸力时 7.40 V → 约 28% · 建议：查表估的，误差约 ±15%；读数校准 +0.00 V · 现场：{"mode": "calm", "pct": 28, "cls": "rest", "source": "robotd", "basis_v": 7.4, "cal": 0.0, "calm_points": 1, "samples": 30}
+2026-11-01T17:21:04.185812+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:04.185+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 1 个）
+2026-11-01T17:21:04.252717+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:04.251+00:00 [robotd] 开始订阅实时状态（10 Hz，1 个页面在看）
+2026-11-01T17:21:04.640906+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:04.639+00:00 [手柄] 电脑 192.168.1.34离开了手柄区：滚出了手柄这一块
+2026-11-01T17:21:06.338304+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:06.337+00:00 [手柄] 手柄按键绑定：a=ground_pick、x=roulade、lb=kick_left、rb=kick_right、dpad_down=sit_toggle · 步骤：pad.bindings
+2026-11-01T17:21:06.345590+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:06.344+00:00 [手柄][警告] 读不到手柄按键（padd 旁路）：连不上 padd 的按键旁路（/run/padd/pad.sock）：padd 可能没在跑，或者这版 padd 没开旁路；网页上看不到实时按键，手柄本身照常能用 · 卡在：pad.input · 建议：padd 只在主程序跑着时才在
+2026-11-01T17:21:08.578578+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:08.575+00:00 [命令] → 站起来（电脑 192.168.1.34） · 步骤：robot.init
+2026-11-01T17:21:08.585194+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:08.583+00:00 [命令] ← 站起来 成功 · 7 ms · 步骤：robot.init · 原文：{"accepted": true}
+2026-11-01T17:21:08.967162+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:08.966+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 2 个）
+2026-11-01T17:21:19.118610+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:19.117+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 3 个）
+2026-11-01T17:21:20.447395+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:20.446+00:00 [命令] → 开始走（电脑 192.168.1.34） · 步骤：robot.enable · 原文：{"on": true, "toggle": false}
+2026-11-01T17:21:20.459237+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:20.457+00:00 [命令] ← 开始走 成功 · 11 ms · enabled — driving · 步骤：robot.enable · 原文：{"accepted": true, "reason": "enabled — driving"}
+2026-11-01T17:21:22.352326+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:22.350+00:00 [手柄] 网页遥控开始开（电脑 192.168.1.34，robot.move）
+2026-11-01T17:21:23.984034+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:23.982+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 4 个）
+2026-11-01T17:21:24.314694+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:24.309+00:00 [手柄] 网页遥控松开了
+2026-11-01T17:21:40.501494+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:21:40.498+00:00 [电池][警告] 电压读数一下子掉了 1 V 以上 · 原文：这一秒 6.30 V，最近一分钟中位 7.39 V；15 颗：[6.3, 6.2, 6.2, 6.1, 6.2, 6.3, 6.6, 6.8, 7.0, 6.7, 6.3, 6.3, 6.3, 6.2, 6.2] · 建议：一两秒的话不影响电量估算；经常出现要查电池接头和总线（看 15 颗原值分得清是真掉电还是读坏了） · 现场：{"cls": "light", "source": "robotd"}
+2026-11-01T17:22:01.610995+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:22:01.608+00:00 [电池][警告] 电量到提醒线 30%：现在约 28% · 建议：准备充电；卸力时 7.40 V · 现场：{"mode": "calm", "pct": 28, "cls": "light", "source": "robotd", "basis_v": 7.4, "cal": 0.0, "calm_points": 10, "samples": 71}
+2026-11-01T17:22:20.950871+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:22:20.949+00:00 [命令] → 停下：先把速度清零（电脑 192.168.1.34） · 步骤：robot.stop
+2026-11-01T17:22:20.959411+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:22:20.956+00:00 [命令] ← 停下：先把速度清零 成功 · 6 ms · 步骤：robot.stop · 原文：{"accepted": true}
+2026-11-01T17:22:20.965937+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:22:20.963+00:00 [命令] → 停下（站好）（电脑 192.168.1.34） · 步骤：robot.enable · 原文：{"on": false, "toggle": false}
+2026-11-01T17:22:20.975000+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:22:20.971+00:00 [命令] ← 停下（站好） 成功 · 7 ms · disabled — returning to the home pose · 步骤：robot.enable · 原文：{"accepted": true, "reason": "disabled — returning to the home pose"}
+2026-11-01T17:22:26.794553+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:22:26.792+00:00 [手柄] 电脑 192.168.1.34离开了手柄区：页面转到后台
+2026-11-01T17:22:36.805060+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:22:36.803+00:00 [robotd] 没人在看了，停止订阅
+-- Boot a70a0f93d332406aa75bad464ee4af40 --
+2026-11-01T17:23:30.184629+0000 radxa-zero3 systemd[497]: Queued start job for default target default.target.
+2026-11-01T17:23:30.221554+0000 radxa-zero3 systemd[497]: Created slice app.slice - User Application Slice.
+2026-11-01T17:23:30.224454+0000 radxa-zero3 systemd[497]: Created slice session.slice - User Core Session Slice.
+2026-11-01T17:23:30.231212+0000 radxa-zero3 systemd[497]: drkonqi-coredump-cleanup.timer - Cleanup lingering KCrash metadata was skipped because of an unmet condition check (ConditionPathExistsGlob=/home/radxa/.cache/kcrash-metadata/*.ini).
+2026-11-01T17:23:30.231590+0000 radxa-zero3 systemd[497]: Reached target paths.target - Paths.
+2026-11-01T17:23:30.231887+0000 radxa-zero3 systemd[497]: Reached target timers.target - Timers.
+2026-11-01T17:23:30.247361+0000 radxa-zero3 systemd[497]: Starting dbus.socket - D-Bus User Message Bus Socket...
+2026-11-01T17:23:30.260638+0000 radxa-zero3 systemd[497]: Listening on drkonqi-coredump-launcher.socket - Socket to launch DrKonqi for a systemd-coredump crash.
+2026-11-01T17:23:30.262243+0000 radxa-zero3 systemd[497]: Listening on pipewire-pulse.socket - PipeWire PulseAudio.
+2026-11-01T17:23:30.263466+0000 radxa-zero3 systemd[497]: Listening on pipewire.socket - PipeWire Multimedia System Socket.
+2026-11-01T17:23:30.264630+0000 radxa-zero3 systemd[497]: Listening on pk-debconf-helper.socket - debconf communication socket.
+2026-11-01T17:23:30.296637+0000 radxa-zero3 systemd[497]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+2026-11-01T17:23:30.297625+0000 radxa-zero3 systemd[497]: Reached target sockets.target - Sockets.
+2026-11-01T17:23:30.297849+0000 radxa-zero3 systemd[497]: Reached target basic.target - Basic System.
+2026-11-01T17:23:30.306181+0000 radxa-zero3 systemd[497]: drkonqi-coredump-cleanup.service - Cleanup lingering KCrash metadata was skipped because of an unmet condition check (ConditionPathExistsGlob=/home/radxa/.cache/kcrash-metadata/*.ini).
+2026-11-01T17:23:30.363861+0000 radxa-zero3 systemd[497]: Started pipewire.service - PipeWire Multimedia Service.
+2026-11-01T17:23:30.371459+0000 radxa-zero3 systemd[497]: Started wireplumber.service - Multimedia Service Session Manager.
+2026-11-01T17:23:30.384066+0000 radxa-zero3 systemd[497]: Started pipewire-pulse.service - PipeWire PulseAudio.
+2026-11-01T17:23:30.384588+0000 radxa-zero3 systemd[497]: Reached target default.target - Main User Target.
+2026-11-01T17:23:30.387648+0000 radxa-zero3 systemd[497]: Startup finished in 1.014s.
+2026-11-01T17:23:30.564110+0000 radxa-zero3 systemd[497]: Starting dbus.service - D-Bus User Message Bus...
+2026-11-01T17:23:30.668111+0000 radxa-zero3 systemd[497]: Started dbus.service - D-Bus User Message Bus.
+2026-11-01T17:23:30.674229+0000 radxa-zero3 pipewire-pulse[551]: mod.rt: Can't find org.freedesktop.portal.Desktop. Is xdg-desktop-portal running?
+2026-11-01T17:23:30.674345+0000 radxa-zero3 pipewire-pulse[551]: mod.rt: found session bus but no portal
+2026-11-01T17:23:30.682297+0000 radxa-zero3 wireplumber[550]: Can't find org.freedesktop.portal.Desktop. Is xdg-desktop-portal running?
+2026-11-01T17:23:30.682342+0000 radxa-zero3 wireplumber[550]: found session bus but no portal
+2026-11-01T17:23:30.692835+0000 radxa-zero3 pipewire[549]: mod.rt: Can't find org.freedesktop.portal.Desktop. Is xdg-desktop-portal running?
+2026-11-01T17:23:30.692897+0000 radxa-zero3 pipewire[549]: mod.rt: found session bus but no portal
+2026-11-01T17:23:30.957075+0000 radxa-zero3 pipewire-pulse[551]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:23:30.957556+0000 radxa-zero3 pipewire-pulse[551]: mod.rt: could not set nice-level to -11: Permission denied
+2026-11-01T17:23:30.974842+0000 radxa-zero3 wireplumber[550]: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:23:30.975354+0000 radxa-zero3 wireplumber[550]: could not set nice-level to -11: Permission denied
+2026-11-01T17:23:30.990663+0000 radxa-zero3 pipewire[549]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:23:30.991175+0000 radxa-zero3 pipewire[549]: mod.rt: could not set nice-level to -11: Permission denied
+2026-11-01T17:23:31.040792+0000 radxa-zero3 wireplumber[550]: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:23:31.040918+0000 radxa-zero3 wireplumber[550]: could not make thread 589 realtime using RTKit: Permission denied
+2026-11-01T17:23:31.089526+0000 radxa-zero3 pipewire[549]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:23:31.089687+0000 radxa-zero3 pipewire[549]: mod.rt: could not make thread 594 realtime using RTKit: Permission denied
+2026-11-01T17:23:31.117389+0000 radxa-zero3 pipewire-pulse[551]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:23:31.117522+0000 radxa-zero3 pipewire-pulse[551]: mod.rt: could not make thread 597 realtime using RTKit: Permission denied
+2026-11-01T17:23:31.243267+0000 radxa-zero3 wireplumber[550]: SPA handle 'api.libcamera.enum.manager' could not be loaded; is it installed?
+2026-11-01T17:23:31.243361+0000 radxa-zero3 wireplumber[550]: PipeWire's libcamera SPA missing or broken. libcamera not supported.
+2026-11-01T17:23:31.407807+0000 radxa-zero3 wireplumber[550]: GetManagedObjects() failed: org.freedesktop.DBus.Error.NameHasNoOwner
+-- Boot 327e05b9bd6a41999ae99f5e68e98222 --
+2026-11-01T17:23:36.622710+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:23:36.617+00:00 [robotd] 开始订阅实时状态（10 Hz，1 个页面在看）
+2026-11-01T17:23:36.945012+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:23:36.943+00:00 [手柄][警告] 读不到手柄按键（padd 旁路）：连不上 padd 的按键旁路（/run/padd/pad.sock）：padd 可能没在跑，或者这版 padd 没开旁路；网页上看不到实时按键，手柄本身照常能用 · 卡在：pad.input · 建议：padd 只在主程序跑着时才在
+-- Boot a70a0f93d332406aa75bad464ee4af40 --
+2026-11-01T17:23:38.361132+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:38.360+00:00 [系统] 依赖：starlette 0.46.1 · uvicorn 0.32.0 · 来自 /home/radxa/studio-dev/deps
+2026-11-01T17:23:38.370592+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:38.369+00:00 [系统] 没设密码：同一个网络里打开网页就能用（想加密码：更多 → 登录密码） · 建议：网页里设，或者用 radxa 用户运行：python3 -I /home/radxa/studio-dev/run.py set-password（别用 sudo）
+2026-11-01T17:23:38.864177+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:38.863+00:00 [系统] 网页地址：http://<鸭子 IP>:8000/
+2026-11-01T17:23:39.360564+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:39.359+00:00 [系统] Studio 0.1.0-dev 启动 · Python 3.13.18 · radxa-zero3
+2026-11-01T17:23:39.376117+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:39.375+00:00 [手柄][警告] configd 的 system.info 读不到 · 原文：/run/configd.sock 不在（主程序没在跑） · 建议：有的鸭子关掉了 configd；不影响站和走，只是手柄那一栏显示「不知道」
+2026-11-01T17:23:39.378597+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:39.377+00:00 [手柄][警告] configd 的 pad.status 读不到 · 原文：/run/configd.sock 不在（主程序没在跑） · 建议：有的鸭子关掉了 configd；不影响站和走，只是手柄那一栏显示「不知道」
+2026-11-01T17:23:39.548200+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:39.547+00:00 [robotd][警告] 主程序的接口版本是 43，Studio 按 42 写的 · 建议：一般能用；哪个功能出错，会在那个功能上报出来
+2026-11-01T17:23:39.549252+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:39.548+00:00 [robotd] 连上主程序（接口 v43，版本 0.15.1）
+2026-11-01T17:23:39.652576+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:39.651+00:00 [robotd][警告] 主程序版本 0791fcd-feetech-qinmo-control.47+duck-recovery.1 Studio 还没核对过 · 建议：只读显示和卸力照常；以后的运动按钮会先置灰
+2026-11-01T17:23:39.828637+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:39.827+00:00 [手柄] Studio 连上主程序：发了一次 robot.pose {"active": false}（清掉上一次可能留下的身体模式）
+2026-11-01T17:23:40.166159+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:40.165+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 1 个）
+2026-11-01T17:23:40.260977+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:40.259+00:00 [robotd] 开始订阅实时状态（10 Hz，0 个页面在看）
+2026-11-01T17:23:40.322607+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:40.321+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 2 个）
+-- Boot 327e05b9bd6a41999ae99f5e68e98222 --
+2026-11-01T17:23:40.606939+0000 radxa-zero3 python3.13[502]: 2026-11-01T17:23:40.603+00:00 [命令] → 躺姿起身（电脑 192.168.1.34） · 步骤：robot.recover
+-- Boot a70a0f93d332406aa75bad464ee4af40 --
+2026-11-01T17:23:40.757855+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:40.756+00:00 [连接] 页面断开（电脑 192.168.1.34，还剩 1 个）
+2026-11-01T17:23:40.838934+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:40.836+00:00 [手柄] 电脑 192.168.1.34离开了手柄区：页面转到后台
+2026-11-01T17:23:40.853061+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:40.848+00:00 [手柄] 手柄按键绑定：a=ground_pick、x=roulade、lb=kick_left、rb=kick_right、dpad_down=sit_toggle · 步骤：pad.bindings
+2026-11-01T17:23:40.864111+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:40.863+00:00 [手柄][警告] 读不到手柄按键（padd 旁路）：连不上 padd 的按键旁路（/run/padd/pad.sock）：padd 可能没在跑，或者这版 padd 没开旁路；网页上看不到实时按键，手柄本身照常能用 · 卡在：pad.input · 建议：padd 只在主程序跑着时才在
+2026-11-01T17:23:41.443558+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:41.442+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 2 个）
+2026-11-01T17:23:41.535795+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:41.527+00:00 [手柄] 电脑 192.168.1.34离开了手柄区：滚出了手柄这一块
+2026-11-01T17:23:44.175949+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:44.174+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 3 个）
+2026-11-01T17:23:45.096312+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:45.094+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 4 个）
+2026-11-01T17:23:49.319227+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:49.316+00:00 [命令] → 站起来（电脑 192.168.1.34） · 步骤：robot.init
+2026-11-01T17:23:49.328092+0000 radxa-zero3 python3.13[474]: 2026-11-01T17:23:49.326+00:00 [命令] ← 站起来 成功 · 9 ms · 步骤：robot.init · 原文：{"accepted": true}
+-- Boot b2c690a6c1444955b6cf9c0129d5f11d --
+2026-11-01T17:25:33.498216+0000 radxa-zero3 systemd[493]: Queued start job for default target default.target.
+2026-11-01T17:25:33.530731+0000 radxa-zero3 systemd[493]: Created slice app.slice - User Application Slice.
+2026-11-01T17:25:33.534019+0000 radxa-zero3 systemd[493]: Created slice session.slice - User Core Session Slice.
+2026-11-01T17:25:33.536822+0000 radxa-zero3 systemd[493]: drkonqi-coredump-cleanup.timer - Cleanup lingering KCrash metadata was skipped because of an unmet condition check (ConditionPathExistsGlob=/home/radxa/.cache/kcrash-metadata/*.ini).
+2026-11-01T17:25:33.537175+0000 radxa-zero3 systemd[493]: Reached target paths.target - Paths.
+2026-11-01T17:25:33.537493+0000 radxa-zero3 systemd[493]: Reached target timers.target - Timers.
+2026-11-01T17:25:33.548885+0000 radxa-zero3 systemd[493]: Starting dbus.socket - D-Bus User Message Bus Socket...
+2026-11-01T17:25:33.562439+0000 radxa-zero3 systemd[493]: Listening on drkonqi-coredump-launcher.socket - Socket to launch DrKonqi for a systemd-coredump crash.
+2026-11-01T17:25:33.563940+0000 radxa-zero3 systemd[493]: Listening on pipewire-pulse.socket - PipeWire PulseAudio.
+2026-11-01T17:25:33.565184+0000 radxa-zero3 systemd[493]: Listening on pipewire.socket - PipeWire Multimedia System Socket.
+2026-11-01T17:25:33.566387+0000 radxa-zero3 systemd[493]: Listening on pk-debconf-helper.socket - debconf communication socket.
+2026-11-01T17:25:33.605864+0000 radxa-zero3 systemd[493]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+2026-11-01T17:25:33.607083+0000 radxa-zero3 systemd[493]: Reached target sockets.target - Sockets.
+2026-11-01T17:25:33.607303+0000 radxa-zero3 systemd[493]: Reached target basic.target - Basic System.
+2026-11-01T17:25:33.607783+0000 radxa-zero3 systemd[493]: drkonqi-coredump-cleanup.service - Cleanup lingering KCrash metadata was skipped because of an unmet condition check (ConditionPathExistsGlob=/home/radxa/.cache/kcrash-metadata/*.ini).
+2026-11-01T17:25:33.654961+0000 radxa-zero3 systemd[493]: Started pipewire.service - PipeWire Multimedia Service.
+2026-11-01T17:25:33.663452+0000 radxa-zero3 systemd[493]: Started wireplumber.service - Multimedia Service Session Manager.
+2026-11-01T17:25:33.671358+0000 radxa-zero3 systemd[493]: Started pipewire-pulse.service - PipeWire PulseAudio.
+2026-11-01T17:25:33.671910+0000 radxa-zero3 systemd[493]: Reached target default.target - Main User Target.
+2026-11-01T17:25:33.684679+0000 radxa-zero3 systemd[493]: Startup finished in 940ms.
+2026-11-01T17:25:33.860843+0000 radxa-zero3 systemd[493]: Starting dbus.service - D-Bus User Message Bus...
+2026-11-01T17:25:33.954992+0000 radxa-zero3 systemd[493]: Started dbus.service - D-Bus User Message Bus.
+2026-11-01T17:25:33.961268+0000 radxa-zero3 pipewire[552]: mod.rt: Can't find org.freedesktop.portal.Desktop. Is xdg-desktop-portal running?
+2026-11-01T17:25:33.961378+0000 radxa-zero3 pipewire[552]: mod.rt: found session bus but no portal
+2026-11-01T17:25:33.962354+0000 radxa-zero3 pipewire-pulse[555]: mod.rt: Can't find org.freedesktop.portal.Desktop. Is xdg-desktop-portal running?
+2026-11-01T17:25:33.962424+0000 radxa-zero3 pipewire-pulse[555]: mod.rt: found session bus but no portal
+2026-11-01T17:25:33.964634+0000 radxa-zero3 wireplumber[554]: Can't find org.freedesktop.portal.Desktop. Is xdg-desktop-portal running?
+2026-11-01T17:25:33.964682+0000 radxa-zero3 wireplumber[554]: found session bus but no portal
+2026-11-01T17:25:34.296579+0000 radxa-zero3 wireplumber[554]: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:25:34.296959+0000 radxa-zero3 wireplumber[554]: could not set nice-level to -11: Permission denied
+2026-11-01T17:25:34.313638+0000 radxa-zero3 pipewire[552]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:25:34.314024+0000 radxa-zero3 pipewire[552]: mod.rt: could not set nice-level to -11: Permission denied
+2026-11-01T17:25:34.332814+0000 radxa-zero3 pipewire-pulse[555]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:25:34.333332+0000 radxa-zero3 pipewire-pulse[555]: mod.rt: could not set nice-level to -11: Permission denied
+2026-11-01T17:25:34.386393+0000 radxa-zero3 wireplumber[554]: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:25:34.386541+0000 radxa-zero3 wireplumber[554]: could not make thread 594 realtime using RTKit: Permission denied
+2026-11-01T17:25:34.423823+0000 radxa-zero3 pipewire[552]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:25:34.423980+0000 radxa-zero3 pipewire[552]: mod.rt: could not make thread 599 realtime using RTKit: Permission denied
+2026-11-01T17:25:34.452940+0000 radxa-zero3 pipewire-pulse[555]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:25:34.453052+0000 radxa-zero3 pipewire-pulse[555]: mod.rt: could not make thread 601 realtime using RTKit: Permission denied
+2026-11-01T17:25:34.538309+0000 radxa-zero3 wireplumber[554]: SPA handle 'api.libcamera.enum.manager' could not be loaded; is it installed?
+2026-11-01T17:25:34.538464+0000 radxa-zero3 wireplumber[554]: PipeWire's libcamera SPA missing or broken. libcamera not supported.
+2026-11-01T17:25:34.711666+0000 radxa-zero3 wireplumber[554]: GetManagedObjects() failed: org.freedesktop.DBus.Error.NameHasNoOwner
+2026-11-01T17:25:41.323598+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:41.322+00:00 [系统] 依赖：starlette 0.46.1 · uvicorn 0.32.0 · 来自 /home/radxa/studio-dev/deps
+2026-11-01T17:25:41.333321+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:41.332+00:00 [系统] 没设密码：同一个网络里打开网页就能用（想加密码：更多 → 登录密码） · 建议：网页里设，或者用 radxa 用户运行：python3 -I /home/radxa/studio-dev/run.py set-password（别用 sudo）
+2026-11-01T17:25:41.821043+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:41.820+00:00 [系统] 网页地址：http://<鸭子 IP>:8000/
+2026-11-01T17:25:42.303663+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:42.302+00:00 [系统] Studio 0.1.0-dev 启动 · Python 3.13.18 · radxa-zero3
+2026-11-01T17:25:42.319622+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:42.318+00:00 [手柄][警告] configd 的 system.info 读不到 · 原文：/run/configd.sock 不在（主程序没在跑） · 建议：有的鸭子关掉了 configd；不影响站和走，只是手柄那一栏显示「不知道」
+2026-11-01T17:25:42.322355+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:42.321+00:00 [手柄][警告] configd 的 pad.status 读不到 · 原文：/run/configd.sock 不在（主程序没在跑） · 建议：有的鸭子关掉了 configd；不影响站和走，只是手柄那一栏显示「不知道」
+2026-11-01T17:25:42.344956+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:42.344+00:00 [robotd][警告] 主程序的接口版本是 43，Studio 按 42 写的 · 建议：一般能用；哪个功能出错，会在那个功能上报出来
+2026-11-01T17:25:42.347410+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:42.344+00:00 [robotd] 连上主程序（接口 v43，版本 0.15.1）
+2026-11-01T17:25:42.507116+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:42.506+00:00 [robotd][警告] 主程序版本 0791fcd-feetech-qinmo-control.47+duck-recovery.1 Studio 还没核对过 · 建议：只读显示和卸力照常；以后的运动按钮会先置灰
+2026-11-01T17:25:42.622581+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:42.621+00:00 [手柄] Studio 连上主程序：发了一次 robot.pose {"active": false}（清掉上一次可能留下的身体模式）
+2026-11-01T17:25:43.900391+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:43.899+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 1 个）
+2026-11-01T17:25:43.929798+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:43.928+00:00 [robotd] 开始订阅实时状态（10 Hz，1 个页面在看）
+2026-11-01T17:25:44.010886+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:44.009+00:00 [手柄] 电脑 192.168.1.34离开了手柄区：滚出了手柄这一块
+2026-11-01T17:25:44.019673+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:44.018+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 2 个）
+2026-11-01T17:25:44.098039+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:44.096+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 3 个）
+2026-11-01T17:25:44.910657+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:44.909+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 4 个）
+2026-11-01T17:25:45.725162+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:45.722+00:00 [手柄] 手柄按键绑定：a=ground_pick、x=roulade、lb=kick_left、rb=kick_right、dpad_down=sit_toggle · 步骤：pad.bindings
+2026-11-01T17:25:45.737124+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:45.729+00:00 [手柄][警告] 读不到手柄按键（padd 旁路）：连不上 padd 的按键旁路（/run/padd/pad.sock）：padd 可能没在跑，或者这版 padd 没开旁路；网页上看不到实时按键，手柄本身照常能用 · 卡在：pad.input · 建议：padd 只在主程序跑着时才在
+2026-11-01T17:25:47.483162+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:47.479+00:00 [命令] → 站起来（电脑 192.168.1.34） · 步骤：robot.init
+2026-11-01T17:25:47.491781+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:25:47.489+00:00 [命令] ← 站起来 成功 · 9 ms · 步骤：robot.init · 原文：{"accepted": true}
+2026-11-01T17:26:01.503880+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:26:01.501+00:00 [命令] → 开始走（电脑 192.168.1.34） · 步骤：robot.enable · 原文：{"on": true, "toggle": false}
+2026-11-01T17:26:01.516727+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:26:01.511+00:00 [命令] ← 开始走 成功 · 9 ms · enabled — driving · 步骤：robot.enable · 原文：{"accepted": true, "reason": "enabled — driving"}
+2026-11-01T17:26:06.866993+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:26:06.865+00:00 [手柄] 网页遥控开始开（电脑 192.168.1.34，robot.move）
+2026-11-01T17:26:07.440734+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:26:07.439+00:00 [手柄] 网页遥控松开了
+2026-11-01T17:27:19.603431+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:27:19.602+00:00 [手柄] （上一条「网页遥控松开了」在 1 分钟内又出现了 1 次，已合并）
+2026-11-01T17:27:19.605934+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:27:19.602+00:00 [手柄] 网页遥控松开了
+2026-11-01T17:27:20.583025+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:27:20.579+00:00 [手柄] （上一条「网页遥控开始开（电脑 192.168.1.34，robot.move）」在 1 分钟内又出现了 2 次，已合并）
+2026-11-01T17:27:20.585585+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:27:20.579+00:00 [手柄] 网页遥控开始开（电脑 192.168.1.34，robot.move）
+2026-11-01T17:27:21.461772+0000 radxa-zero3 python3.13[468]: 2026-11-01T17:27:21.458+00:00 [电池] 电量估算起步：走路中 7.12 V（负载电压，偏低） → 约 9% · 建议：查表估的，误差约 ±15%；读数校准 +0.00 V · 现场：{"mode": "load_rough", "pct": 9, "cls": "heavy", "source": "robotd", "basis_v": 7.122, "cal": 0.0, "calm_points": 0, "samples": 30}
+-- Boot be81e8e6cdbd49f08500337ff367f68d --
+2025-05-29T17:04:05.314324+0000 radxa-zero3 systemd-timesyncd[347]: System clock time unset or jumped backwards, restoring from recorded timestamp: Sun 2026-11-01 17:27:51 UTC
+2026-11-01T17:27:51.504237+0000 radxa-zero3 systemd-journald[294]: Failed to read journal file /var/log/journal/4072b9ac967843b6b876f4c9d26fa67b/user-1000.journal for rotation, trying to move it out of the way: Device or resource busy
+2026-11-01T17:27:51.495769+0000 radxa-zero3 root[373]: Starting Zram
+2026-11-01T17:27:51.298334+0000 radxa-zero3 systemd[1]: Started systemd-timesyncd.service - Network Time Synchronization.
+2026-11-01T17:27:51.300273+0000 radxa-zero3 systemd[1]: Reached target sysinit.target - System Initialization.
+2026-11-01T17:27:51.303570+0000 radxa-zero3 systemd[1]: Started local-apt-repository.path.
+2026-11-01T17:27:51.304369+0000 radxa-zero3 systemd[1]: Started systemd-tmpfiles-clean.timer - Daily Cleanup of Temporary Directories.
+2026-11-01T17:27:51.305100+0000 radxa-zero3 systemd[1]: Reached target paths.target - Path Units.
+2026-11-01T17:27:51.305687+0000 radxa-zero3 systemd[1]: Reached target time-set.target - System Time Set.
+2026-11-01T17:27:51.307843+0000 radxa-zero3 systemd[1]: Started apt-daily.timer - Daily apt download activities.
+2026-11-01T17:27:51.308970+0000 radxa-zero3 systemd[1]: Started apt-daily-upgrade.timer - Daily apt upgrade and clean activities.
+2026-11-01T17:27:51.309749+0000 radxa-zero3 systemd[1]: Started dpkg-db-backup.timer - Daily dpkg database backup timer.
+2026-11-01T17:27:51.311128+0000 radxa-zero3 systemd[1]: Started e2scrub_all.timer - Periodic ext4 Online Metadata Check for All Filesystems.
+2026-11-01T17:27:51.312241+0000 radxa-zero3 systemd[1]: Started fstrim.timer - Discard unused blocks once a week.
+2026-11-01T17:27:51.533703+0000 radxa-zero3 zramswap[373]: <13>Nov  1 17:27:51 root: Starting Zram
+2026-11-01T17:27:51.534164+0000 radxa-zero3 sensors[372]: tcpm_source_psy_3_0022-i2c-3-22
+2026-11-01T17:27:51.534164+0000 radxa-zero3 sensors[372]: Adapter: rk3x-i2c
+2026-11-01T17:27:51.534164+0000 radxa-zero3 sensors[372]: in0:           0.00 V  (min =  +0.00 V, max =  +0.00 V)
+2026-11-01T17:27:51.534164+0000 radxa-zero3 sensors[372]: curr1:         0.00 A  (max =  +0.00 A)
+2026-11-01T17:27:51.534164+0000 radxa-zero3 sensors[372]: soc_thermal-virtual-0
+2026-11-01T17:27:51.534164+0000 radxa-zero3 sensors[372]: Adapter: Virtual device
+2026-11-01T17:27:51.534164+0000 radxa-zero3 sensors[372]: temp1:        +65.0°C  (crit = +115.0°C)
+2026-11-01T17:27:51.534164+0000 radxa-zero3 sensors[372]: gpu_thermal-virtual-0
+2026-11-01T17:27:51.534164+0000 radxa-zero3 sensors[372]: Adapter: Virtual device
+2026-11-01T17:27:51.534164+0000 radxa-zero3 sensors[372]: temp1:        +58.9°C  (crit = +115.0°C)
+2026-11-01T17:27:51.313165+0000 radxa-zero3 systemd[1]: Started fwupd-refresh.timer - Refresh fwupd metadata regularly.
+2026-11-01T17:27:51.314091+0000 radxa-zero3 systemd[1]: Started man-db.timer - Daily man-db regeneration.
+2026-11-01T17:27:51.314728+0000 radxa-zero3 systemd[1]: Reached target timers.target - Timer Units.
+2026-11-01T17:27:51.316866+0000 radxa-zero3 systemd[1]: Listening on dbus.socket - D-Bus System Message Bus Socket.
+2026-11-01T17:27:51.317554+0000 radxa-zero3 systemd[1]: Reached target sockets.target - Socket Units.
+2026-11-01T17:27:51.318499+0000 radxa-zero3 systemd[1]: systemd-pcrphase-sysinit.service - TPM2 PCR Barrier (Initialization) was skipped because of an unmet condition check (ConditionPathExists=/sys/firmware/efi/efivars/StubPcrKernelImage-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f).
+2026-11-01T17:27:51.318703+0000 radxa-zero3 systemd[1]: Reached target basic.target - Basic System.
+2026-11-01T17:27:51.353770+0000 radxa-zero3 systemd[1]: Starting dbus.service - D-Bus System Message Bus...
+2026-11-01T17:27:51.362307+0000 radxa-zero3 systemd[1]: Starting e2scrub_reap.service - Remove Stale Online ext4 Metadata Check Snapshots...
+2026-11-01T17:27:51.369685+0000 radxa-zero3 systemd[1]: getty-static.service - getty on tty2-tty6 if dbus and logind are not available was skipped because of an unmet condition check (ConditionPathExists=!/usr/bin/dbus-daemon).
+2026-11-01T17:27:51.375974+0000 radxa-zero3 systemd[1]: Starting lm-sensors.service - Initialize hardware monitoring sensors...
+2026-11-01T17:27:51.384633+0000 radxa-zero3 systemd[1]: Starting robotd.service - Microduck robotd (Studio calibration handover)...
+2026-11-01T17:27:51.391324+0000 radxa-zero3 systemd[1]: Starting rsetup-aic8800-reset@ttyS1.service - Reset AIC8800 Bluetooth on ttyS1...
+2026-11-01T17:27:51.399891+0000 radxa-zero3 systemd[1]: Started rsetup.service - rsetup configuration service.
+2026-11-01T17:27:51.409534+0000 radxa-zero3 systemd[1]: Starting rtkit-daemon.service - RealtimeKit Scheduling Policy Service...
+2026-11-01T17:27:51.433604+0000 radxa-zero3 systemd[1]: Starting systemd-logind.service - User Login Management...
+2026-11-01T17:27:51.434472+0000 radxa-zero3 systemd[1]: systemd-pcrphase.service - TPM2 PCR Barrier (User) was skipped because of an unmet condition check (ConditionPathExists=/sys/firmware/efi/efivars/StubPcrKernelImage-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f).
+2026-11-01T17:27:51.446951+0000 radxa-zero3 systemd[1]: Starting zramswap.service - Linux zramswap setup...
+2026-11-01T17:27:51.477991+0000 radxa-zero3 systemd[1]: Finished lm-sensors.service - Initialize hardware monitoring sensors.
+2026-11-01T17:27:51.545746+0000 radxa-zero3 systemd[1]: Started robotd.service - Microduck robotd (Studio calibration handover).
+2026-11-01T17:27:51.584879+0000 radxa-zero3 kernel: zram: Added device: zram0
+2026-11-01T17:27:51.604798+0000 radxa-zero3 kernel: zram0: detected capacity change from 0 to 4016544
+2026-11-01T17:27:51.608822+0000 radxa-zero3 systemd[1]: e2scrub_reap.service: Deactivated successfully.
+2026-11-01T17:27:51.609886+0000 radxa-zero3 systemd[1]: Finished e2scrub_reap.service - Remove Stale Online ext4 Metadata Check Snapshots.
+2026-11-01T17:27:51.629348+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:51.629166Z  INFO robotd: startup: read main configuration step=1 status="starting" path=/etc/robot/feetech-ft5/robotd.toml
+2026-11-01T17:27:51.633028+0000 radxa-zero3 rsetup[367]: bt_test > bt_hci_tool server setting
+2026-11-01T17:27:51.634868+0000 radxa-zero3 rsetup[368]: Running no_fail with ...
+2026-11-01T17:27:51.640542+0000 radxa-zero3 rsetup[368]: Running enable_service with rsetup-aic8800-reset@ttyS1 ...
+2026-11-01T17:27:51.645854+0000 radxa-zero3 systemd[1]: Started dbus.service - D-Bus System Message Bus.
+2026-11-01T17:27:51.658116+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:51.652225Z  WARN robotd: starting service="robotd" build=0.15.1 (rev unknown, not a CI build) exe=/opt/robot/daemon/releases/duck-v03-20261031/bin/robotd pid=366
+2026-11-01T17:27:51.658116+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:51.655276Z  INFO robotd: startup status step=1 status="success" detail="配置读取、实例锁、IPC socket、控制线程已启动"
+2026-11-01T17:27:51.658116+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:51.655450Z  INFO robotd: serving robot IPC path=/run/robotd.sock mode="660" model_api=2
+2026-11-01T17:27:51.658116+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:51.657130Z  INFO robotd: startup status step=2 status="starting" detail="读取保存标定、打开串口、关闭并确认扭矩、初始化 IMU"
+2026-11-01T17:27:51.651645+0000 radxa-zero3 rtkit-daemon[369]: Successfully called chroot.
+2026-11-01T17:27:51.651806+0000 radxa-zero3 rtkit-daemon[369]: Successfully dropped privileges.
+2026-11-01T17:27:51.711731+0000 radxa-zero3 kernel: of_dma_request_slave_channel: dma-names property of node '/serial@fe650000' missing or empty
+2026-11-01T17:27:51.711871+0000 radxa-zero3 kernel: dw-apb-uart fe650000.serial: failed to request DMA, use interrupt mode
+2026-11-01T17:27:51.713040+0000 radxa-zero3 kernel: of_dma_request_slave_channel: dma-names property of node '/serial@fe660000' missing or empty
+2026-11-01T17:27:51.713175+0000 radxa-zero3 kernel: dw-apb-uart fe660000.serial: failed to request DMA, use interrupt mode
+2026-11-01T17:27:51.714250+0000 radxa-zero3 zramswap[387]: Setting up swapspace version 1, size = 1.9 GiB (2056466432 bytes)
+2026-11-01T17:27:51.714250+0000 radxa-zero3 zramswap[387]: no label, UUID=8b2ca45e-3d92-4a5f-8536-c88860d27d10
+2026-11-01T17:27:51.693802+0000 radxa-zero3 systemd[1]: Starting NetworkManager.service - Network Manager...
+2026-11-01T17:27:51.724107+0000 radxa-zero3 kernel: Adding 2008268k swap on /dev/zram0.  Priority:100 extents:1 across:2008268k SS
+2026-11-01T17:27:51.651832+0000 radxa-zero3 rtkit-daemon[369]: Successfully limited resources.
+2026-11-01T17:27:51.724851+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:51.678866Z  WARN robotd: native Feetech selected; startup torque OFF confirmed; init/enable remains explicit
+2026-11-01T17:27:51.724851+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:51.680564Z  INFO robotd: startup status step=2 status="waiting" detail="等待第一份有效关节与 IMU 反馈；未发送目标"
+2026-11-01T17:27:51.724851+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:51.687829Z  INFO robotd: startup status step=2 status="waiting" detail="关节反馈已有效；确认 IMU 融合就绪；未发送目标"
+2026-11-01T17:27:51.725775+0000 radxa-zero3 rsetup[367]: bt_test > use UART 1500000 /dev/ttyS1
+2026-11-01T17:27:51.725775+0000 radxa-zero3 rsetup[367]: bt_test > set baudrate:1500000
+2026-11-01T17:27:51.700795+0000 radxa-zero3 systemd[1]: Starting wpa_supplicant.service - WPA supplicant...
+2026-11-01T17:27:51.652630+0000 radxa-zero3 rtkit-daemon[369]: Running.
+2026-11-01T17:27:51.707774+0000 radxa-zero3 systemd[1]: Started rtkit-daemon.service - RealtimeKit Scheduling Policy Service.
+2026-11-01T17:27:51.657296+0000 radxa-zero3 rtkit-daemon[369]: Canary thread running.
+2026-11-01T17:27:51.657452+0000 radxa-zero3 rtkit-daemon[369]: Watchdog thread running.
+2026-11-01T17:27:51.736233+0000 radxa-zero3 rsetup[367]: bt_test > bt dev open successful
+2026-11-01T17:27:51.760610+0000 radxa-zero3 rsetup[367]: bt_test > to test hci reset for bt device
+2026-11-01T17:27:51.777102+0000 radxa-zero3 rsetup[367]: bt_test > COMMAND(4):
+2026-11-01T17:27:51.802395+0000 radxa-zero3 rsetup[367]: bt_test > 01 03 0C 00
+2026-11-01T17:27:51.814944+0000 radxa-zero3 wpa_supplicant[403]: Successfully initialized wpa_supplicant
+2026-11-01T17:27:51.837632+0000 radxa-zero3 systemd-logind[370]: New seat seat0.
+2026-11-01T17:27:51.838655+0000 radxa-zero3 systemd[1]: Finished zramswap.service - Linux zramswap setup.
+2026-11-01T17:27:51.850577+0000 radxa-zero3 systemd[1]: Started wpa_supplicant.service - WPA supplicant.
+2026-11-01T17:27:51.863525+0000 radxa-zero3 systemd[1]: Reloading.
+2026-11-01T17:27:51.900823+0000 radxa-zero3 haveged[346]: haveged: ver: 1.9.14; arch: generic; vend: ; build: (gcc 12.2.0 CTV); collect: 128K
+2026-11-01T17:27:51.902247+0000 radxa-zero3 haveged[346]: haveged: cpu: (VC); data: 16K (D); inst: 16K (D); idx: 11/40; sz: 15456/64452
+2026-11-01T17:27:51.903111+0000 radxa-zero3 haveged[346]: haveged: tot tests(BA8): A:1/1 B:1/1 continuous tests(B):  last entropy estimate 8.00164
+2026-11-01T17:27:51.903521+0000 radxa-zero3 haveged[346]: haveged: fills: 0, generated: 0
+2026-11-01T17:27:52.108388+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554072.1081] NetworkManager (version 1.42.4) is starting... (boot:be81e8e6-cdbd-49f0-8500-337ff367f68d)
+2026-11-01T17:27:52.108501+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554072.1084] Read config: /etc/NetworkManager/NetworkManager.conf (lib: 10-disable-wifi-scan-rand-macaddr.conf, no-mac-addr-change.conf) (etc: 10-dns-resolved.conf, 10-globally-managed-devices.conf)
+2026-11-01T17:27:52.131064+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554072.1309] bus-manager: acquired D-Bus service "org.freedesktop.NetworkManager"
+2026-11-01T17:27:52.212405+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554072.2123] manager[0xaaaaf149a000]: monitoring kernel firmware directory '/lib/firmware'.
+2026-11-01T17:27:52.212845+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554072.2127] monitoring ifupdown state file '/run/network/ifstate'.
+2026-11-01T17:27:52.220152+0000 radxa-zero3 dbus-daemon[361]: [system] Activating via systemd: service name='org.freedesktop.hostname1' unit='dbus-org.freedesktop.hostname1.service' requested by ':1.4' (uid=0 pid=396 comm="/usr/sbin/NetworkManager --no-daemon")
+2026-11-01T17:27:52.297085+0000 radxa-zero3 kernel: rockchip-pm-domain fdd90000.power-management:power-controller: Looking up gpu-supply from device tree
+2026-11-01T17:27:52.297448+0000 radxa-zero3 kernel: rockchip-pm-domain fdd90000.power-management:power-controller: Looking up gpu-supply property in node /power-management@fdd90000/power-controller failed
+2026-11-01T17:27:52.297636+0000 radxa-zero3 kernel: panfrost fde60000.gpu: clock rate = 594000000
+2026-11-01T17:27:52.298537+0000 radxa-zero3 kernel: panfrost fde60000.gpu: bus_clock rate = 500000000
+2026-11-01T17:27:52.299395+0000 radxa-zero3 kernel: panfrost fde60000.gpu: Looking up mali-supply from device tree
+2026-11-01T17:27:52.300214+0000 radxa-zero3 kernel: panfrost fde60000.gpu: mali-g52 id 0x7402 major 0x1 minor 0x0 status 0x0
+2026-11-01T17:27:52.301244+0000 radxa-zero3 kernel: panfrost fde60000.gpu: features: 00000000,00000cf7, issues: 00000000,00000400
+2026-11-01T17:27:52.302145+0000 radxa-zero3 kernel: panfrost fde60000.gpu: Features: L2:0x07110206 Shader:0x00000002 Tiler:0x00000209 Mem:0x1 MMU:0x00002823 AS:0xff JS:0x7
+2026-11-01T17:27:52.303054+0000 radxa-zero3 kernel: panfrost fde60000.gpu: shader_present=0x1 l2_present=0x1
+2026-11-01T17:27:52.324798+0000 radxa-zero3 kernel: [drm] Initialized panfrost 1.2.0 20180908 for fde60000.gpu on minor 1
+2026-11-01T17:27:52.367605+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:52.366783Z  INFO robotd: startup status step=2 status="success" detail="第一份有效关节与 IMU 反馈已读取"
+2026-11-01T17:27:52.367605+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:52.366915Z  INFO robotd: startup status step=2 status="success" detail="硬件初始化与第一份有效反馈完成"
+2026-11-01T17:27:52.367605+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:52.366954Z  INFO robotd: startup status step=3 status="starting" detail="加载随包模型配置与推理运行时"
+2026-11-01T17:27:52.418247+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:52.418049Z  INFO robotd::selftrained_profile: self-trained HD1910 models loaded from disk contracts task=Mjlab-VelStand-Rough-Backlash-MicroDuck firmware_p=5
+2026-11-01T17:27:52.420806+0000 radxa-zero3 kernel: aic8800_bsp: loading out-of-tree module taints kernel.
+2026-11-01T17:27:52.421144+0000 radxa-zero3 kernel: aicbsp_init
+2026-11-01T17:27:52.421239+0000 radxa-zero3 kernel: RELEASE_DATE:2024_1119_06da8476
+2026-11-01T17:27:52.421306+0000 radxa-zero3 kernel: aicbsp_resv_mem_init 
+2026-11-01T17:27:52.473119+0000 radxa-zero3 kernel: input: rockchip-hdmi rockchip-hdmi as /devices/platform/hdmi-sound/sound/card0/input4
+2026-11-01T17:27:52.492972+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_mod_init()
+2026-11-01T17:27:52.493346+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx v6.4.3.0 - - 241c091M (master)
+2026-11-01T17:27:52.493447+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        RELEASE_DATE:2024_1119_06da8476 
+2026-11-01T17:27:52.493515+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array Enter 
+2026-11-01T17:27:52.493578+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[0]:00000000ad69c24b 
+2026-11-01T17:27:52.493642+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[1]:0000000006025bf9 
+2026-11-01T17:27:52.493800+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[2]:00000000080989e6 
+2026-11-01T17:27:52.493866+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[3]:000000005ef89d9c 
+2026-11-01T17:27:52.493930+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[4]:00000000b5ce6df4 
+2026-11-01T17:27:52.493991+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[5]:0000000074c064ae 
+2026-11-01T17:27:52.494054+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[6]:00000000224b71a7 
+2026-11-01T17:27:52.494116+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[7]:00000000a266243a 
+2026-11-01T17:27:52.494179+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[8]:00000000dd17cc8a 
+2026-11-01T17:27:52.494240+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[9]:00000000965a9a45 
+2026-11-01T17:27:52.494302+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[10]:00000000dec3c4cd 
+2026-11-01T17:27:52.494364+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[11]:000000002a5e9754 
+2026-11-01T17:27:52.494473+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[12]:00000000649f7f16 
+2026-11-01T17:27:52.494539+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[13]:00000000790b3775 
+2026-11-01T17:27:52.494604+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[14]:00000000dcd5efca 
+2026-11-01T17:27:52.494667+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[15]:00000000402f3433 
+2026-11-01T17:27:52.494729+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[16]:00000000cc82b284 
+2026-11-01T17:27:52.494791+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[17]:0000000035a72971 
+2026-11-01T17:27:52.494854+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[18]:00000000e28902ea 
+2026-11-01T17:27:52.494916+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[19]:000000009090ab98 
+2026-11-01T17:27:52.494979+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[20]:00000000d71bddf5 
+2026-11-01T17:27:52.495083+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[21]:000000001b5dc18c 
+2026-11-01T17:27:52.495146+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[22]:00000000eb75673f 
+2026-11-01T17:27:52.495208+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[23]:0000000055154715 
+2026-11-01T17:27:52.495270+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[24]:00000000ce0553ea 
+2026-11-01T17:27:52.495333+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[25]:0000000079270a2a 
+2026-11-01T17:27:52.495394+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[26]:0000000063109334 
+2026-11-01T17:27:52.495456+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[27]:000000007f7aa247 
+2026-11-01T17:27:52.495520+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[28]:00000000266e1782 
+2026-11-01T17:27:52.495583+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[29]:00000000212c53b6 
+2026-11-01T17:27:52.495645+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[30]:00000000fb7095e0 
+2026-11-01T17:27:52.495757+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[31]:000000003f58015b 
+2026-11-01T17:27:52.495821+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[32]:00000000750c6c94 
+2026-11-01T17:27:52.495883+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[33]:0000000073efea1f 
+2026-11-01T17:27:52.495945+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[34]:000000006de841f3 
+2026-11-01T17:27:52.496007+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[35]:00000000538654c8 
+2026-11-01T17:27:52.496069+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[36]:00000000c96bb7a0 
+2026-11-01T17:27:52.496131+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[37]:00000000631e8e2f 
+2026-11-01T17:27:52.496193+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[38]:0000000022484502 
+2026-11-01T17:27:52.496254+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array cmd_queue[39]:0000000072f8e97c 
+2026-11-01T17:27:52.496315+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_init_cmd_array Exit 
+2026-11-01T17:27:52.496377+0000 radxa-zero3 kernel: aicbsp: aicbsp_set_subsys, subsys: AIC_WIFI, state to: 1
+2026-11-01T17:27:52.496479+0000 radxa-zero3 kernel: aicbsp: aicbsp_set_subsys, power state change to 1 dure to AIC_WIFI
+2026-11-01T17:27:52.496541+0000 radxa-zero3 kernel: aicbsp: aicbsp_platform_power_on
+2026-11-01T17:27:52.600784+0000 radxa-zero3 kernel: aicbsp: aicbsp_sdio_probe:1 vid:0xC8A1  did:0x0082
+2026-11-01T17:27:52.601041+0000 radxa-zero3 kernel: aicbsp: aicbsp_sdio_probe:2 vid:0xC8A1  did:0x0182
+2026-11-01T17:27:52.601121+0000 radxa-zero3 kernel: aicbsp: aicbsp_sdio_probe after replace:1
+2026-11-01T17:27:52.601184+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        aicwf_sdio_chipmatch USE AIC8800D80
+2026-11-01T17:27:52.601250+0000 radxa-zero3 kernel: aicbsp: aicbsp_get_feature, set FEATURE_SDIO_CLOCK 150 MHz
+2026-11-01T17:27:52.601312+0000 radxa-zero3 kernel: aicbsp: aicwf_sdio_reg_init
+2026-11-01T17:27:52.616775+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        aicbsp: aicbsp_driver_fw_init, chip rev: 7
+2026-11-01T17:27:52.617036+0000 radxa-zero3 kernel: rwnx_load_firmware :firmware path = /lib/firmware/aic8800_fw/SDIO/aic8800D80/fw_patch_table_8800d80_u02.bin  
+2026-11-01T17:27:52.617125+0000 radxa-zero3 kernel: file md5:2a860bc9f2ec72ed45ed20c464ec66ba
+2026-11-01T17:27:52.617192+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        aicbt_patch_info_unpack head_t->len:6 base_len:4 
+2026-11-01T17:27:52.617382+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        aicbt_patch_info_unpack memcpy_len:5 
+2026-11-01T17:27:52.617459+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        aicbt_patch_info_unpack adid_addrinf:1e77b8 addr_adid:201940 
+2026-11-01T17:27:52.617522+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        aicbt_patch_info_unpack id:0 addr:20b43c 
+2026-11-01T17:27:52.617586+0000 radxa-zero3 kernel: rwnx_plat_bin_fw_upload_android
+2026-11-01T17:27:52.617648+0000 radxa-zero3 kernel: rwnx_load_firmware :firmware path = /lib/firmware/aic8800_fw/SDIO/aic8800D80/fw_adid_8800d80_u02.bin  
+2026-11-01T17:27:52.620787+0000 radxa-zero3 kernel: file md5:f546881a81b960d89a672578eb45a809
+2026-11-01T17:27:52.621071+0000 radxa-zero3 kernel: rwnx_plat_bin_fw_upload_android
+2026-11-01T17:27:52.621157+0000 radxa-zero3 kernel: rwnx_load_firmware :firmware path = /lib/firmware/aic8800_fw/SDIO/aic8800D80/fw_patch_8800d80_u02.bin  
+2026-11-01T17:27:52.624987+0000 radxa-zero3 kernel: file md5:6ef0dc3eb798477555461169a77ed4f8
+2026-11-01T17:27:52.660981+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        aicbt_ext_patch_data_load ext_patch_file_name:fw_patch_8800d80_u02_ext0.bin ext_patch_id:0 ext_patch_addr:20b43c 
+2026-11-01T17:27:52.661226+0000 radxa-zero3 kernel: rwnx_plat_bin_fw_upload_android
+2026-11-01T17:27:52.661302+0000 radxa-zero3 kernel: rwnx_load_firmware :firmware path = /lib/firmware/aic8800_fw/SDIO/aic8800D80/fw_patch_8800d80_u02_ext0.bin  
+2026-11-01T17:27:52.664813+0000 radxa-zero3 kernel: file md5:2110a40c713998d743127d65239a71fe
+2026-11-01T17:27:52.692807+0000 radxa-zero3 kernel: aicbt_patch_table_load bt btmode[3]:5 
+2026-11-01T17:27:52.693050+0000 radxa-zero3 kernel: aicbt_patch_table_load bt uart_baud[3]:1500000 
+2026-11-01T17:27:52.693138+0000 radxa-zero3 kernel: aicbt_patch_table_load bt uart_flowctrl[3]:1 
+2026-11-01T17:27:52.693204+0000 radxa-zero3 kernel: aicbt_patch_table_load bt lpm_enable[3]:0 
+2026-11-01T17:27:52.693268+0000 radxa-zero3 kernel: aicbt_patch_table_load bt tx_pwr[3]:28463 
+2026-11-01T17:27:52.697008+0000 radxa-zero3 kernel: aicbsp: bt patch version: - Nov 18 2024 16:37:52 - git 1a301b6
+2026-11-01T17:27:52.697313+0000 radxa-zero3 kernel: rwnx_plat_bin_fw_upload_android
+2026-11-01T17:27:52.697395+0000 radxa-zero3 kernel: rwnx_load_firmware :firmware path = /lib/firmware/aic8800_fw/SDIO/aic8800D80/fmacfw_8800d80_u02.bin  
+2026-11-01T17:27:52.712855+0000 radxa-zero3 kernel: file md5:bfab40aa1988fa3f1e8af84c26423ab3
+2026-11-01T17:27:52.728797+0000 radxa-zero3 (udev-worker)[317]: controlC0: /usr/lib/udev/rules.d/90-alsa-restore.rules:5 Only network interfaces can be renamed, ignoring NAME="snd/%k".
+2026-11-01T17:27:52.812844+0000 radxa-zero3 kernel: rd_version_val=06090101
+2026-11-01T17:27:52.816423+0000 radxa-zero3 systemd-logind[370]: Watching system buttons on /dev/input/event0 (rk805 pwrkey)
+2026-11-01T17:27:52.816618+0000 radxa-zero3 systemd-logind[370]: Watching system buttons on /dev/input/event3 (hdmi_cec_key)
+2026-11-01T17:27:52.816796+0000 radxa-zero3 systemd-logind[370]: Watching system buttons on /dev/input/event2 (dw_hdmi)
+2026-11-01T17:27:52.816902+0000 radxa-zero3 systemd-logind[370]: Watching system buttons on /dev/input/event1 (bt-powerkey)
+2026-11-01T17:27:52.832812+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        aicwf_sdio_probe:1
+2026-11-01T17:27:52.833045+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        Class=7
+2026-11-01T17:27:52.833113+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        sdio vendor ID: 0xc8a1
+2026-11-01T17:27:52.833175+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        sdio device ID: 0x0082
+2026-11-01T17:27:52.833236+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        Function#: 1
+2026-11-01T17:27:52.833297+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        aicwf_sdio_chipmatch USE AIC8800D80
+2026-11-01T17:27:52.833358+0000 radxa-zero3 kernel: aicbsp: aicbsp_get_feature, set FEATURE_SDIO_CLOCK 150 MHz
+2026-11-01T17:27:52.833419+0000 radxa-zero3 kernel: aicsdio: aicwf_sdio_reg_init
+2026-11-01T17:27:52.840789+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio ready
+2026-11-01T17:27:52.841036+0000 radxa-zero3 kernel: aicwf_prealloc_init enter
+2026-11-01T17:27:52.841125+0000 radxa-zero3 kernel: pre alloc rxbuff list len: 30
+2026-11-01T17:27:52.841298+0000 radxa-zero3 kernel: aicbsp: aicbsp_resv_mem_alloc_skb, alloc resv_mem_txdata succuss, id: 0, size: 98304
+2026-11-01T17:27:52.841363+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_bustx_thread the policy of current thread is:1
+2026-11-01T17:27:52.841426+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_bustx_thread the rt_priority of current thread is:1
+2026-11-01T17:27:52.841490+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_bustx_thread the current pid is:456
+2026-11-01T17:27:52.841554+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_busrx_thread the policy of current thread is:1
+2026-11-01T17:27:52.841647+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_busrx_thread the rt_priority of current thread is:1
+2026-11-01T17:27:52.841710+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_busrx_thread the current pid is:457
+2026-11-01T17:27:52.841772+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_platform_init()
+2026-11-01T17:27:52.841834+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_cfg80211_init()
+2026-11-01T17:27:52.841895+0000 radxa-zero3 kernel: aicbsp: aicbsp_get_feature, set FEATURE_SDIO_CLOCK 150 MHz
+2026-11-01T17:27:52.841955+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_cfg80211_init sizeof(struct rwnx_hw):19192 
+2026-11-01T17:27:52.842017+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_init_aic()
+2026-11-01T17:27:52.842077+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_cmd_mgr_init()
+2026-11-01T17:27:52.842138+0000 radxa-zero3 kernel: tcp_ack_init 
+2026-11-01T17:27:52.842197+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        aicwf_prealloc_txq_alloc size is diff will to be kzalloc 
+2026-11-01T17:27:52.842290+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        aicwf_prealloc_txq_alloc txq kzalloc successful 
+2026-11-01T17:27:52.842353+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_dbg_mem_read_req()
+2026-11-01T17:27:52.842415+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (1025)DBG_MEM_READ_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:52.842478+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.842541+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x401 
+2026-11-01T17:27:52.842603+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.842663+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_dbg_mem_read_req()
+2026-11-01T17:27:52.842723+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (1025)DBG_MEM_READ_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:52.842784+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.842845+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x401 
+2026-11-01T17:27:52.842929+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.842997+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        FDRV chip_id=7, chip_sub_id=2!!
+2026-11-01T17:27:52.843060+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_platform_on()
+2026-11-01T17:27:52.843122+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        userconfig file path:aic_userconfig_8800d80.txt 
+2026-11-01T17:27:52.843185+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        ### Load file aic_userconfig_8800d80.txt
+2026-11-01T17:27:52.843248+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_load_firmware :firmware path = /lib/firmware/aic8800_fw/SDIO/aic8800D80/aic_userconfig_8800d80.txt  
+2026-11-01T17:27:52.843316+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        file md5:4c1619f2ad65562412588a297dfbc86f
+2026-11-01T17:27:52.843379+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        ### Load file done: aic_userconfig_8800d80.txt, size=2724
+2026-11-01T17:27:52.843443+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_userconfig_parsing3: AIC USERCONFIG 2022/0803/1707
+2026-11-01T17:27:52.843506+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_userconfig_parsing3: txpwr_lvl
+2026-11-01T17:27:52.843648+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=enable value=1
+2026-11-01T17:27:52.843759+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_1m_2g4 value=18
+2026-11-01T17:27:52.843831+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_2m_2g4 value=18
+2026-11-01T17:27:52.843951+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_5m5_2g4 value=18
+2026-11-01T17:27:52.844022+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_11m_2g4 value=18
+2026-11-01T17:27:52.844086+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_6m_2g4 value=18
+2026-11-01T17:27:52.844150+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_9m_2g4 value=18
+2026-11-01T17:27:52.844213+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_12m_2g4 value=18
+2026-11-01T17:27:52.844276+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_18m_2g4 value=18
+2026-11-01T17:27:52.844340+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_24m_2g4 value=16
+2026-11-01T17:27:52.844403+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_36m_2g4 value=16
+2026-11-01T17:27:52.844466+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_48m_2g4 value=15
+2026-11-01T17:27:52.844592+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11b_11ag_54m_2g4 value=15
+2026-11-01T17:27:52.844655+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs0_2g4 value=18
+2026-11-01T17:27:52.844857+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs1_2g4 value=18
+2026-11-01T17:27:52.844938+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs2_2g4 value=18
+2026-11-01T17:27:52.845015+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs3_2g4 value=18
+2026-11-01T17:27:52.845081+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs4_2g4 value=16
+2026-11-01T17:27:52.845145+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs5_2g4 value=16
+2026-11-01T17:27:52.845207+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs6_2g4 value=15
+2026-11-01T17:27:52.845270+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs7_2g4 value=15
+2026-11-01T17:27:52.845332+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs8_2g4 value=14
+2026-11-01T17:27:52.845394+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs9_2g4 value=14
+2026-11-01T17:27:52.845565+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs0_2g4 value=18
+2026-11-01T17:27:52.845634+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs1_2g4 value=18
+2026-11-01T17:27:52.845697+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs2_2g4 value=18
+2026-11-01T17:27:52.845759+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs3_2g4 value=18
+2026-11-01T17:27:52.845820+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs4_2g4 value=16
+2026-11-01T17:27:52.845882+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs5_2g4 value=16
+2026-11-01T17:27:52.845944+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs6_2g4 value=15
+2026-11-01T17:27:52.846007+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs7_2g4 value=15
+2026-11-01T17:27:52.846069+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs8_2g4 value=14
+2026-11-01T17:27:52.846130+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs9_2g4 value=14
+2026-11-01T17:27:52.846246+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs10_2g4 value=13
+2026-11-01T17:27:52.846311+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs11_2g4 value=13
+2026-11-01T17:27:52.846375+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_6m_5g value=18
+2026-11-01T17:27:52.846438+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_9m_5g value=18
+2026-11-01T17:27:52.846511+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_12m_5g value=18
+2026-11-01T17:27:52.846583+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_18m_5g value=18
+2026-11-01T17:27:52.846646+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_24m_5g value=16
+2026-11-01T17:27:52.846709+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_36m_5g value=16
+2026-11-01T17:27:52.846772+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_48m_5g value=15
+2026-11-01T17:27:52.846835+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11a_54m_5g value=15
+2026-11-01T17:27:52.846898+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs0_5g value=18
+2026-11-01T17:27:52.847024+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs1_5g value=18
+2026-11-01T17:27:52.847099+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs2_5g value=18
+2026-11-01T17:27:52.847166+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs3_5g value=18
+2026-11-01T17:27:52.847231+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs4_5g value=16
+2026-11-01T17:27:52.847295+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs5_5g value=16
+2026-11-01T17:27:52.847360+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs6_5g value=15
+2026-11-01T17:27:52.847426+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs7_5g value=15
+2026-11-01T17:27:52.847489+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs8_5g value=14
+2026-11-01T17:27:52.847552+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11n_11ac_mcs9_5g value=14
+2026-11-01T17:27:52.847615+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs0_5g value=18
+2026-11-01T17:27:52.847679+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs1_5g value=18
+2026-11-01T17:27:52.847805+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs2_5g value=18
+2026-11-01T17:27:52.847874+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs3_5g value=18
+2026-11-01T17:27:52.847937+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs4_5g value=16
+2026-11-01T17:27:52.848001+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs5_5g value=16
+2026-11-01T17:27:52.848085+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs6_5g value=14
+2026-11-01T17:27:52.848151+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs7_5g value=14
+2026-11-01T17:27:52.848219+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs8_5g value=13
+2026-11-01T17:27:52.848284+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs9_5g value=13
+2026-11-01T17:27:52.848351+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs10_5g value=12
+2026-11-01T17:27:52.848414+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_11ax_mcs11_5g value=12
+2026-11-01T17:27:52.848480+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_userconfig_parsing3: txpwr_lvl_adj
+2026-11-01T17:27:52.848614+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_enable value=0
+2026-11-01T17:27:52.848680+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_2g4_chan_1_4 value=0
+2026-11-01T17:27:52.848794+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_2g4_chan_5_9 value=0
+2026-11-01T17:27:52.848859+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_2g4_chan_10_13 value=0
+2026-11-01T17:27:52.848923+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_5g_chan_42 value=0
+2026-11-01T17:27:52.848984+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_5g_chan_58 value=0
+2026-11-01T17:27:52.849047+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_5g_chan_106 value=0
+2026-11-01T17:27:52.849110+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_5g_chan_122 value=0
+2026-11-01T17:27:52.849180+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_5g_chan_138 value=0
+2026-11-01T17:27:52.849247+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=lvl_adj_5g_chan_155 value=0
+2026-11-01T17:27:52.849310+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_userconfig_parsing3: txpwr_loss
+2026-11-01T17:27:52.849480+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=loss_enable_2g4 value=0
+2026-11-01T17:27:52.849565+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=loss_value_2g4 value=2
+2026-11-01T17:27:52.849633+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=loss_enable_5g value=0
+2026-11-01T17:27:52.849698+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=loss_value_5g value=5
+2026-11-01T17:27:52.849762+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_userconfig_parsing3: txpwr_ofst
+2026-11-01T17:27:52.849825+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_enable value=0
+2026-11-01T17:27:52.849888+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_11b_chan_1_4 value=0
+2026-11-01T17:27:52.849950+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_11b_chan_5_9 value=0
+2026-11-01T17:27:52.850012+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_11b_chan_10_13 value=0
+2026-11-01T17:27:52.850074+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_ofdm_highrate_chan_1_4 value=0
+2026-11-01T17:27:52.850188+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_ofdm_highrate_chan_5_9 value=0
+2026-11-01T17:27:52.850253+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_ofdm_highrate_chan_10_13 value=0
+2026-11-01T17:27:52.850317+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_ofdm_lowrate_chan_1_4 value=0
+2026-11-01T17:27:52.850380+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_ofdm_lowrate_chan_5_9 value=0
+2026-11-01T17:27:52.850449+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_2g4_ofdm_lowrate_chan_10_13 value=0
+2026-11-01T17:27:52.850515+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_lowrate_chan_42 value=0
+2026-11-01T17:27:52.850579+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_lowrate_chan_58 value=0
+2026-11-01T17:27:52.850644+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_lowrate_chan_106 value=0
+2026-11-01T17:27:52.850708+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_lowrate_chan_122 value=0
+2026-11-01T17:27:52.850773+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_lowrate_chan_138 value=0
+2026-11-01T17:27:52.850838+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_lowrate_chan_155 value=0
+2026-11-01T17:27:52.851132+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_highrate_chan_42 value=0
+2026-11-01T17:27:52.851250+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_highrate_chan_58 value=0
+2026-11-01T17:27:52.851318+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_highrate_chan_106 value=0
+2026-11-01T17:27:52.851385+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_highrate_chan_122 value=0
+2026-11-01T17:27:52.851451+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_highrate_chan_138 value=0
+2026-11-01T17:27:52.851617+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_highrate_chan_155 value=0
+2026-11-01T17:27:52.851719+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_midrate_chan_42 value=0
+2026-11-01T17:27:52.851787+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_midrate_chan_58 value=0
+2026-11-01T17:27:52.851853+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_midrate_chan_106 value=0
+2026-11-01T17:27:52.851918+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_midrate_chan_122 value=0
+2026-11-01T17:27:52.851984+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_midrate_chan_138 value=0
+2026-11-01T17:27:52.852048+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=ofst_5g_ofdm_midrate_chan_155 value=0
+2026-11-01T17:27:52.852114+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_userconfig_parsing3: xtal cap
+2026-11-01T17:27:52.852180+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=xtal_enable value=0
+2026-11-01T17:27:52.852244+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=xtal_cap value=24
+2026-11-01T17:27:52.852308+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_plat_nvram_set_value_v3:command=xtal_cap_fine value=31
+2026-11-01T17:27:52.852434+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        userconfig download complete
+2026-11-01T17:27:52.852499+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (124)MM_SET_STACK_START_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:52.852564+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.852627+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x7c 
+2026-11-01T17:27:52.852691+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.852802+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        is 5g support = 1, vendor_info = 0x00
+2026-11-01T17:27:52.852866+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (129)MM_GET_FW_VERSION_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:52.852932+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.852995+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x81 
+2026-11-01T17:27:52.853058+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.853121+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        Firmware Version: di Nov 08 2024 09:59:29 - g33833fe
+2026-11-01T17:27:52.853185+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_txpwr_lvl_v3_req()
+2026-11-01T17:27:52.853247+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:enable:1
+2026-11-01T17:27:52.853412+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_1m_2g4:18
+2026-11-01T17:27:52.853479+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_2m_2g4:18
+2026-11-01T17:27:52.853543+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_5m5_2g4:18
+2026-11-01T17:27:52.853607+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_11m_2g4:18
+2026-11-01T17:27:52.853674+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_6m_2g4:18
+2026-11-01T17:27:52.853746+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_9m_2g4:18
+2026-11-01T17:27:52.853808+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_12m_2g4:18
+2026-11-01T17:27:52.853872+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_18m_2g4:18
+2026-11-01T17:27:52.853936+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_24m_2g4:16
+2026-11-01T17:27:52.854000+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_36m_2g4:16
+2026-11-01T17:27:52.854065+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_48m_2g4:15
+2026-11-01T17:27:52.854192+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11b_11ag_54m_2g4:15
+2026-11-01T17:27:52.854263+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs0_2g4:18
+2026-11-01T17:27:52.854339+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs1_2g4:18
+2026-11-01T17:27:52.854403+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs2_2g4:18
+2026-11-01T17:27:52.854470+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs3_2g4:18
+2026-11-01T17:27:52.854536+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs4_2g4:16
+2026-11-01T17:27:52.854600+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs5_2g4:16
+2026-11-01T17:27:52.854665+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs6_2g4:15
+2026-11-01T17:27:52.854729+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs7_2g4:15
+2026-11-01T17:27:52.854793+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs8_2g4:14
+2026-11-01T17:27:52.854857+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs9_2g4:14
+2026-11-01T17:27:52.855002+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs0_2g4:18
+2026-11-01T17:27:52.855073+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs1_2g4:18
+2026-11-01T17:27:52.855136+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs2_2g4:18
+2026-11-01T17:27:52.855201+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs3_2g4:18
+2026-11-01T17:27:52.855265+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs4_2g4:16
+2026-11-01T17:27:52.855328+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs5_2g4:16
+2026-11-01T17:27:52.855393+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs6_2g4:15
+2026-11-01T17:27:52.855456+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs7_2g4:15
+2026-11-01T17:27:52.855519+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs8_2g4:14
+2026-11-01T17:27:52.855586+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs9_2g4:14
+2026-11-01T17:27:52.855650+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs10_2g4:13
+2026-11-01T17:27:52.855806+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs11_2g4:13
+2026-11-01T17:27:52.855880+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_1m_5g:-128
+2026-11-01T17:27:52.855947+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_2m_5g:-128
+2026-11-01T17:27:52.856013+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_5m5_5g:-128
+2026-11-01T17:27:52.856077+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_11m_5g:-128
+2026-11-01T17:27:52.856142+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_6m_5g:18
+2026-11-01T17:27:52.856206+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_9m_5g:18
+2026-11-01T17:27:52.856272+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_12m_5g:18
+2026-11-01T17:27:52.856335+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_18m_5g:18
+2026-11-01T17:27:52.856401+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_24m_5g:16
+2026-11-01T17:27:52.856466+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_36m_5g:16
+2026-11-01T17:27:52.856592+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_48m_5g:15
+2026-11-01T17:27:52.856658+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11a_54m_5g:15
+2026-11-01T17:27:52.856775+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs0_5g:18
+2026-11-01T17:27:52.856844+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs1_5g:18
+2026-11-01T17:27:52.856908+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs2_5g:18
+2026-11-01T17:27:52.856973+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs3_5g:18
+2026-11-01T17:27:52.857038+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs4_5g:16
+2026-11-01T17:27:52.857101+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs5_5g:16
+2026-11-01T17:27:52.857165+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs6_5g:15
+2026-11-01T17:27:52.857229+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs7_5g:15
+2026-11-01T17:27:52.857292+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs8_5g:14
+2026-11-01T17:27:52.857495+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11n_11ac_mcs9_5g:14
+2026-11-01T17:27:52.857587+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs0_5g:18
+2026-11-01T17:27:52.857653+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs1_5g:18
+2026-11-01T17:27:52.857717+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs2_5g:18
+2026-11-01T17:27:52.857780+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs3_5g:18
+2026-11-01T17:27:52.857845+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs4_5g:16
+2026-11-01T17:27:52.857909+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs5_5g:16
+2026-11-01T17:27:52.857974+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs6_5g:14
+2026-11-01T17:27:52.858040+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs7_5g:14
+2026-11-01T17:27:52.858121+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs8_5g:13
+2026-11-01T17:27:52.858186+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs9_5g:13
+2026-11-01T17:27:52.858317+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs10_5g:12
+2026-11-01T17:27:52.858390+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_v3_in_fdrv:lvl_11ax_mcs11_5g:12
+2026-11-01T17:27:52.858457+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        get_userconfig_txpwr_loss:loss_enable_2g4: 0, val_2g4: 2, loss_enable_5g: 0, val_5g: 5
+2026-11-01T17:27:52.858526+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:enable:1
+2026-11-01T17:27:52.858590+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_1m_2g4:18
+2026-11-01T17:27:52.858655+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_2m_2g4:18
+2026-11-01T17:27:52.858721+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_5m5_2g4:18
+2026-11-01T17:27:52.858785+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_11m_2g4:18
+2026-11-01T17:27:52.858851+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_6m_2g4:18
+2026-11-01T17:27:52.858918+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_9m_2g4:18
+2026-11-01T17:27:52.859072+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_12m_2g4:18
+2026-11-01T17:27:52.859163+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_18m_2g4:18
+2026-11-01T17:27:52.859227+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_24m_2g4:16
+2026-11-01T17:27:52.859293+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_36m_2g4:16
+2026-11-01T17:27:52.859356+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_48m_2g4:15
+2026-11-01T17:27:52.859419+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11b_11ag_54m_2g4:15
+2026-11-01T17:27:52.859482+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs0_2g4:18
+2026-11-01T17:27:52.859546+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs1_2g4:18
+2026-11-01T17:27:52.859609+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs2_2g4:18
+2026-11-01T17:27:52.859672+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs3_2g4:18
+2026-11-01T17:27:52.859735+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs4_2g4:16
+2026-11-01T17:27:52.859872+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs5_2g4:16
+2026-11-01T17:27:52.859947+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs6_2g4:15
+2026-11-01T17:27:52.860012+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs7_2g4:15
+2026-11-01T17:27:52.860078+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs8_2g4:14
+2026-11-01T17:27:52.860157+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs9_2g4:14
+2026-11-01T17:27:52.860278+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs0_2g4:18
+2026-11-01T17:27:52.860343+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs1_2g4:18
+2026-11-01T17:27:52.860408+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs2_2g4:18
+2026-11-01T17:27:52.860473+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs3_2g4:18
+2026-11-01T17:27:52.860536+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs4_2g4:16
+2026-11-01T17:27:52.860599+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs5_2g4:16
+2026-11-01T17:27:52.860662+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs6_2g4:15
+2026-11-01T17:27:52.860770+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs7_2g4:15
+2026-11-01T17:27:52.860837+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs8_2g4:14
+2026-11-01T17:27:52.860900+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs9_2g4:14
+2026-11-01T17:27:52.861067+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs10_2g4:13
+2026-11-01T17:27:52.861134+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs11_2g4:13
+2026-11-01T17:27:52.861197+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_1m_5g:-128
+2026-11-01T17:27:52.861259+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_2m_5g:-128
+2026-11-01T17:27:52.861322+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_5m5_5g:-128
+2026-11-01T17:27:52.861385+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_11m_5g:-128
+2026-11-01T17:27:52.861460+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_6m_5g:18
+2026-11-01T17:27:52.861523+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_9m_5g:18
+2026-11-01T17:27:52.861586+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_12m_5g:18
+2026-11-01T17:27:52.861650+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_18m_5g:18
+2026-11-01T17:27:52.861715+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_24m_5g:16
+2026-11-01T17:27:52.861833+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_36m_5g:16
+2026-11-01T17:27:52.861902+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_48m_5g:15
+2026-11-01T17:27:52.861965+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11a_54m_5g:15
+2026-11-01T17:27:52.862029+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs0_5g:18
+2026-11-01T17:27:52.862091+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs1_5g:18
+2026-11-01T17:27:52.862153+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs2_5g:18
+2026-11-01T17:27:52.862217+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs3_5g:18
+2026-11-01T17:27:52.862280+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs4_5g:16
+2026-11-01T17:27:52.862342+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs5_5g:16
+2026-11-01T17:27:52.862405+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs6_5g:15
+2026-11-01T17:27:52.862469+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs7_5g:15
+2026-11-01T17:27:52.862577+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs8_5g:14
+2026-11-01T17:27:52.862641+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11n_11ac_mcs9_5g:14
+2026-11-01T17:27:52.862705+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs0_5g:18
+2026-11-01T17:27:52.862768+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs1_5g:18
+2026-11-01T17:27:52.862831+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs2_5g:18
+2026-11-01T17:27:52.862912+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs3_5g:18
+2026-11-01T17:27:52.862975+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs4_5g:16
+2026-11-01T17:27:52.863038+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs5_5g:16
+2026-11-01T17:27:52.863100+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs6_5g:14
+2026-11-01T17:27:52.863164+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs7_5g:14
+2026-11-01T17:27:52.863227+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs8_5g:13
+2026-11-01T17:27:52.863335+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs9_5g:13
+2026-11-01T17:27:52.863401+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs10_5g:12
+2026-11-01T17:27:52.863466+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_lvl_v3_req:lvl_11ax_mcs11_5g:12
+2026-11-01T17:27:52.863531+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (120)MM_SET_TXPWR_IDX_LVL_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:52.863600+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.863672+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x78 
+2026-11-01T17:27:52.863737+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.863800+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_txpwr_ofst2x_req()
+2026-11-01T17:27:52.863861+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_ofst2x_in_fdrv:enable      :0
+2026-11-01T17:27:52.863924+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        pwrofst2x 2.4g: [0]:11b, [1]:ofdm_highrate, [2]:ofdm_lowrate
+                                                      chan=        1-4        5-9        10-13
+2026-11-01T17:27:52.863992+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+                                                      [0] =
+2026-11-01T17:27:52.864055+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864173+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864236+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864297+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+                                                      [1] =
+2026-11-01T17:27:52.864360+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864421+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864481+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864543+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+                                                      [2] =
+2026-11-01T17:27:52.864605+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864665+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864856+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.864927+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+                                                    pwrofst2x 5g: [0]:ofdm_lowrate, [1]:ofdm_highrate, [2]:ofdm_midrate
+                                                      chan=        36-50        51-64        98-114        115-130        131-146        147-166
+2026-11-01T17:27:52.864999+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+                                                      [0] =
+2026-11-01T17:27:52.865066+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865126+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865186+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865259+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865415+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865483+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865544+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+                                                      [1] =
+2026-11-01T17:27:52.865608+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865671+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865732+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865795+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865856+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865915+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.865977+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+                                                      [2] =
+2026-11-01T17:27:52.866040+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.866103+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.866163+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.866224+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.866285+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.866351+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)                0
+2026-11-01T17:27:52.866419+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        
+2026-11-01T17:27:52.866485+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_send_txpwr_ofst2x_req:Do not use txpwr_ofst2x
+2026-11-01T17:27:52.866609+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_msg_free()
+2026-11-01T17:27:52.866678+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_txpwr_lvl_adj_req()
+2026-11-01T17:27:52.866742+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:enable:0
+2026-11-01T17:27:52.866805+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_2g4_chan_1_4:0
+2026-11-01T17:27:52.866866+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_2g4_chan_5_9:0
+2026-11-01T17:27:52.866929+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_2g4_chan_10_13:0
+2026-11-01T17:27:52.866993+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_5g_chan_42:0
+2026-11-01T17:27:52.867056+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_5g_chan_58:0
+2026-11-01T17:27:52.867119+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_5g_chan_106:0
+2026-11-01T17:27:52.867181+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_5g_chan_122:0
+2026-11-01T17:27:52.867244+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_5g_chan_138:0
+2026-11-01T17:27:52.867361+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_txpwr_lvl_adj_in_fdrv:lvl_adj_5g_chan_155:0
+2026-11-01T17:27:52.867429+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_msg_free()
+2026-11-01T17:27:52.867492+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_rf_calib_req()
+2026-11-01T17:27:52.867556+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_xtal_cap:enable       :0
+2026-11-01T17:27:52.867620+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_xtal_cap:xtal_cap     :0
+2026-11-01T17:27:52.867685+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get_userconfig_xtal_cap:xtal_cap_fine:0
+2026-11-01T17:27:52.867751+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (106)MM_SET_RF_CALIB_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:52.867817+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:52.867883+0000 radxa-zero3 kernel: aicbsp: sdio_err:<aicwf_sdio_bus_pwrctl,1404>: bus down
+2026-11-01T17:27:52.848495+0000 radxa-zero3 systemd[1]: Started NetworkManager.service - Network Manager.
+2026-11-01T17:27:52.855204+0000 radxa-zero3 systemd[1]: Started systemd-logind.service - User Login Management.
+2026-11-01T17:27:52.887652+0000 radxa-zero3 systemd[1]: Created slice user-1000.slice - User Slice of UID 1000.
+2026-11-01T17:27:52.890048+0000 radxa-zero3 systemd[1]: Reached target network.target - Network.
+2026-11-01T17:27:52.892017+0000 radxa-zero3 systemd[1]: Reached target radxa-otgutils.target - Radxa USB OTG services.
+2026-11-01T17:27:52.893954+0000 radxa-zero3 systemd[1]: Reached target usb-gadget.target - Hardware activated USB gadget.
+2026-11-01T17:27:52.896239+0000 radxa-zero3 systemd[1]: Listening on systemd-rfkill.socket - Load/Save RF Kill Switch Status /dev/rfkill Watch.
+2026-11-01T17:27:52.897817+0000 radxa-zero3 systemd[1]: alsa-state.service - Manage Sound Card State (restore and store) was skipped because of an unmet condition check (ConditionPathExists=/etc/alsa/state-daemon.conf).
+2026-11-01T17:27:52.935702+0000 radxa-zero3 systemd[1]: Starting alsa-restore.service - Save/Restore Sound Card State...
+2026-11-01T17:27:52.945774+0000 radxa-zero3 systemd[1]: Starting dnsmasq.service - dnsmasq - A lightweight DHCP and caching DNS server...
+2026-11-01T17:27:52.957501+0000 radxa-zero3 systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+2026-11-01T17:27:52.971621+0000 radxa-zero3 systemd[1]: Starting systemd-hostnamed.service - Hostname Service...
+2026-11-01T17:27:52.985225+0000 radxa-zero3 systemd[1]: Starting systemd-user-sessions.service - Permit User Sessions...
+2026-11-01T17:27:52.995496+0000 radxa-zero3 systemd[1]: Starting user-runtime-dir@1000.service - User Runtime Directory /run/user/1000...
+2026-11-01T17:27:53.007331+0000 radxa-zero3 systemd[1]: Started microduck-studio.service - Microduck Studio (Python 3.13).
+2026-11-01T17:27:53.032846+0000 radxa-zero3 systemd[1]: Finished alsa-restore.service - Save/Restore Sound Card State.
+2026-11-01T17:27:53.039956+0000 radxa-zero3 systemd[1]: Reached target sound.target - Sound Card.
+2026-11-01T17:27:53.051088+0000 radxa-zero3 systemd[1]: Starting systemd-rfkill.service - Load/Save RF Kill Switch Status...
+2026-11-01T17:27:53.078733+0000 radxa-zero3 systemd[1]: Finished systemd-user-sessions.service - Permit User Sessions.
+2026-11-01T17:27:53.094404+0000 radxa-zero3 systemd[1]: Starting plymouth-quit-wait.service - Hold until boot process finishes up...
+2026-11-01T17:27:53.103066+0000 radxa-zero3 systemd[1]: Starting plymouth-quit.service - Terminate Plymouth Boot Screen...
+2026-11-01T17:27:53.124847+0000 radxa-zero3 kernel: [BT_RFKILL]: rfkill_rk_set_power: set bt wake_host high!
+2026-11-01T17:27:53.126123+0000 radxa-zero3 systemd[1]: Finished plymouth-quit-wait.service - Hold until boot process finishes up.
+2026-11-01T17:27:53.131133+0000 radxa-zero3 systemd[1]: Finished plymouth-quit.service - Terminate Plymouth Boot Screen.
+2026-11-01T17:27:53.134371+0000 radxa-zero3 systemd[1]: Received SIGRTMIN+21 from PID 235 (n/a).
+2026-11-01T17:27:53.143448+0000 radxa-zero3 systemd[1]: Started getty@tty1.service - Getty on tty1.
+2026-11-01T17:27:53.148099+0000 radxa-zero3 systemd[1]: Reached target getty.target - Login Prompts.
+2026-11-01T17:27:53.180853+0000 radxa-zero3 kernel: [BT_RFKILL]: rfkill_rk_set_power: set bt wake_host input!
+2026-11-01T17:27:53.181105+0000 radxa-zero3 kernel: [BT_RFKILL]: ENABLE UART_RTS
+2026-11-01T17:27:53.186717+0000 radxa-zero3 dnsmasq[490]: started, version 2.90 cachesize 150
+2026-11-01T17:27:53.186806+0000 radxa-zero3 dnsmasq[490]: DNS service limited to local subnets
+2026-11-01T17:27:53.186840+0000 radxa-zero3 dnsmasq[490]: compile time options: IPv6 GNU-getopt DBus no-UBus i18n IDN2 DHCP DHCPv6 no-Lua TFTP conntrack ipset nftset auth cryptohash DNSSEC loop-detect inotify dumpfile
+2026-11-01T17:27:53.187355+0000 radxa-zero3 dnsmasq[490]: reading /etc/resolv.conf
+2026-11-01T17:27:53.187400+0000 radxa-zero3 dnsmasq[490]: using nameserver 192.168.1.1#53
+2026-11-01T17:27:53.187435+0000 radxa-zero3 dnsmasq[490]: using nameserver fe80::1#53
+2026-11-01T17:27:53.187689+0000 radxa-zero3 dnsmasq[490]: read /etc/hosts - 7 names
+2026-11-01T17:27:53.248370+0000 radxa-zero3 systemd[1]: Started dnsmasq.service - dnsmasq - A lightweight DHCP and caching DNS server.
+2026-11-01T17:27:53.251683+0000 radxa-zero3 systemd[1]: Reached target nss-lookup.target - Host and Network Name Lookups.
+2026-11-01T17:27:53.262493+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:53.262344Z  WARN robotd: seated boot detected — will stand up via the sitstand policy deviation="0.54"
+2026-11-01T17:27:53.288875+0000 radxa-zero3 kernel: [BT_RFKILL]: DISABLE UART_RTS
+2026-11-01T17:27:53.289125+0000 radxa-zero3 kernel: [BT_RFKILL]: bt turn on power
+2026-11-01T17:27:53.289207+0000 radxa-zero3 kernel: [BT_RFKILL]: Request irq for bt wakeup host
+2026-11-01T17:27:53.292802+0000 radxa-zero3 kernel: [BT_RFKILL]: ** disable irq
+2026-11-01T17:27:53.293799+0000 radxa-zero3 systemd[1]: Started systemd-rfkill.service - Load/Save RF Kill Switch Status.
+2026-11-01T17:27:53.393217+0000 radxa-zero3 systemd[1]: Finished user-runtime-dir@1000.service - User Runtime Directory /run/user/1000.
+2026-11-01T17:27:53.413405+0000 radxa-zero3 dbus-daemon[361]: [system] Successfully activated service 'org.freedesktop.hostname1'
+2026-11-01T17:27:53.422319+0000 radxa-zero3 sshd[504]: Server listening on 0.0.0.0 port 22.
+2026-11-01T17:27:53.425849+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.4257] hostname: hostname: using hostnamed
+2026-11-01T17:27:53.422502+0000 radxa-zero3 sshd[504]: Server listening on :: port 22.
+2026-11-01T17:27:53.425926+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.4258] hostname: static hostname changed from (none) to "radxa-zero3"
+2026-11-01T17:27:53.428201+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.4281] dns-mgr: init: dns=default,systemd-resolved rc-manager=symlink (auto)
+2026-11-01T17:27:53.431064+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.4309] manager[0xaaaaf149a000]: rfkill: Wi-Fi hardware radio set enabled
+2026-11-01T17:27:53.431174+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.4311] manager[0xaaaaf149a000]: rfkill: WWAN hardware radio set enabled
+2026-11-01T17:27:53.439417+0000 radxa-zero3 systemd[1]: Starting user@1000.service - User Manager for UID 1000...
+2026-11-01T17:27:53.443666+0000 radxa-zero3 systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+2026-11-01T17:27:53.451091+0000 radxa-zero3 systemd[1]: Started systemd-hostnamed.service - Hostname Service.
+2026-11-01T17:27:53.503314+0000 radxa-zero3 (systemd)[510]: pam_unix(systemd-user:session): session opened for user radxa(uid=1000) by (uid=0)
+2026-11-01T17:27:53.510396+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.5103] Loaded device plugin: NMWwanFactory (/usr/lib/aarch64-linux-gnu/NetworkManager/1.42.4/libnm-device-plugin-wwan.so)
+2026-11-01T17:27:53.519294+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.5192] Loaded device plugin: NMWifiFactory (/usr/lib/aarch64-linux-gnu/NetworkManager/1.42.4/libnm-device-plugin-wifi.so)
+2026-11-01T17:27:53.524870+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.5246] Loaded device plugin: NMAtmManager (/usr/lib/aarch64-linux-gnu/NetworkManager/1.42.4/libnm-device-plugin-adsl.so)
+2026-11-01T17:27:53.536174+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.5360] Loaded device plugin: NMBluezManager (/usr/lib/aarch64-linux-gnu/NetworkManager/1.42.4/libnm-device-plugin-bluetooth.so)
+2026-11-01T17:27:53.547625+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.5474] Loaded device plugin: NMTeamFactory (/usr/lib/aarch64-linux-gnu/NetworkManager/1.42.4/libnm-device-plugin-team.so)
+2026-11-01T17:27:53.549931+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.5498] manager: rfkill: Wi-Fi enabled by radio killswitch; enabled by state file
+2026-11-01T17:27:53.550482+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.5503] manager: rfkill: WWAN enabled by radio killswitch; enabled by state file
+2026-11-01T17:27:53.550805+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.5507] manager: Networking is enabled by state file
+2026-11-01T17:27:53.554170+0000 radxa-zero3 dbus-daemon[361]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.4' (uid=0 pid=396 comm="/usr/sbin/NetworkManager --no-daemon")
+2026-11-01T17:27:53.563016+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.5629] settings: Loaded settings plugin: ifupdown ("/usr/lib/aarch64-linux-gnu/NetworkManager/1.42.4/libnm-settings-plugin-ifupdown.so")
+2026-11-01T17:27:53.563216+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.5631] settings: Loaded settings plugin: keyfile (internal)
+2026-11-01T17:27:53.563303+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.5632] ifupdown: management mode: unmanaged
+2026-11-01T17:27:53.570991+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.5707] ifupdown: interfaces file /etc/network/interfaces doesn't exist
+2026-11-01T17:27:53.599639+0000 radxa-zero3 systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+2026-11-01T17:27:53.623039+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.6228] dhcp: init: Using DHCP client 'internal'
+2026-11-01T17:27:53.628122+0000 radxa-zero3 rsetup[367]: Command timed out.
+2026-11-01T17:27:53.629500+0000 radxa-zero3 systemd[1]: rsetup-aic8800-reset@ttyS1.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
+2026-11-01T17:27:53.630467+0000 radxa-zero3 systemd[1]: rsetup-aic8800-reset@ttyS1.service: Failed with result 'exit-code'.
+2026-11-01T17:27:53.632125+0000 radxa-zero3 systemd[1]: Failed to start rsetup-aic8800-reset@ttyS1.service - Reset AIC8800 Bluetooth on ttyS1.
+2026-11-01T17:27:53.632848+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.6326] manager: (lo): new Loopback device (/org/freedesktop/NetworkManager/Devices/1)
+2026-11-01T17:27:53.636299+0000 radxa-zero3 systemctl[399]: Job for rsetup-aic8800-reset@ttyS1.service failed because the control process exited with error code.
+2026-11-01T17:27:53.636357+0000 radxa-zero3 systemctl[399]: See "systemctl status rsetup-aic8800-reset@ttyS1.service" and "journalctl -xeu rsetup-aic8800-reset@ttyS1.service" for details.
+2026-11-01T17:27:53.637017+0000 radxa-zero3 systemd[1]: Reached target multi-user.target - Multi-User System.
+2026-11-01T17:27:53.660420+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.6603] device (lo): state change: unmanaged -> unavailable (reason 'connection-assumed', sys-iface-state: 'external')
+2026-11-01T17:27:53.670919+0000 radxa-zero3 systemd[1]: Starting rsetup-hciattach@ttyS1.service - hciattach on ttyS1...
+2026-11-01T17:27:53.681064+0000 radxa-zero3 systemd[1]: Starting systemd-update-utmp-runlevel.service - Record Runlevel Change in UTMP...
+2026-11-01T17:27:53.710301+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:53.697447Z  WARN robotd: policy loaded mode="walk" walk=/home/radxa/studio-dev/state/models/316b92cd3d4f42babda055a804e73b03/policy.onnx stand=None sitstand=Some("/home/radxa/studio-dev/state/models/777c1b28fe47420b9180a4298e04b0bb/policy.onnx") ground_pick=Some("/home/radxa/studio-dev/state/models/33bb2637cdc947809511af1985397e26/policy.onnx") kicks=true roulade=Some("/home/radxa/studio-dev/state/models/4bcb5891434a43eeaf19842ae9444520/policy.onnx") limp_fall=false
+2026-11-01T17:27:53.710301+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:53.697851Z  INFO robotd: startup status step=3 status="success" detail="随包模型可用"
+2026-11-01T17:27:53.710301+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:53.698284Z  INFO robotd: startup status step=4 status="starting" detail="等待首个 50 Hz 控制周期完成"
+2026-11-01T17:27:53.681794+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.6816] device (lo): state change: unavailable -> disconnected (reason 'connection-assumed', sys-iface-state: 'external')
+2026-11-01T17:27:53.685719+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.6856] device (lo): Activation: starting connection 'lo' (9b52c67e-d879-4416-b189-e53ef40293ce)
+2026-11-01T17:27:53.717478+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:53.715525Z  WARN duck_control::feetech: Feetech retains native servo gains; XL330 gain requests are not written
+2026-11-01T17:27:53.717478+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:53.715752Z  INFO robotd: startup status step=4 status="success" detail="首个控制周期完成；50 Hz 循环运行，运动需显式请求"
+2026-11-01T17:27:53.688224+0000 radxa-zero3 systemd[1]: config.automount: Got automount request for /config, triggered by 368 (rsetup)
+2026-11-01T17:27:53.693287+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.6931] failed to open /run/network/ifstate
+2026-11-01T17:27:53.705702+0000 radxa-zero3 systemd[1]: Mounting config.mount - /config...
+2026-11-01T17:27:53.721489+0000 radxa-zero3 kernel: FAT-fs (mmcblk0p1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+2026-11-01T17:27:53.723234+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.7231] device (lo): state change: disconnected -> prepare (reason 'none', sys-iface-state: 'external')
+2026-11-01T17:27:53.725701+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.7255] device (lo): state change: prepare -> config (reason 'none', sys-iface-state: 'external')
+2026-11-01T17:27:53.727898+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.7277] device (lo): state change: config -> ip-config (reason 'none', sys-iface-state: 'external')
+2026-11-01T17:27:53.730873+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.7306] device (lo): state change: ip-config -> ip-check (reason 'none', sys-iface-state: 'external')
+2026-11-01T17:27:53.749737+0000 radxa-zero3 systemd[1]: systemd-update-utmp-runlevel.service: Deactivated successfully.
+2026-11-01T17:27:53.751111+0000 radxa-zero3 systemd[1]: Finished systemd-update-utmp-runlevel.service - Record Runlevel Change in UTMP.
+2026-11-01T17:27:53.768917+0000 radxa-zero3 kernel: FAT-fs (mmcblk0p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+2026-11-01T17:27:53.769165+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x6a 
+2026-11-01T17:27:53.773402+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.773651+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_get_macaddr_req()
+2026-11-01T17:27:53.773848+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (116)MM_GET_MAC_ADDR_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.773928+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.791162+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x74 
+2026-11-01T17:27:53.791478+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.791591+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        get macaddr: [MAC_REDACTED]
+2026-11-01T17:27:53.791665+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_reset()
+2026-11-01T17:27:53.791731+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (1)MM_RESET_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.791796+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.791861+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1 
+2026-11-01T17:27:53.791926+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.791989+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_version_req()
+2026-11-01T17:27:53.792052+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (5)MM_VERSION_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.792117+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.792180+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x5 
+2026-11-01T17:27:53.792379+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.792449+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_set_vers()
+2026-11-01T17:27:53.786034+0000 radxa-zero3 systemd[1]: Mounted config.mount - /config.
+2026-11-01T17:27:53.795439+0000 radxa-zero3 dbus-daemon[361]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+2026-11-01T17:27:53.798279+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_me_config_req()
+2026-11-01T17:27:53.798530+0000 radxa-zero3 kernel: ieee80211 phy0: HT supp 1, VHT supp 1, HE supp 1
+2026-11-01T17:27:53.806244+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (5121)ME_CONFIG_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.806481+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.806585+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1401 
+2026-11-01T17:27:53.806804+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.806935+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_me_chan_config_req()
+2026-11-01T17:27:53.807136+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (5123)ME_CHAN_CONFIG_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.807285+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.807360+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1403 
+2026-11-01T17:27:53.807466+0000 radxa-zero3 kernel: Bluetooth: Core ver 2.22
+2026-11-01T17:27:53.807533+0000 radxa-zero3 kernel: NET: Registered PF_BLUETOOTH protocol family
+2026-11-01T17:27:53.807596+0000 radxa-zero3 kernel: Bluetooth: HCI device and connection manager initialized
+2026-11-01T17:27:53.807659+0000 radxa-zero3 kernel: Bluetooth: HCI socket layer initialized
+2026-11-01T17:27:53.807773+0000 radxa-zero3 kernel: Bluetooth: L2CAP socket layer initialized
+2026-11-01T17:27:53.807848+0000 radxa-zero3 kernel: Bluetooth: SCO socket layer initialized
+2026-11-01T17:27:53.807927+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.808342+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        getRegdomainFromRwnxDB set ccode:00 
+2026-11-01T17:27:53.808443+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_get_countrycode_channels support channel:1 2 3 4 5 6 7 8 9 10 11 12 13 14 36 40 44 48 52 56 60 64 100 104 108 112 116 120 124 128 132 136 140 144 149 153 157 161 165 
+2026-11-01T17:27:53.808951+0000 radxa-zero3 kernel: ieee80211 phy0: 
+                                                    *******************************************************
+                                                    ** CAUTION: USING PERMISSIVE CUSTOM REGULATORY RULES **
+                                                    *******************************************************
+2026-11-01T17:27:53.812520+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_me_chan_config_req()
+2026-11-01T17:27:53.812745+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (5123)ME_CHAN_CONFIG_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.812888+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.812968+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1403 
+2026-11-01T17:27:53.813035+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.813101+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_dbgfs_register()
+2026-11-01T17:27:53.813170+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_interface_add: wlan%d, 2, 10
+2026-11-01T17:27:53.813236+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        interface add:78 22 88 75 bf ea
+2026-11-01T17:27:53.810259+0000 radxa-zero3 systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+2026-11-01T17:27:53.829564+0000 radxa-zero3 systemd[1]: rsetup.service: Deactivated successfully.
+2026-11-01T17:27:53.832770+0000 radxa-zero3 kernel: Bluetooth: HCI UART driver ver 2.3
+2026-11-01T17:27:53.832969+0000 radxa-zero3 kernel: Bluetooth: HCI UART protocol H4 registered
+2026-11-01T17:27:53.833055+0000 radxa-zero3 kernel: Bluetooth: HCI UART protocol ATH3K registered
+2026-11-01T17:27:53.833124+0000 radxa-zero3 kernel: Bluetooth: HCI UART protocol Three-wire (H5) registered
+2026-11-01T17:27:53.833189+0000 radxa-zero3 kernel: Bluetooth: HCI UART protocol Intel registered
+2026-11-01T17:27:53.833253+0000 radxa-zero3 kernel: Bluetooth: HCI UART protocol Broadcom registered
+2026-11-01T17:27:53.838993+0000 radxa-zero3 hciattach[527]: Device setup complete
+2026-11-01T17:27:53.840857+0000 radxa-zero3 systemd[1]: Started rsetup-hciattach@ttyS1.service - hciattach on ttyS1.
+2026-11-01T17:27:53.854372+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.8542] device (lo): state change: ip-check -> secondaries (reason 'none', sys-iface-state: 'external')
+2026-11-01T17:27:53.855444+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.8553] device (lo): state change: secondaries -> activated (reason 'none', sys-iface-state: 'external')
+2026-11-01T17:27:53.868809+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:53.869068+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        New interface create wlan0 
+2026-11-01T17:27:53.871413+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.8712] device (lo): Activation: successful, device activated.
+2026-11-01T17:27:53.877309+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.8772] manager: startup complete
+2026-11-01T17:27:53.885173+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:53.884773Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=0.26694122019669825
+2026-11-01T17:27:53.888472+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.8883] device (wlan0): driver supports Access Point (AP) mode
+2026-11-01T17:27:53.889255+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:53.891730+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.8916] manager: (wlan0): new 802.11 Wi-Fi device (/org/freedesktop/NetworkManager/Devices/2)
+2026-11-01T17:27:53.922932+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.9228] rfkill1: found Wi-Fi radio killswitch (at /sys/devices/platform/fe2c0000.mmc/mmc_host/mmc2/mmc2:390b/mmc2:390b:1/ieee80211/phy0/rfkill1) (driver aicwf_sdio)
+2026-11-01T17:27:53.924116+0000 radxa-zero3 robotd[366]: 2026-11-01T17:27:53.923618Z  WARN robotd: bus read failed error=bus transaction failed: Feetech Sync Read timeout; missing IDs [12, 13, 14] consecutive=1 also=0
+2026-11-01T17:27:53.938123+0000 radxa-zero3 systemd[1]: Reached target bluetooth.target - Bluetooth Support.
+2026-11-01T17:27:53.979114+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554073.9790] device (wlan0): state change: unmanaged -> unavailable (reason 'managed', sys-iface-state: 'external')
+2026-11-01T17:27:53.984849+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_open()
+2026-11-01T17:27:53.985478+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_start()
+2026-11-01T17:27:53.985624+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (3)MM_START_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.985701+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.985770+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x3 
+2026-11-01T17:27:53.989059+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.989311+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_coex_req()
+2026-11-01T17:27:53.989404+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (102)MM_SET_COEX_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.989473+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.989538+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x66 
+2026-11-01T17:27:53.989602+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.989665+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_open rwnx_vif->drv_flags:4
+2026-11-01T17:27:53.989727+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_add_if()
+2026-11-01T17:27:53.989907+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (7)MM_ADD_IF_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:53.989979+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.990042+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x7 
+2026-11-01T17:27:53.990104+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:53.990164+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_open sta create vif in rwnx_hw->vif_table[0] 
+2026-11-01T17:27:53.996836+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.021136+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.021419+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.025046+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.025350+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.030239+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.133929+0000 radxa-zero3 kernel: rwnx_virtual_interface_add: 10, p2p-dev-wlan0
+2026-11-01T17:27:54.134330+0000 radxa-zero3 kernel: rwnx_virtual_interface_add, ifname=p2p-dev-wlan0, wdev=00000000aed5b707, vif_idx=1
+2026-11-01T17:27:54.134496+0000 radxa-zero3 kernel: p2p dev addr=78 22 88 75 bf eb
+2026-11-01T17:27:54.134780+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.134890+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.155424+0000 radxa-zero3 systemd[510]: Queued start job for default target default.target.
+2026-11-01T17:27:54.218774+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.219052+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.219190+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.219279+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.219358+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.219427+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:54.219494+0000 radxa-zero3 kernel: P2P interface started
+2026-11-01T17:27:54.198922+0000 radxa-zero3 systemd[510]: Created slice app.slice - User Application Slice.
+2026-11-01T17:27:54.166142+0000 radxa-zero3 wpa_supplicant[403]: nl80211: kernel reports: Registration to specific type not supported
+2026-11-01T17:27:54.202636+0000 radxa-zero3 systemd[510]: Created slice session.slice - User Core Session Slice.
+2026-11-01T17:27:54.208297+0000 radxa-zero3 systemd[510]: drkonqi-coredump-cleanup.timer - Cleanup lingering KCrash metadata was skipped because of an unmet condition check (ConditionPathExistsGlob=/home/radxa/.cache/kcrash-metadata/*.ini).
+2026-11-01T17:27:54.208550+0000 radxa-zero3 systemd[510]: Reached target bluetooth.target - Bluetooth.
+2026-11-01T17:27:54.208690+0000 radxa-zero3 systemd[510]: Reached target paths.target - Paths.
+2026-11-01T17:27:54.209134+0000 radxa-zero3 systemd[510]: Reached target timers.target - Timers.
+2026-11-01T17:27:54.221258+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554074.2211] device (wlan0): supplicant interface state: internal-starting -> disconnected
+2026-11-01T17:27:54.221700+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554074.2216] Wi-Fi P2P device controlled by interface wlan0 created
+2026-11-01T17:27:54.225034+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554074.2249] manager: (p2p-dev-wlan0): new 802.11 Wi-Fi P2P device (/org/freedesktop/NetworkManager/Devices/3)
+2026-11-01T17:27:54.225087+0000 radxa-zero3 systemd[510]: Starting dbus.socket - D-Bus User Message Bus Socket...
+2026-11-01T17:27:54.229497+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554074.2294] device (p2p-dev-wlan0): state change: unmanaged -> unavailable (reason 'managed', sys-iface-state: 'external')
+2026-11-01T17:27:54.238877+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554074.2387] device (wlan0): state change: unavailable -> disconnected (reason 'supplicant-available', sys-iface-state: 'managed')
+2026-11-01T17:27:54.241882+0000 radxa-zero3 systemd[510]: Listening on drkonqi-coredump-launcher.socket - Socket to launch DrKonqi for a systemd-coredump crash.
+2026-11-01T17:27:54.243484+0000 radxa-zero3 systemd[510]: Listening on pipewire-pulse.socket - PipeWire PulseAudio.
+2026-11-01T17:27:54.244469+0000 radxa-zero3 systemd[510]: Listening on pipewire.socket - PipeWire Multimedia System Socket.
+2026-11-01T17:27:54.245500+0000 radxa-zero3 systemd[510]: Listening on pk-debconf-helper.socket - debconf communication socket.
+2026-11-01T17:27:54.248881+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_cfg80211_scan()
+2026-11-01T17:27:54.249124+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_scanu_req()
+2026-11-01T17:27:54.249215+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:1(2412) 
+2026-11-01T17:27:54.249434+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:2(2417) 
+2026-11-01T17:27:54.249550+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:3(2422) 
+2026-11-01T17:27:54.249621+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:4(2427) 
+2026-11-01T17:27:54.249686+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:5(2432) 
+2026-11-01T17:27:54.249749+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:6(2437) 
+2026-11-01T17:27:54.249812+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:7(2442) 
+2026-11-01T17:27:54.249875+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:8(2447) 
+2026-11-01T17:27:54.249936+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:9(2452) 
+2026-11-01T17:27:54.250000+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:10(2457) 
+2026-11-01T17:27:54.250067+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:11(2462) 
+2026-11-01T17:27:54.250132+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:12(2467) 
+2026-11-01T17:27:54.250278+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:13(2472) 
+2026-11-01T17:27:54.250346+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:14(2484) 
+2026-11-01T17:27:54.250411+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:36(5180) 
+2026-11-01T17:27:54.250475+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:40(5200) 
+2026-11-01T17:27:54.250539+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:44(5220) 
+2026-11-01T17:27:54.250603+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:48(5240) 
+2026-11-01T17:27:54.250667+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:52(5260) 
+2026-11-01T17:27:54.250731+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:56(5280) 
+2026-11-01T17:27:54.250795+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:60(5300) 
+2026-11-01T17:27:54.250861+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:64(5320) 
+2026-11-01T17:27:54.250925+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:100(5500) 
+2026-11-01T17:27:54.250989+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:104(5520) 
+2026-11-01T17:27:54.251118+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:108(5540) 
+2026-11-01T17:27:54.251186+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:112(5560) 
+2026-11-01T17:27:54.251249+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:116(5580) 
+2026-11-01T17:27:54.251313+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:120(5600) 
+2026-11-01T17:27:54.251377+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:124(5620) 
+2026-11-01T17:27:54.251441+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:128(5640) 
+2026-11-01T17:27:54.251505+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:132(5660) 
+2026-11-01T17:27:54.251571+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:136(5680) 
+2026-11-01T17:27:54.251634+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:140(5700) 
+2026-11-01T17:27:54.251701+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:144(5720) 
+2026-11-01T17:27:54.251765+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:149(5745) 
+2026-11-01T17:27:54.251830+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:153(5765) 
+2026-11-01T17:27:54.251954+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:157(5785) 
+2026-11-01T17:27:54.252021+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:161(5805) 
+2026-11-01T17:27:54.252085+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:165(5825) 
+2026-11-01T17:27:54.252149+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (4105)SCANU_START_CFM_ADDTIONAL reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:54.252214+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:54.252278+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1009 
+2026-11-01T17:27:54.252344+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:54.250055+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554074.2499] device (p2p-dev-wlan0): state change: unavailable -> disconnected (reason 'none', sys-iface-state: 'managed')
+2026-11-01T17:27:54.253064+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.256873+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.266194+0000 radxa-zero3 systemd[510]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+2026-11-01T17:27:54.270119+0000 radxa-zero3 systemd[510]: Reached target sockets.target - Sockets.
+2026-11-01T17:27:54.270323+0000 radxa-zero3 systemd[510]: Reached target basic.target - Basic System.
+2026-11-01T17:27:54.270703+0000 radxa-zero3 systemd[510]: drkonqi-coredump-cleanup.service - Cleanup lingering KCrash metadata was skipped because of an unmet condition check (ConditionPathExistsGlob=/home/radxa/.cache/kcrash-metadata/*.ini).
+2026-11-01T17:27:54.270894+0000 radxa-zero3 systemd[1]: Started user@1000.service - User Manager for UID 1000.
+2026-11-01T17:27:54.271786+0000 radxa-zero3 systemd[1]: Startup finished in 4.891s (kernel) + 6.331s (userspace) = 11.223s.
+2026-11-01T17:27:54.276794+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.290129+0000 radxa-zero3 systemd[510]: Started pipewire.service - PipeWire Multimedia Service.
+2026-11-01T17:27:54.297329+0000 radxa-zero3 systemd[510]: Started wireplumber.service - Multimedia Service Session Manager.
+2026-11-01T17:27:54.304907+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.314086+0000 radxa-zero3 systemd[510]: Started pipewire-pulse.service - PipeWire PulseAudio.
+2026-11-01T17:27:54.314516+0000 radxa-zero3 systemd[510]: Reached target default.target - Main User Target.
+2026-11-01T17:27:54.315883+0000 radxa-zero3 systemd[510]: Startup finished in 761ms.
+2026-11-01T17:27:54.340996+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.376877+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.408844+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.416852+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.444845+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.445711+0000 radxa-zero3 systemd[510]: Starting dbus.service - D-Bus User Message Bus...
+2026-11-01T17:27:54.448782+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.485054+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.500914+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.513147+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.517097+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.524802+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.536799+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.539994+0000 radxa-zero3 systemd[510]: Started dbus.service - D-Bus User Message Bus.
+2026-11-01T17:27:54.544809+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.547134+0000 radxa-zero3 pipewire[573]: mod.rt: Can't find org.freedesktop.portal.Desktop. Is xdg-desktop-portal running?
+2026-11-01T17:27:54.547232+0000 radxa-zero3 pipewire[573]: mod.rt: found session bus but no portal
+2026-11-01T17:27:54.548976+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.548243+0000 radxa-zero3 pipewire-pulse[576]: mod.rt: Can't find org.freedesktop.portal.Desktop. Is xdg-desktop-portal running?
+2026-11-01T17:27:54.548341+0000 radxa-zero3 pipewire-pulse[576]: mod.rt: found session bus but no portal
+2026-11-01T17:27:54.549412+0000 radxa-zero3 wireplumber[575]: Can't find org.freedesktop.portal.Desktop. Is xdg-desktop-portal running?
+2026-11-01T17:27:54.549449+0000 radxa-zero3 wireplumber[575]: found session bus but no portal
+2026-11-01T17:27:54.565633+0000 radxa-zero3 dbus-daemon[361]: [system] Activating via systemd: service name='org.freedesktop.PolicyKit1' unit='polkit.service' requested by ':1.0' (uid=0 pid=369 comm="/usr/libexec/rtkit-daemon")
+2026-11-01T17:27:54.568964+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.580795+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.589185+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.598659+0000 radxa-zero3 systemd[1]: Starting polkit.service - Authorization Manager...
+2026-11-01T17:27:54.600792+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.604794+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.640419+0000 radxa-zero3 polkitd[587]: Started polkitd version 122
+2026-11-01T17:27:54.642557+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.644811+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.664943+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.666736+0000 radxa-zero3 polkitd[587]: Loading rules from directory /etc/polkit-1/rules.d
+2026-11-01T17:27:54.668972+0000 radxa-zero3 polkitd[587]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-11-01T17:27:54.679319+0000 radxa-zero3 polkitd[587]: Finished loading, compiling and executing 6 rules
+2026-11-01T17:27:54.682683+0000 radxa-zero3 dbus-daemon[361]: [system] Successfully activated service 'org.freedesktop.PolicyKit1'
+2026-11-01T17:27:54.683680+0000 radxa-zero3 systemd[1]: Started polkit.service - Authorization Manager.
+2026-11-01T17:27:54.686645+0000 radxa-zero3 polkitd[587]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+2026-11-01T17:27:54.696861+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.728794+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.784851+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.803380+0000 radxa-zero3 pipewire[573]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:27:54.803807+0000 radxa-zero3 pipewire[573]: mod.rt: could not set nice-level to -11: Permission denied
+2026-11-01T17:27:54.817903+0000 radxa-zero3 wireplumber[575]: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:27:54.818271+0000 radxa-zero3 wireplumber[575]: could not set nice-level to -11: Permission denied
+2026-11-01T17:27:54.820811+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.821099+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.821226+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.821304+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.824903+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.831341+0000 radxa-zero3 rtkit-daemon[369]: Supervising 0 threads of 0 processes of 1 users.
+2026-11-01T17:27:54.831628+0000 radxa-zero3 rtkit-daemon[369]: Supervising 0 threads of 0 processes of 1 users.
+2026-11-01T17:27:54.831664+0000 radxa-zero3 pipewire-pulse[576]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:27:54.831979+0000 radxa-zero3 pipewire-pulse[576]: mod.rt: could not set nice-level to -11: Permission denied
+2026-11-01T17:27:54.833909+0000 radxa-zero3 rtkit-daemon[369]: Supervising 0 threads of 0 processes of 1 users.
+2026-11-01T17:27:54.862746+0000 radxa-zero3 rtkit-daemon[369]: Supervising 0 threads of 0 processes of 1 users.
+2026-11-01T17:27:54.876837+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.889863+0000 radxa-zero3 wireplumber[575]: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:27:54.889987+0000 radxa-zero3 wireplumber[575]: could not make thread 618 realtime using RTKit: Permission denied
+2026-11-01T17:27:54.897706+0000 radxa-zero3 rtkit-daemon[369]: Supervising 0 threads of 0 processes of 1 users.
+2026-11-01T17:27:54.899109+0000 radxa-zero3 rtkit-daemon[369]: Supervising 0 threads of 0 processes of 1 users.
+2026-11-01T17:27:54.908859+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:54.912906+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.917218+0000 radxa-zero3 pipewire-pulse[576]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:27:54.917315+0000 radxa-zero3 pipewire-pulse[576]: mod.rt: could not make thread 623 realtime using RTKit: Permission denied
+2026-11-01T17:27:54.924835+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:54.936931+0000 radxa-zero3 pipewire[573]: mod.rt: RTKit error: org.freedesktop.DBus.Error.AccessDenied
+2026-11-01T17:27:54.937041+0000 radxa-zero3 pipewire[573]: mod.rt: could not make thread 624 realtime using RTKit: Permission denied
+2026-11-01T17:27:54.964810+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.000817+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.001101+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.024868+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.036840+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.050505+0000 radxa-zero3 wireplumber[575]: SPA handle 'api.libcamera.enum.manager' could not be loaded; is it installed?
+2026-11-01T17:27:55.050615+0000 radxa-zero3 wireplumber[575]: PipeWire's libcamera SPA missing or broken. libcamera not supported.
+2026-11-01T17:27:55.068839+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.104893+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.140890+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.176899+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.181057+0000 radxa-zero3 kernel: dwhdmi-rockchip fe0a0000.hdmi: Rate 0 missing; compute N dynamically
+2026-11-01T17:27:55.182175+0000 radxa-zero3 kernel: dwhdmi-rockchip fe0a0000.hdmi: Rate 0 missing; compute N dynamically
+2026-11-01T17:27:55.183251+0000 radxa-zero3 kernel: dwhdmi-rockchip fe0a0000.hdmi: Rate 0 missing; compute N dynamically
+2026-11-01T17:27:55.184358+0000 radxa-zero3 kernel: dwhdmi-rockchip fe0a0000.hdmi: Rate 0 missing; compute N dynamically
+2026-11-01T17:27:55.203392+0000 radxa-zero3 wireplumber[575]: GetManagedObjects() failed: org.freedesktop.DBus.Error.NameHasNoOwner
+2026-11-01T17:27:55.211566+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.244807+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.280938+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.316956+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.348756+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.384825+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.420777+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.456877+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.488842+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.524799+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.560808+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.561318+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.561472+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.580955+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.589006+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.597011+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.648787+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.704909+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.760943+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.796999+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.797635+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1001 
+2026-11-01T17:27:55.797892+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_rx_scanu_start_cfm()
+2026-11-01T17:27:55.867120+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8669] policy: auto-activating connection '[WIFI_SSID_REDACTED]' (e2b56e81-9676-42fb-970d-9c5b004c3551)
+2026-11-01T17:27:55.870273+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8701] device (wlan0): Activation: starting connection '[WIFI_SSID_REDACTED]' (e2b56e81-9676-42fb-970d-9c5b004c3551)
+2026-11-01T17:27:55.870938+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8708] device (wlan0): state change: disconnected -> prepare (reason 'none', sys-iface-state: 'managed')
+2026-11-01T17:27:55.872426+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8722] manager: NetworkManager state is now CONNECTING
+2026-11-01T17:27:55.874317+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8741] device (wlan0): state change: prepare -> config (reason 'none', sys-iface-state: 'managed')
+2026-11-01T17:27:55.877438+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8769] device (wlan0): Activation: (wifi) access point '[WIFI_SSID_REDACTED]' has security, but secrets are required.
+2026-11-01T17:27:55.877585+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8774] device (wlan0): state change: config -> need-auth (reason 'none', sys-iface-state: 'managed')
+2026-11-01T17:27:55.878517+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8784] sup-iface[423baffbea44d8c6,0,wlan0]: wps: type pbc start...
+2026-11-01T17:27:55.884491+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8843] device (wlan0): state change: need-auth -> prepare (reason 'none', sys-iface-state: 'managed')
+2026-11-01T17:27:55.886414+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8863] device (wlan0): state change: prepare -> config (reason 'none', sys-iface-state: 'managed')
+2026-11-01T17:27:55.886714+0000 radxa-zero3 wpa_supplicant[403]: wlan0: WPS-PBC-ACTIVE
+2026-11-01T17:27:55.888543+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8882] device (wlan0): Activation: (wifi) connection '[WIFI_SSID_REDACTED]' has security, and secrets exist.  No new secrets needed.
+2026-11-01T17:27:55.889189+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_cfg80211_scan()
+2026-11-01T17:27:55.889364+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_scanu_req()
+2026-11-01T17:27:55.889470+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (4104)SCANU_VENDOR_IE_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:55.889548+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:55.889620+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1008 
+2026-11-01T17:27:55.889691+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:55.889758+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        scan channel:36(5180) 
+2026-11-01T17:27:55.889826+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (4105)SCANU_START_CFM_ADDTIONAL reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:55.889896+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:55.889965+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1009 
+2026-11-01T17:27:55.890032+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:55.888993+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8889] Config: added 'ssid' value '[WIFI_SSID_REDACTED]'
+2026-11-01T17:27:55.889066+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8890] Config: added 'scan_ssid' value '1'
+2026-11-01T17:27:55.889122+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8890] Config: added 'bgscan' value 'simple:30:-70:86400'
+2026-11-01T17:27:55.889211+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8891] Config: added 'key_mgmt' value 'WPA-PSK WPA-PSK-SHA256 FT-PSK'
+2026-11-01T17:27:55.889259+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8892] Config: added 'auth_alg' value 'OPEN'
+2026-11-01T17:27:55.889298+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8892] Config: added 'psk' value '<hidden>'
+2026-11-01T17:27:55.892821+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.893130+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.893770+0000 radxa-zero3 wpa_supplicant[403]: wlan0: WPS-CANCEL
+2026-11-01T17:27:55.895966+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8958] device (wlan0): supplicant interface state: disconnected -> scanning
+2026-11-01T17:27:55.896113+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.8960] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> scanning
+2026-11-01T17:27:55.896984+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.900780+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.916854+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.928827+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.940737+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.944855+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.945269+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.945424+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1001 
+2026-11-01T17:27:55.945498+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_rx_scanu_start_cfm()
+2026-11-01T17:27:55.946012+0000 radxa-zero3 wpa_supplicant[403]: wlan0: Trying to associate with [MAC_REDACTED] (SSID='[WIFI_SSID_REDACTED]' freq=5180 MHz)
+2026-11-01T17:27:55.948773+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_cfg80211_connect()
+2026-11-01T17:27:55.949007+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_set_conn_state drv_conn_state:0000000037a99585 RWNX_DRV_STATUS_DISCONNECTED --> RWNX_DRV_STATUS_CONNECTING 
+2026-11-01T17:27:55.949093+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_sm_connect_req()
+2026-11-01T17:27:55.949160+0000 radxa-zero3 kernel: rwnx_send_sm_connect_req drv_vif_index:0 connect to [WIFI_SSID_REDACTED](10) channel:5180 auth_type:0
+2026-11-01T17:27:55.949223+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (6145)SM_CONNECT_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:55.949289+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:55.949355+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1801 
+2026-11-01T17:27:55.949576+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:55.952601+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.9524] device (wlan0): supplicant interface state: scanning -> associating
+2026-11-01T17:27:55.953234+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x4f 
+2026-11-01T17:27:55.953383+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1004 
+2026-11-01T17:27:55.953689+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554075.9535] device (p2p-dev-wlan0): supplicant management interface state: scanning -> associating
+2026-11-01T17:27:56.180817+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x44 
+2026-11-01T17:27:56.191674+0000 radxa-zero3 wpa_supplicant[403]: wlan0: Associated with [MAC_REDACTED]
+2026-11-01T17:27:56.193006+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1802 
+2026-11-01T17:27:56.193559+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_rx_sm_connect_ind()
+2026-11-01T17:27:56.193683+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_rx_sm_connect_ind ind->status_code:0 
+2026-11-01T17:27:56.193754+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_rx_sm_connect_ind ind->roamed:0 ind->status_code:0 rwnx_vif->drv_conn_state:2
+2026-11-01T17:27:56.193824+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_set_conn_state drv_conn_state:0000000037a99585 RWNX_DRV_STATUS_CONNECTING --> RWNX_DRV_STATUS_CONNECTED 
+2026-11-01T17:27:56.193892+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        rwnx_rx_sm_connect_ind cfg80211_connect_result pass, rwnx_vif->drv_conn_state:3
+2026-11-01T17:27:56.191822+0000 radxa-zero3 wpa_supplicant[403]: wlan0: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+2026-11-01T17:27:56.200874+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        need cfm ethertype:    8e88,user_idx=1, skb=0000000090603572
+2026-11-01T17:27:56.201442+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_host_tx_cfm_handler:used_idx=0, 0x00000000b3c1e842, status=9
+2026-11-01T17:27:56.201356+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554076.2011] device (wlan0): supplicant interface state: associating -> 4way_handshake
+2026-11-01T17:27:56.201480+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554076.2014] device (p2p-dev-wlan0): supplicant management interface state: associating -> 4way_handshake
+2026-11-01T17:27:56.284905+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        need cfm ethertype:    8e88,user_idx=2, skb=000000005f089156
+2026-11-01T17:27:56.285405+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_cfg80211_add_key()
+2026-11-01T17:27:56.285591+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_key_add()
+2026-11-01T17:27:56.285675+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_key_add: sta_idx:0 key_idx:0 inst_nbr:0 cipher:2 key_len:16
+2026-11-01T17:27:56.285743+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (37)MM_KEY_ADD_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:56.285815+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.285883+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x25 
+2026-11-01T17:27:56.285949+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.286017+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        sdio_host_tx_cfm_handler:used_idx=1, 0x00000000b3c1e842, status=9
+2026-11-01T17:27:56.286083+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_cfg80211_add_key()
+2026-11-01T17:27:56.286422+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_key_add()
+2026-11-01T17:27:56.286546+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_key_add: sta_idx:255 key_idx:2 inst_nbr:0 cipher:2 key_len:16
+2026-11-01T17:27:56.286616+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (37)MM_KEY_ADD_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:56.286692+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.286761+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x25 
+2026-11-01T17:27:56.286830+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.286896+0000 radxa-zero3 kernel: IPv6: ADDRCONF(NETDEV_CHANGE): wlan0: link becomes ready
+2026-11-01T17:27:56.286611+0000 radxa-zero3 wpa_supplicant[403]: wlan0: WPA: Key negotiation completed with [MAC_REDACTED] [PTK=CCMP GTK=CCMP]
+2026-11-01T17:27:56.286719+0000 radxa-zero3 wpa_supplicant[403]: wlan0: CTRL-EVENT-CONNECTED - Connection to [MAC_REDACTED] completed [id=0 id_str=]
+2026-11-01T17:27:56.288814+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_cfg_rssi_req()
+2026-11-01T17:27:56.289254+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (134)MM_CFG_RSSI_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:56.289473+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.289589+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x86 
+2026-11-01T17:27:56.289886+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.289970+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (118)MM_GET_STA_INFO_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:56.290040+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.290203+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x76 
+2026-11-01T17:27:56.290270+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.290337+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_fill_station_info ModTx(2):5 TxIndex:11 ModRx(0):0 RxHTIndex:0 RxVHTIndex:0 RxHEIndex:0 RSSI:-31 
+2026-11-01T17:27:56.290404+0000 radxa-zero3 kernel: get_txpwr_max:txpwr_max:18 
+2026-11-01T17:27:56.292877+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_send_me_set_control_port_req()
+2026-11-01T17:27:56.294357+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_send_msg (5125)ME_SET_CONTROL_PORT_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+2026-11-01T17:27:56.294702+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_malloc get cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.294803+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x1405 
+2026-11-01T17:27:56.294874+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        rwnx_cmd_free cmd_array[0]:00000000ad69c24b 
+2026-11-01T17:27:56.298346+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554076.2961] device (wlan0): supplicant interface state: 4way_handshake -> completed
+2026-11-01T17:27:56.299121+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554076.2985] device (wlan0): Activation: (wifi) Stage 2 of 5 (Device Configure) successful. Connected to wireless network "[WIFI_SSID_REDACTED]"
+2026-11-01T17:27:56.299756+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554076.2995] device (p2p-dev-wlan0): supplicant management interface state: 4way_handshake -> completed
+2026-11-01T17:27:56.305190+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554076.3049] device (wlan0): state change: config -> ip-config (reason 'none', sys-iface-state: 'managed')
+2026-11-01T17:27:56.317917+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554076.3177] policy: set '[WIFI_SSID_REDACTED]' (wlan0) as default for IPv4 routing and DNS
+2026-11-01T17:27:56.323945+0000 radxa-zero3 dnsmasq[490]: reading /etc/resolv.conf
+2026-11-01T17:27:56.324508+0000 radxa-zero3 dnsmasq[490]: using nameserver 192.168.1.1#53
+2026-11-01T17:27:56.337410+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554076.3372] device (wlan0): state change: ip-config -> ip-check (reason 'none', sys-iface-state: 'managed')
+2026-11-01T17:27:56.348039+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554076.3478] device (wlan0): state change: ip-check -> secondaries (reason 'none', sys-iface-state: 'managed')
+2026-11-01T17:27:56.349513+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554076.3493] device (wlan0): state change: secondaries -> activated (reason 'none', sys-iface-state: 'managed')
+2026-11-01T17:27:56.352096+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554076.3519] manager: NetworkManager state is now CONNECTED_SITE
+2026-11-01T17:27:56.354937+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554076.3547] device (wlan0): Activation: successful, device activated.
+2026-11-01T17:27:56.358544+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554076.3583] manager: NetworkManager state is now CONNECTED_GLOBAL
+2026-11-01T17:27:57.640914+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        reord_init_sta:78:22:88:75:bf:ea
+2026-11-01T17:27:57.814634+0000 radxa-zero3 sshd[673]: Accepted publickey for radxa from 192.168.1.34 port 49673 ssh2: ED25519 SHA256:rqy6QFLRIvN/dr1+27xzVqPWoeEoXpk/0CBgo9gw+aM
+2026-11-01T17:27:57.826543+0000 radxa-zero3 sshd[673]: pam_unix(sshd:session): session opened for user radxa(uid=1000) by (uid=0)
+2026-11-01T17:27:57.848267+0000 radxa-zero3 systemd-logind[370]: New session 2 of user radxa.
+2026-11-01T17:27:57.893949+0000 radxa-zero3 systemd[1]: Started session-2.scope - Session 2 of User radxa.
+2026-11-01T17:27:57.937933+0000 radxa-zero3 sshd[673]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-11-01T17:27:58.132189+0000 radxa-zero3 sudo[679]:    radxa : a password is required ; PWD=/home/radxa ; USER=root ; COMMAND=/usr/bin/true
+2026-11-01T17:27:58.172160+0000 radxa-zero3 sshd[678]: Received disconnect from 192.168.1.34 port 49673:11: disconnected by user
+2026-11-01T17:27:58.172520+0000 radxa-zero3 sshd[678]: Disconnected from user radxa 192.168.1.34 port 49673
+2026-11-01T17:27:58.175228+0000 radxa-zero3 sshd[673]: pam_unix(sshd:session): session closed for user radxa
+2026-11-01T17:27:58.187477+0000 radxa-zero3 systemd[1]: session-2.scope: Deactivated successfully.
+2026-11-01T17:27:58.191334+0000 radxa-zero3 systemd-logind[370]: Session 2 logged out. Waiting for processes to exit.
+2026-11-01T17:27:58.196056+0000 radxa-zero3 systemd-logind[370]: Removed session 2.
+2026-11-01T17:27:58.410255+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554078.4100] dhcp6 (wlan0): activation: beginning transaction (timeout in 45 seconds)
+2026-11-01T17:27:58.414043+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554078.4139] policy: set '[WIFI_SSID_REDACTED]' (wlan0) as default for IPv6 routing and DNS
+2026-11-01T17:27:58.419239+0000 radxa-zero3 dnsmasq[490]: reading /etc/resolv.conf
+2026-11-01T17:27:58.419737+0000 radxa-zero3 dnsmasq[490]: using nameserver 192.168.1.1#53
+2026-11-01T17:27:58.419861+0000 radxa-zero3 dnsmasq[490]: using nameserver fe80::1%wlan0#53
+2026-11-01T17:27:58.433499+0000 radxa-zero3 NetworkManager[396]: <info>  [1793554078.4333] dhcp6 (wlan0): state changed new lease
+2026-11-01T17:27:58.955318+0000 radxa-zero3 systemd[1]: systemd-rfkill.service: Deactivated successfully.
+2026-11-01T17:28:01.292918+0000 radxa-zero3 kernel: AICWFDBG(LOGINFO)        flush:tid=7
+2026-11-01T17:28:01.293524+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x140b 
+2026-11-01T17:28:01.293623+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_rx_me_tx_credits_update_ind()
+2026-11-01T17:28:01.378282+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:01.377+00:00 [系统] 依赖：starlette 0.46.1 · uvicorn 0.32.0 · 来自 /home/radxa/studio-dev/deps
+2026-11-01T17:28:01.387352+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:01.386+00:00 [系统] 没设密码：同一个网络里打开网页就能用（想加密码：更多 → 登录密码） · 建议：网页里设，或者用 radxa 用户运行：python3 -I /home/radxa/studio-dev/run.py set-password（别用 sudo）
+2026-11-01T17:28:01.893525+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:01.892+00:00 [系统] 网页地址：http://<鸭子 IP>:8000/
+2026-11-01T17:28:02.398368+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:02.397+00:00 [系统] Studio 0.1.0-dev 启动 · Python 3.13.18 · radxa-zero3
+2026-11-01T17:28:02.414021+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:02.413+00:00 [手柄][警告] configd 的 system.info 读不到 · 原文：/run/configd.sock 不在（主程序没在跑） · 建议：有的鸭子关掉了 configd；不影响站和走，只是手柄那一栏显示「不知道」
+2026-11-01T17:28:02.416079+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:02.415+00:00 [手柄][警告] configd 的 pad.status 读不到 · 原文：/run/configd.sock 不在（主程序没在跑） · 建议：有的鸭子关掉了 configd；不影响站和走，只是手柄那一栏显示「不知道」
+2026-11-01T17:28:02.472027+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:02.471+00:00 [robotd][警告] 主程序的接口版本是 43，Studio 按 42 写的 · 建议：一般能用；哪个功能出错，会在那个功能上报出来
+2026-11-01T17:28:02.563835+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:02.563+00:00 [robotd] 连上主程序（接口 v43，版本 0.15.1）
+2026-11-01T17:28:02.586742+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:02.586+00:00 [robotd][警告] 主程序版本 0791fcd-feetech-qinmo-control.47+duck-recovery.1 Studio 还没核对过 · 建议：只读显示和卸力照常；以后的运动按钮会先置灰
+2026-11-01T17:28:02.752787+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:02.751+00:00 [手柄] Studio 连上主程序：发了一次 robot.pose {"active": false}（清掉上一次可能留下的身体模式）
+2026-11-01T17:28:02.957759+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:02.957+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 1 个）
+2026-11-01T17:28:03.162113+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:03.161+00:00 [robotd] 开始订阅实时状态（10 Hz，1 个页面在看）
+2026-11-01T17:28:03.178746+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:03.177+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 2 个）
+2026-11-01T17:28:04.008890+0000 radxa-zero3 kernel: platform mtd_vendor_storage: deferred probe pending
+2026-11-01T17:28:08.475195+0000 radxa-zero3 systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+2026-11-01T17:28:08.726418+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:08.725+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 3 个）
+2026-11-01T17:28:09.716382+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:09.715+00:00 [连接] 页面连上（电脑 192.168.1.34，现在 4 个）
+2026-11-01T17:28:19.848239+0000 radxa-zero3 python3.13[476]: 2026-11-01T17:28:19.847+00:00 [robotd] 没人在看了，停止订阅
+2026-11-01T17:28:21.429120+0000 radxa-zero3 kernel: AICWFDBG(LOGDEBUG)        rwnx_rx_handle_msg msg->id:0x140b 
+2026-11-01T17:28:21.430087+0000 radxa-zero3 kernel: AICWFDBG(LOGTRACE)        >>> rwnx_rx_me_tx_credits_update_ind()
+2026-11-01T17:33:42.745333+0000 radxa-zero3 systemd-timesyncd[347]: Contacted time server [2001:da8:1007:4011::4]:123 (2.debian.pool.ntp.org).
+2026-11-01T17:33:42.746034+0000 radxa-zero3 systemd-timesyncd[347]: Initial clock synchronization to Sun 2026-11-01 17:33:42.742797 UTC.
+2026-11-01T17:33:44.743023+0000 radxa-zero3 systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+2026-11-01T17:33:47.263732+0000 radxa-zero3 sshd[691]: Accepted publickey for radxa from 192.168.1.34 port 57119 ssh2: ED25519 SHA256:rqy6QFLRIvN/dr1+27xzVqPWoeEoXpk/0CBgo9gw+aM
+2026-11-01T17:33:47.274541+0000 radxa-zero3 sshd[691]: pam_unix(sshd:session): session opened for user radxa(uid=1000) by (uid=0)
+2026-11-01T17:33:47.297189+0000 radxa-zero3 systemd-logind[370]: New session 3 of user radxa.
+2026-11-01T17:33:47.320392+0000 radxa-zero3 systemd[1]: Started session-3.scope - Session 3 of User radxa.
+2026-11-01T17:33:47.368811+0000 radxa-zero3 sshd[691]: pam_env(sshd:session): deprecated reading of user environment enabled
+2026-11-01T17:33:47.734359+0000 radxa-zero3 sudo[696]:    radxa : PWD=/home/radxa ; USER=root ; COMMAND=/usr/bin/python3 -c 'import
+2026-11-01T17:33:47.734398+0000 radxa-zero3 sudo[696]:    radxa : (command continued) base64;exec(base64.b64decode(\'IiIiUmVhZC1vbmx5IGluY2lkZW50IGNvbGxlY3Rpb24gb24gUmFkeGE7IEpTT04gdG8gc3Rkb3V0LCBubyBSUEMgb3IgYWN0aW9ucy4iIiIKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUsIHRpbWV6b25lCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgc3VicHJvY2VzcwoKCmRlZiBjb21tYW5kKGFyZ3YsIHRpbWVvdXQ9MTUpOgogICAgdHJ5OgogICAgICAgIHAgPSBzdWJwcm9jZXNzLnJ1bihhcmd2LCBjYXB0dXJlX291dHB1dD1UcnVlLCB0aW1lb3V0PXRpbWVvdXQpCiAgICAgICAgcmV0dXJuIHsiYXJndiI6IGFyZ3YsICJyYyI6IHAucmV0dXJuY29kZSwKICAgICAgICAgICAgICAgICJzdGRvdXQiOiBwLnN0ZG91dC5kZWNvZGUoInV0Zi04IiwgInJlcGxhY2UiKSwKICAgICAgICAgICAgICAgICJzdGRlcnIiOiBwLnN0ZGVyci5kZWNvZGUoInV0Zi04IiwgInJlcGxhY2UiKX0KICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICByZXR1cm4geyJhcmd2IjogYXJndiwgImVycm9yIjogc3RyKGUpfQoKCmRlZiByZWFkKHBhdGgsIGxpbWl0PTJfMDAwXzAwMCk6CiAgICB0cnk6CiAgICAgICAgcCA9IFBhdGgocGF0aCkKICAgICAgICB3aXRoIHAub3BlbigicmIiKSBhcyBmOgogICAgICAgICAgICBzaXplID0gcC5zd
+2026-11-01T17:33:47.734416+0000 radxa-zero3 sudo[696]:    radxa : (command continued) GF0KCkuc3Rfc2l6ZQogICAgICAgICAgICBpZiBzaXplID4gbGltaXQ6CiAgICAgICAgICAgICAgICBmLnNlZWsoc2l6ZSAtIGxpbWl0KQogICAgICAgICAgICBkYXRhID0gZi5yZWFkKGxpbWl0KQogICAgICAgIHJldHVybiB7InNpemUiOiBzaXplLCAidGFpbF9vbmx5Ijogc2l6ZSA+IGxpbWl0LAogICAgICAgICAgICAgICAgInRleHQiOiBkYXRhLmRlY29kZSgidXRmLTgiLCAicmVwbGFjZSIpfQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgIHJldHVybiB7ImVycm9yIjogc3RyKGUpfQoKCm91dCA9IHsidXRjIjogZGF0ZXRpbWUubm93KHRpbWV6b25lLnV0YykuaXNvZm9ybWF0KCksICJjb21tYW5kcyI6IHt9LCAiZmlsZXMiOiB7fX0KY29tbWFuZHMgPSB7CiAgICAiY2xvY2siOiBbImRhdGUiLCAiLUlzZWNvbmRzIl0sCiAgICAidXB0aW1lIjogWyJ1cHRpbWUiXSwKICAgICJib290cyI6IFsiam91cm5hbGN0bCIsICItLWxpc3QtYm9vdHMiLCAiLS1uby1wYWdlciJdLAogICAgInNlcnZpY2VzIjogWyJzeXN0ZW1jdGwiLCAic2hvdyIsICJyb2JvdGQuc2VydmljZSIsICJtaWNyb2R1Y2stc3R1ZGlvLnNlcnZpY2UiLAogICAgICAgICAgICAgICAgICItcCIsICJNYWluUElEIiwgIi1wIiwgIkFjdGl2ZVN0YXRlIiwgIi1wIiwgIlVuaXRGaWxlU3RhdGUiLCAiLXAiLCAiTlJlc3RhcnRzIiwKICAgICAgICAgICAgI
+2026-11-01T17:33:47.734431+0000 radxa-zero3 sudo[696]:    radxa : (command continued) CAgICAiLXAiLCAiUmVzdWx0IiwgIi1wIiwgIkV4ZWNNYWluU3RhdHVzIiwgIi1wIiwgIkV4ZWNNYWluQ29kZSIsCiAgICAgICAgICAgICAgICAgIi1wIiwgIkV4ZWNNYWluU3RhcnRUaW1lc3RhbXAiLCAiLXAiLCAiRXhlY1N0YXJ0IiwgIi1wIiwgIldvcmtpbmdEaXJlY3RvcnkiXSwKICAgICJpbmNpZGVudCI6IFsiam91cm5hbGN0bCIsICItLXNpbmNlIiwgIjIwMjYtMTEtMDEgMTc6MDA6MDAgVVRDIiwgIi0tbm8tcGFnZXIiLCAiLW8iLCAic2hvcnQtaXNvLXByZWNpc2UiLCAiLW4iLCAiMTIwMDAiXSwKICAgICJwcmV2aW91c19rZXJuZWwiOiBbImpvdXJuYWxjdGwiLCAiLWIiLCAiLTEiLCAiLWsiLCAiLS1uby1wYWdlciIsICItbyIsICJzaG9ydC1pc28tcHJlY2lzZSIsICItbiIsICIxODAwIl0sCiAgICAiY3VycmVudF9rZXJuZWwiOiBbImpvdXJuYWxjdGwiLCAiLWIiLCAiMCIsICItayIsICItLW5vLXBhZ2VyIiwgIi1vIiwgInNob3J0LWlzby1wcmVjaXNlIiwgIi1uIiwgIjEwMDAiXSwKICAgICJjb3JlX2xpc3QiOiBbImNvcmVkdW1wY3RsIiwgIi0tbm8tcGFnZXIiLCAibGlzdCIsICItLXNpbmNlIiwgIjIwMjYtMTEtMDEgMTc6MDA6MDAgVVRDIl0sCiAgICAibGFzdCI6IFsibGFzdCIsICIteCIsICItbiIsICIxNSJdLAogICAgIm1lbW9yeSI6IFsiZnJlZSIsICItbSJdLAogICAgInN0b3JhZ2UiOiBbImRmIiwgIi1oI
+2026-11-01T17:33:47.734446+0000 radxa-zero3 sudo[696]:    radxa : (command continued) iwgIi8iLCAiL3Zhci9sb2ciLCAiL2hvbWUvcmFkeGEvc3R1ZGlvLWRldi9sb2dzIl0sCiAgICAiam91cm5hbF9jb25maWciOiBbInN5c3RlbWQtYW5hbHl6ZSIsICJjYXQtY29uZmlnIiwgInN5c3RlbWQvam91cm5hbGQuY29uZiJdLAp9CmZvciBrZXksIGFyZ3YgaW4gY29tbWFuZHMuaXRlbXMoKToKICAgIG91dFsiY29tbWFuZHMiXVtrZXldID0gY29tbWFuZChhcmd2KQpmb3IgbmFtZSBpbiBbIi9wcm9jL3N5cy9rZXJuZWwvcmFuZG9tL2Jvb3RfaWQiLCAiL3Byb2MvdXB0aW1lIiwgIi9ldGMvcm9ib3QvZmVldGVjaC1mdDUvcm9ib3RkLnRvbWwiXToKICAgIG91dFsiZmlsZXMiXVtuYW1lXSA9IHJlYWQobmFtZSkKZm9yIGRpcmVjdG9yeSwgcGF0dGVybiBpbiBbCiAgICAoIi9ob21lL3JhZHhhL3N0dWRpby1kZXYvbG9ncyIsICJzdHVkaW8tMjAyNi0xMS0wWzEyXS5sb2ciKSwKICAgICgiL3N5cy9mcy9wc3RvcmUiLCAiKiIpLCAoIi92YXIvbGliL3N5c3RlbWQvcHN0b3JlIiwgIioiKSwKICAgICgiL3N5cy9jbGFzcy90aGVybWFsIiwgInRoZXJtYWxfem9uZSovdGVtcCIpLAogICAgKCIvc3lzL2NsYXNzL3RoZXJtYWwiLCAidGhlcm1hbF96b25lKi90cmlwX3BvaW50XypfdGVtcCIpLAogICAgKCIvc3lzL2NsYXNzL3RoZXJtYWwiLCAidGhlcm1hbF96b25lKi90cmlwX3BvaW50XypfdHlwZSIpLAogICAgKCIvc3lzL2RldmljZ
+2026-11-01T17:33:47.734459+0000 radxa-zero3 sudo[696]:    radxa : (command continued) XMvc3lzdGVtL2NwdS9jcHVmcmVxIiwgInBvbGljeSovc2NhbGluZ19jdXJfZnJlcSIpLApdOgogICAgdHJ5OgogICAgICAgIHBhdGhzID0gc29ydGVkKFBhdGgoZGlyZWN0b3J5KS5nbG9iKHBhdHRlcm4pKQogICAgICAgIG91dC5zZXRkZWZhdWx0KCJsaXN0aW5ncyIsIHt9KVtkaXJlY3RvcnkgKyAiLyIgKyBwYXR0ZXJuXSA9IFtzdHIocCkgZm9yIHAgaW4gcGF0aHNdCiAgICAgICAgZm9yIHAgaW4gcGF0aHM6CiAgICAgICAgICAgIGlmIHAuaXNfZmlsZSgpOgogICAgICAgICAgICAgICAgb3V0WyJmaWxlcyJdW3N0cihwKV0gPSByZWFkKHApCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgb3V0LnNldGRlZmF1bHQoImxpc3RpbmdfZXJyb3JzIiwge30pW2RpcmVjdG9yeV0gPSBzdHIoZSkKYmluYXJ5ID0gUGF0aCgiL29wdC9yb2JvdC9kYWVtb24vY3VycmVudC9iaW4vcm9ib3RkIikKdHJ5OgogICAgb3V0WyJiaW5hcnkiXSA9IHsicGF0aCI6IHN0cihiaW5hcnkucmVzb2x2ZSgpKSwgInNoYTI1NiI6IGhhc2hsaWIuc2hhMjU2KGJpbmFyeS5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpfQpleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICBvdXRbImJpbmFyeSJdID0geyJlcnJvciI6IHN0cihlKX0KcHJpbnQoanNvbi5kdW1wcyhvdXQsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpKQo=\'))'
+2026-11-01T17:33:47.736024+0000 radxa-zero3 sudo[696]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)

@@ -1,0 +1,44 @@
+{
+  "date_local": "2026-11-03",
+  "timezone": "Asia/Shanghai",
+  "evidence_type": "用户现场测量转述；助手未接仪器复测",
+  "state": "卸力",
+  "supply_settings_from_same_session": {
+    "voltage_v": 7.4,
+    "current_limit_a": 5.0,
+    "current_limit_or_overcurrent_indicator_observed": false,
+    "measured_output_current_a": 0.33,
+    "current_provenance": "同日后续用户补充：刚才没有插主控的时候电流是 0.33；按供电电流语境登记 A，仪表位置/型号未另核验。见 controller-load-voltage-20261103.json。"
+  },
+  "readings": [
+    {"location_user_label": "电源入口", "voltage_v": 7.4},
+    {"location_user_label": "连接 HAT 板的 3P 口", "voltage_v": 7.38},
+    {"location_user_label": "头部舵机", "voltage_v": 7.31},
+    {"location_user_label": "颈部舵机", "voltage_v": 7.20},
+    {"location_user_label": "脚踝", "voltage_v": 7.17}
+  ],
+  "followup_confirmations": {
+    "controller_connected": false,
+    "topology_user_statement": "头颈、脚踝是在同一串接线上",
+    "black_probe_user_statement": "跟随红表笔，接各处插座自己的 GND",
+    "voltage_reference": "各测点 V+ 相对该测点当地 GND",
+    "exact_connector_order_confirmed": false,
+    "power_entry_is_psu_output_binding_posts_confirmed": false
+  },
+  "arithmetic_differences_v": {
+    "entry_minus_hat_3p": 0.02,
+    "entry_minus_head": 0.09,
+    "entry_minus_neck": 0.20,
+    "entry_minus_ankle": 0.23,
+    "hat_3p_minus_ankle": 0.21,
+    "head_minus_neck": 0.11,
+    "neck_minus_ankle": 0.03
+  },
+  "limitations": [
+    "顺序万用表读数，未提供同步波形、每次时间与仪表精度。差值作为同一卸力状态下的静态基线，非动作最低值。",
+    "同链关系已确认；没有每个接头的实际电气顺序及中间器件清单，不把测点差直接归于某一接头。",
+    "同日后续已补供电电流读数 0.33 A；无逐段电流，仍不计算各段线阻，不以限流 5 A 代入。",
+    "此前静止时 6.8～6.9 V 的具体测点及扭矩状态仍未知，不混为本次卸力读数，也不据此宣称修复。",
+    "没有 IMU 当地供电、HAT 5 V 或内部逻辑电源读数。"
+  ]
+}

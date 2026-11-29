@@ -29,7 +29,7 @@
   # python3-flask 2.2.2 已装（python3-serial 原有）
   cd ~/hls_servo_debugger
   nohup python3 -m hls_debugger --host 0.0.0.0 > /tmp/hls_debugger.log 2>&1 &
-  # 电脑浏览器访问 http://192.168.1.35:8765（实际端口 8765，非 Flask 默认 5000）
+  # 电脑浏览器访问 http://192.168.5.33:8765（实际端口 8765，非 Flask 默认 5000）
   ```
 - 安全特性：初始化带回读校验；`hw_test.py` 是真机只读连通测试（PING/READ，不产生动作）。
 - **2026-10-23 本机补丁：初始化页扭矩按钮改为随动开关**（用户需求）。选中舵机后前端自动现读 40 号（0 关 / 1 开 / 2 阻尼输出）：关着显示「打开扭矩」、开着显示「关闭扭矩（卸力）」，点击按当前状态反向写入；串口未连/读不到时退回旧版「关闭扭矩（卸力）」行为。触发点：关节表加载、切换关节（点选/下一个/重置）、流程结束、串口连接成功、切到初始化页签。补丁存档 [`scripts/hls-prov-torque-toggle.patch`](../scripts/hls-prov-torque-toggle.patch)（改 `static/app.js`，`index.html` 仅加 `?v=` 防缓存；参考库未动，板上部署副本已应用并重启生效）。写路径沿用原 `/api/torque`；C 线开扭矩**不自动对齐目标**，装配态开扭矩前仍须先人工对齐（见上文 CAL 复核）。实测：ID 10/20 关扭矩状态正确显示「打开扭矩」，切换关节即触发对应 40 号读取（服务端日志留痕）。
@@ -51,7 +51,7 @@
   ```
   单元 [scripts/duck-servo-web.service](../scripts/duck-servo-web.service)（`--imu-bus` 常开，IMU 未接时自动降级）。**2026-11-01 当前状态：已停止并取消自启**，主控现用 Studio＋robotd，二者均已 enabled；不得与 robotd 或 Studio 舵机会话同时抢占 `/dev/ttyS2`。切回此调试工具时先结束 Studio 总线会话并停止 robotd，再手动启动用户服务；不为旧服务补开机自启或 linger。见[连接恢复记录](references/飞特策略模型上机核对/research.md)。**工程可部署副本：[software/servo-web/](../software/servo-web/SOURCE.md)（2026-10-27 起，主控 `~/servo-web` 的同步版+来源差异说明；上游参考库只读不改）**。
   ⚠️ 后台作业务必用 `( … & )` 双层脱开：`ssh 'cmd & …'` 形式下本地连接被杀会经 sshd→bash 作业表把 HUP 传给服务、误杀服务（2026-10-24 实测踩过）。
-  电脑/手机浏览器开 `http://192.168.1.35:8080`。停止：`pkill -f "[s]erver.py"`（方括号防 pkill 自匹配，2026-10-22 实测踩过）。
+  电脑/手机浏览器开 `http://192.168.5.33:8080`。停止：`pkill -f "[s]erver.py"`（方括号防 pkill 自匹配，2026-10-22 实测踩过）。
 - **常驻监控（2026-10-25 部署，随服务自动开启、每秒实时落盘）**：`~/servo-web/logs/monitor-YYYYMMDD.csv` 记主机 SoC/GPU/频率/负载、每颗电压/温度/电流汇总（v_min/v_avg/t_max/i_sum）、总线统计、分 ID 丢帧 TOP、UART 驱动错误（TIOCICOUNTER）；事件行 STORM_START/STORM_END/ALL_OFFLINE/ID_SET_CHANGE 自动写入并上页面日志。顶栏显示「SoC/CPU/最低电压/监控✓行数·事件N」（悬停见丢帧 TOP 与 UART 错误）。补丁 [scripts/servo-web-full-monitor.py](../scripts/servo-web-full-monitor.py)（叠加于 [servo-web-host-monitor.py](../scripts/servo-web-host-monitor.py)）。首次部署即捕获 04:36 全掉线风暴（当时 SoC 60°C——该次非热因）与 32 号扫描缺失。
 - **IMU 状态位勘误补丁 + IMU 读数隔离补丁（2026-10-24 部署；②已于 2026-10-27 回滚）**：①板②固件状态位为社区 kit v1 语义（bit0=四元数有效、bit1=计数回绕、bit3=传感器错误、bit7=融合运行中），与 `imu_bus.py` 沿用的 duck-control 旧语义相反——曾致有效帧全被判"融合没出数"，已用 [scripts/servo-web-imu-kitbits.py](../scripts/servo-web-imu-kitbits.py) 改判位（备份 `~/servo-web/imu_bus.py.bak-20261024-141102`，**仍生效**）。②板②在串口重开窗口/偶发时段缺答晚答，混帧下一次缺答拖死整条 sync_read（15 颗全部"无应答"），曾用 [scripts/servo-web-imu-separate-read.py](../scripts/servo-web-imu-separate-read.py) 把 200 拆成独立单 ID sync_read、舵机单独读——**2026-10-27 用户指示回滚**（补丁未解决问题且改变 IMU 请求的时序环境，非根因）：`read_states_with_imu` 恢复原始混读（200 排第一位、与舵机同一条 sync_read）；恢复源为板上 `server.py.bak-20261024-150443`（补丁脚本 OLD 段与之逐字一致），回滚前拆分版备份 `server.py.bak-20261026-164510`；10-25 后新增的主机遥测/常驻监控（host_stats/MON）与该段无关，保留。只读诊断 [scripts/imu200-diag.py](../scripts/imu200-diag.py)、丢帧监测 [servo-web-bus-monitor.py](../scripts/servo-web-bus-monitor.py)、三读法时序实验 [imu200-timing-test.py](../scripts/imu200-timing-test.py)（后两者/诊断均须停服独占总线，servo-web 运行时另开进程读 200 会抢应答帧出假象）。核查证据见 [servo-web IMU 调研](references/舵机网页工具惯性显示/research.md)。
 - **IMU miss 文案勘误补丁（2026-10-26 已部署）**：板②应答率 0–27%（非断链）时面板长期显示「连接中断」，措辞失实。已用 [scripts/servo-web-miss-label.py](../scripts/servo-web-miss-label.py) 改为「IMU 应答率过低：连续 N 帧未应答，最近 60 秒成功 K 次…」（imu_bus.py 新增 60s 滑窗成功计数，状态字仍为 disconnected、前端逻辑不动），index.html 标签 `disconnected` → 「IMU 未应答」（备份 `*.bak-20261026-135651`）。依据见 [IMU 调研 round3 与补丁节](references/舵机网页工具惯性显示/research.md#round3-20261026)。
@@ -81,7 +81,7 @@
 
 - **2026-10-25 19:59 运行状态**：用户要求关闭 servo-web 并打开 IMU 工具，已停 `duck-servo-web.service`，启动板上既有查看器 :8766；当时 SSE 为“IMU 无应答”。当前单口 IMU 接 HAT 第二个 3P 口，页面旧“链末”提示不作改线要求。查看器未校验应答 checksum，适合看姿态，不替代原始帧完整性验证；详见[切换记录](references/舵机网页工具惯性显示/research.md#imu-viewer-20261025)。
 
-- 位置：`scripts/imu-viewer.py`（2026-10-17 建；已部署板上 `~/imu-viewer.py`，运行于 **http://192.168.1.35:8766**）
+- 位置：`scripts/imu-viewer.py`（2026-10-17 建；已部署板上 `~/imu-viewer.py`，运行于 **http://192.168.5.33:8766**）
 - **浏览器打开即用：3D 立方体实时跟随 IMU 姿态**（晃动板子立方体跟着转），并显示四元数/陀螺 dps/采样计数/状态/读取率。
 - 实现零新依赖：Flask（板上已有）+ SSE 推流 + CSS 3D（无 three.js/CDN，离线可用）。数据契约照 imu200.py（@56 读 15 字节：gyro i16×3 + quat half×3，w 由归一恢复）。
 - 用法：`python3 imu-viewer.py [--port /dev/ttyS2] [--http 8766] [--sim]`（`--sim` 为无硬件模拟自测；经微雪板看时 `--port COM4`）。

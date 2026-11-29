@@ -1,0 +1,45 @@
+{
+  "date_local": "2026-11-03",
+  "timezone": "Asia/Shanghai",
+  "evidence_type": "用户现场测量转述；助手未连接仪器或机器人",
+  "user_correction": "对，主控，不是主抗，还是卸力状态",
+  "interpretation": "用户本轮最初所说的阻抗指主控板；本次不是串入电阻或阻抗器件。两组舵机均卸力。",
+  "supply_settings_from_session": {"voltage_v": 7.4, "current_limit_a": 5.0},
+  "voltage_reference_from_session": "各处 V+ 对各处当地 GND",
+  "topology_from_session": "头颈与脚踝同一串接线；实际供电分支逐段路径未复核",
+  "before": {
+    "controller_connected": false,
+    "servo_state": "卸力",
+    "reported_supply_current_a": 0.33,
+    "current_note": "本轮追补到上一组；仪表位置/型号与读取时刻未另说明。不是舵机链每段电流。",
+    "readings_source": "unloaded-voltage-20261103.json",
+    "voltage_v": {"entry": 7.40, "hat_3p": 7.38, "head": 7.31, "neck": 7.20, "ankle": 7.17}
+  },
+  "after": {
+    "controller_connected": true,
+    "servo_state": "卸力",
+    "reported_supply_current_a": 0.59,
+    "current_note": "按当前会话供电电流语境登记 A；没有分段电流或波形，不称每段都流过 0.59 A。",
+    "voltage_v": {"entry": 7.36, "hat_3p": 7.30, "head": 7.25, "neck": 7.15, "ankle": 7.12}
+  },
+  "arithmetic": {
+    "reported_supply_current_increase_a": 0.26,
+    "entry_voltage_decrease_v": 0.04,
+    "ankle_voltage_decrease_v": 0.05,
+    "entry_to_ankle_difference_before_v": 0.23,
+    "entry_to_ankle_difference_after_v": 0.24,
+    "entry_to_ankle_difference_increase_v": 0.01,
+    "entry_to_hat_difference_before_v": 0.02,
+    "entry_to_hat_difference_after_v": 0.06,
+    "hat_to_ankle_difference_before_v": 0.21,
+    "hat_to_ankle_difference_after_v": 0.18
+  },
+  "limitations": [
+    "电源入口仍沿用用户测点名称，不认定就是输出接线柱；不能据入口下降直接判台供自身调节故障。",
+    "顺序万用表读数，无精度、同步波形和逐段电流；0.01 V 差异不据此认定接触电阻变化。",
+    "两组只改变主控接入，舵机仍卸力；不是舵机起身负载对照。",
+    "按 HAT 为主控分支供电的现行架构，主控负载增量不必穿过远端舵机线段；具体路径尚未逐段核验。",
+    "不将 0.26 A 全部认作主控独立电流，不用两点拟合线阻，也不用总供电电流除远端累计压降。",
+    "未取得动作瞬态、IMU 当地供电或接头电阻证据。"
+  ]
+}

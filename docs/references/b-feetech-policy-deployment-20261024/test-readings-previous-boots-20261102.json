@@ -1,0 +1,95 @@
+{
+  "9347aa9cd72840b7a6222580c1e92eb7": {
+    "argv": [
+      "journalctl",
+      "--system",
+      "-b",
+      "9347aa9cd72840b7a6222580c1e92eb7",
+      "-u",
+      "robotd.service",
+      "-u",
+      "microduck-studio.service",
+      "--since",
+      "2026-11-01 17:12:00 UTC",
+      "--no-pager",
+      "-o",
+      "short-iso-precise",
+      "-n",
+      "2500"
+    ],
+    "rc": 1,
+    "stdout": "",
+    "stderr": "Data from the specified boot (9347aa9cd72840b7a6222580c1e92eb7) is not available: No such boot ID in journal\n"
+  },
+  "327e05b9bd6a41999ae99f5e68e98222": {
+    "argv": [
+      "journalctl",
+      "--system",
+      "-b",
+      "327e05b9bd6a41999ae99f5e68e98222",
+      "-u",
+      "robotd.service",
+      "-u",
+      "microduck-studio.service",
+      "--since",
+      "2026-11-01 17:12:00 UTC",
+      "--no-pager",
+      "-o",
+      "short-iso-precise",
+      "-n",
+      "2500"
+    ],
+    "rc": 1,
+    "stdout": "",
+    "stderr": "Data from the specified boot (327e05b9bd6a41999ae99f5e68e98222) is not available: No such boot ID in journal\n"
+  },
+  "a70a0f93d332406aa75bad464ee4af40": {
+    "argv": [
+      "journalctl",
+      "--system",
+      "-b",
+      "a70a0f93d332406aa75bad464ee4af40",
+      "-u",
+      "robotd.service",
+      "-u",
+      "microduck-studio.service",
+      "--since",
+      "2026-11-01 17:12:00 UTC",
+      "--no-pager",
+      "-o",
+      "short-iso-precise",
+      "-n",
+      "2500"
+    ],
+    "rc": 1,
+    "stdout": "",
+    "stderr": "Data from the specified boot (a70a0f93d332406aa75bad464ee4af40) is not available: No such boot ID in journal\n"
+  },
+  "b2c690a6c1444955b6cf9c0129d5f11d": {
+    "argv": [
+      "journalctl",
+      "--system",
+      "-b",
+      "b2c690a6c1444955b6cf9c0129d5f11d",
+      "-u",
+      "robotd.service",
+      "-u",
+      "microduck-studio.service",
+      "--since",
+      "2026-11-01 17:12:00 UTC",
+      "--no-pager",
+      "-o",
+      "short-iso-precise",
+      "-n",
+      "2500"
+    ],
+    "rc": 1,
+    "stdout": "",
+    "stderr": "Data from the specified boot (b2c690a6c1444955b6cf9c0129d5f11d) is not available: No such boot ID in journal\n"
+  },
+  "clock": {
+    "rc": 0,
+    "stdout": "NTPSynchronized=yes\nTimeUSec=Sun 2026-11-01 17:34:41 UTC\n",
+    "stderr": ""
+  }
+}

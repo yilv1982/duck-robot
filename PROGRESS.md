@@ -1,6 +1,14 @@
 # 进度记录
 
-> **2026-11-10 训练拆分**：训练代码、训练流程/环境登记文档、训练记录与产物已迁至同级独立仓库 [duck-robot-training](https://gitee.com/yilv1982/duck-robot-training)；本仓 `training/` 与相关 `docs/specs`、`docs/references` 已移出。下方历史条目中的旧训练链接指向已移动的路径，仅作历史记录；现行训练见训练仓。
+> **2026-11-10 训练拆分**：训练代码、训练流程/环境登记文档、训练记录与产物已迁至同级独立仓库 [duck-robot-training](https://gitee.com/yilv1982/duck-robot-training)；本仓不再跟踪 `training/`，相关 `docs/specs`、`docs/references` 已移出。下方历史条目中的旧训练链接指向已移动的路径，仅作历史记录；现行训练见训练仓（2026-11-24 已明确为本项目机器人训练项目）。
+
+**[2026-11-27 Radxa 地址变更]** [用户确认] Radxa 主控地址由 `192.168.1.35` 变更为 **`192.168.5.33`**；本机 Windows 当前为 `192.168.5.10/24`。[本机实测] `http://192.168.5.33:8000/` 返回 HTTP 200（Microduck Studio），SSH 22 可登录，`radxa-zero3` uptime 约 3 分钟，`microduck-studio` 与 `robotd` 均 active；`wlan0` 当前为 DHCP 动态地址 `192.168.5.33/24`，不再是旧 `.35` 的静态配置。本机 SSH 别名 `radxa` 已改为新地址，并在 known_hosts 接受新 IP 的主机键；旧记录中的 `192.168.1.35` 仅作历史。[文件核验] Studio 模型库仍为六个官方模型，`stand` 槽为空；本机训练的 Sit/StandUp/SitStand 尚未导出部署包，未上传、未运行、未操作舵机。见[Radxa 环境记录](docs/references/瑞莎开发板软件环境/research.md)。
+
+**[2026-11-24 明确 duck-robot-training 为机器人训练项目]** [用户确认] 训练侧唯一现行仓库为同级独立仓库 `duck-robot-training`；主仓规则新增其定位、稳定入口、六步流程和边界，旧 `training/`、旧训练深链不再作为现行入口。[文件核验] 训练仓 `main` 跟踪 `gitee/main`，当前稳定入口为 README/AGENTS/docs 导航/六步流程/PROGRESS/training README/工作台说明；其 2026-11-11 精简（`fcc9785`）已移除 A/B 训练、real2sim2real 计划和旧训练 spec/调研正文，主仓原链接因此失效，本轮同步清理 AGENTS、README、MILESTONES、docs 索引与 BOM 的现行入口。[本机实测] 主仓残留 `training/` 仍未跟踪（约 11.9 GB，含 venv、artifacts、logs、`__pycache__`，无训练源码），仅作历史运行产物，未删除、未纳入暂存；训练仓工作区有未提交修改，本轮未触碰。编辑期间 `docs`、`docs/specs` 缺少写权限，已按 ACL 诊断脚本补当前用户完全控制并复核通过（备份与回滚脚本在 `C:\Projects\duck-robot-acl-recovery`）。未启动训练、未修改训练仓、未提交。见 [Spec](docs/specs/20261124-训练项目入口/spec.md)。
+
+**[2026-11-13 外网远程训练访问方案]** [推断] 现有工作台默认仅监听 `127.0.0.1:8766`，适合通过 Tailscale/WireGuard 等私有覆盖网络加 SSH 本地端口转发访问训练主机；不建议直接把工作台、SSH 或 WSL 端口暴露到公网。训练任务仍应在主机侧按①–⑦流程登记、探测、执行和评估。本轮仅完成方案记录，未安装网络组件、修改防火墙/路由器、开放端口或启动训练。见[外网远程训练调研](docs/references/外网远程训练/research.md)。
+
+**[2026-11-10 本机同步 gitee，训练工程已拆分]** [本机实测] 20:05 从 gitee 快进 `9d29b39b` → `21e4aca0`（5 个提交）；训练代码、训练文档与记录迁至 [duck-robot-training](https://gitee.com/yilv1982/duck-robot-training)，本仓 `training/` 不再跟踪。拉取前 `git fetch` 因 `.git` 写入权限被拒，经权限诊断修复（备份与回滚脚本在 `C:\Projects\duck-robot-acl-recovery`）后成功。本地 17:33 未提交的“训练产物保留规则”文档改动因目标文件已迁出未能应用，已备份到 `C:\Projects\duck-robot-pull-backup-20261110\local-edits.patch` 并保留为 `stash@{0}`，待迁移到训练仓。本机工作台进程（PID 34456/44312，13:27 启动）仍运行在旧 `training/` 路径并写 `training/.dashboard`，该目录约 11.8 GB 未跟踪、暂留未动；本轮未提交。
 
 **[2026-11-10 训练环境登记与启动自识别]** [用户确认] 环境登记只落本地配置，平台启动时按 hostname+GPU+WSL 发行版识别当前环境，不在代码里写死“本机”名。[本机实测] 公司工作机识别为 `desktop-4080-16G`；每个环境生成独立探测脚本（GPU/docker/镜像/env/venv/work_root），启动、60 秒复测、刷新按钮与训练启动前执行，desktop-4080-16G、spark1、spark2 均就绪；未登记主机显示“未登记主机”并拒绝本机训练，不可达显示离线。v3 任务按当前源码刷新哈希后恢复 ready；前端未改，未启动训练。按用户要求环境名统一为 `desktop-4080-16G` 与 `laptop-5090-24G`（原 4080-16g / MSI-laptop）。见[训练环境登记 Spec](docs/specs/20261110-训练环境登记/spec.md)。
 

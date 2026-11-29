@@ -18,7 +18,7 @@
 
 **2026-10-31 已安装并完成一次只读运行**：Python 3.13.18、Studio 2026.10.3101、robotd `control.47+duck-v03.1`。30 秒 1500 周期中 1497 成功、2 次 IMU 超时、1 次舵机校验失败；这不是零错误或动作验收。原始六模型在 `/home/radxa/duck-policies/hd1910-20261031/`，随后已导入 Studio 模型库并通过 6/6 无电机前向预检，配套动作参数和参考标定数值已接入；本机匹配尚未实测，动作保持关闭。参见 [reference-data](reference-data/README.md) 和[数据导入 Spec](../../docs/specs/20261031-reference-policy-data/spec.md)。
 
-Studio 地址：`http://192.168.1.35:8000/`。2026-10-31 23:32:36（北京时间）用户确认支撑后，robotd 已由只读切换为 `--commissioning`；当时 Studio 保持运行、`duck-servo-web` 停止释放串口，robotd 尚未启用自启（11-01 已补齐，见上）。启动卸力已由原生回读确认，策略动作仍关闭；10-31 快照约 50 Hz、40406 周期中 34 次通信失败，详见[当时回读](../../docs/references/飞特策略模型上机核对/studio-display-final-20261031.json)。模型预检固定路径 `/opt/robot/feetech-ft5-r5/robotd` 指向同一部署文件（11-01 已恢复原版二进制）。
+Studio 地址：`http://192.168.5.33:8000/`（2026-11-27 用户告知并实测；旧地址 `192.168.1.35` 作废）。2026-10-31 23:32:36（北京时间）用户确认支撑后，robotd 已由只读切换为 `--commissioning`；当时 Studio 保持运行、`duck-servo-web` 停止释放串口，robotd 尚未启用自启（11-01 已补齐，见上）。启动卸力已由原生回读确认，策略动作仍关闭；10-31 快照约 50 Hz、40406 周期中 34 次通信失败，详见[当时回读](../../docs/references/飞特策略模型上机核对/studio-display-final-20261031.json)。模型预检固定路径 `/opt/robot/feetech-ft5-r5/robotd` 指向同一部署文件（11-01 已恢复原版二进制）。
 
 **Studio 显示适配已部署（实测）**：用户批准后应用 [studio-display](studio-display/README.md) 并于 23:45:16 仅重启 Studio；真实网页 WebSocket 的总览/舵机表均为 15/15，位置、电压、温度有效，IMU 姿态更新、方向验证状态保留。当时 robotd 由 `30-studio-commissioning.conf` 运行调试模式，扭矩关闭；该覆盖现已按上节迁移。已消除 `native.joints` 与 `last_sample.servos` 的显示格式缺口；3D 标定关节姿势、缺少的原生 IMU 诊断字段及偶发通信失败仍保留边界。见[交付 Spec](../../docs/specs/20261031-studio-commissioning-display/spec.md)。
 

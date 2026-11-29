@@ -7,10 +7,10 @@
 | ID | 里程碑 | 状态 | 完成日期 | 证据入口 |
 |---|---|---|---|---|
 | M1 | 硬件组装、主控运行、舵机标定、IMU 工作、上电无显问题 | 已完成（用户确认，已闭环） | 2026-11-05 | [PROGRESS](PROGRESS.md)、[装配与中位校准](docs/references/整机装配与中位校准/research.md) |
-| M2 | 官方模型上机并完成基本动作 | 已完成（用户确认，已闭环） | 2026-11-05 | [模型清单](training/MODELS.md)、[上机核对](docs/references/飞特策略模型上机核对/research.md) |
+| M2 | 官方模型上机并完成基本动作 | 已完成（用户确认，已闭环） | 2026-11-05 | [上机核对](docs/references/飞特策略模型上机核对/research.md) |
 | M3 | PCB 自动化设计、打板、贴片、下单与回寄上机验证 | 进行中（已下单，待回寄/上机） | — | [运行手册](docs/pcb-production-runbook.md)、[VERSIONS](hardware/custom_hat/VERSIONS.md)、[rev_b](hardware/custom_hat/rev_b/README.md)、[PROGRESS](PROGRESS.md) |
-| M4 | 自训环境搭建，至少一个自训策略跑通训练并上机 | 进行中 | — | [training](training/README.md)、[训练研究](docs/references/动作训练软件研究/research.md) |
-| M5 | 物理参数重新优化，重训官方动作并完整运行 | 未开始 | — | [物理参数表](docs/references/动作训练软件研究/physical-params.md) |
+| M4 | 自训环境搭建，至少一个自训策略跑通训练并上机 | 进行中 | — | [训练项目](https://gitee.com/yilv1982/duck-robot-training/blob/main/README.md)、[六步流程](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/训练流程.md)、[训练进度](https://gitee.com/yilv1982/duck-robot-training/blob/main/PROGRESS.md) |
+| M5 | 物理参数重新优化，重训官方动作并完整运行 | 未开始 | — | [核心训练设计](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/modules/training/spec.md)、[HD-1910 参数来源](https://gitee.com/yilv1982/duck-robot-training/blob/main/training/mjlab_duck/robot/hd1910/README.md) |
 | M6 | 语音识别、指令识别与声纹 | 未开始 | — | 硬件/方案待定 |
 | M7 | 视觉识别与自主调用指令 | 未开始 | — | 硬件/方案待定 |
 | M8 | 自学习能力与本地记忆 | 未开始 | — | 依赖 M6/M7 |
@@ -37,7 +37,7 @@
 2. 至少一个模型在真机上完成一类基本动作（站立、起坐或行走中的至少一类），动作命令与安全停止可用。
 3. 模型来源、哈希、部署参数、标定前提和失败记录可追溯，不把“加载成功”写成“动作验收通过”。
 
-**状态与证据**：用户确认 2026-11-05 完成。6 个普通足部模型已导入板侧，SHA 6/6 一致；见 [training/MODELS.md](training/MODELS.md)、[上机核对](docs/references/飞特策略模型上机核对/research.md)、[PROGRESS](PROGRESS.md) 10-31/11-01 条目。
+**状态与证据**：用户确认 2026-11-05 完成。6 个普通足部模型已导入板侧，SHA 6/6 一致；见 [上机核对](docs/references/飞特策略模型上机核对/research.md)、[PROGRESS](PROGRESS.md) 10-31/11-01 条目。
 
 **口径边界**：本里程碑的“基本动作”按用户口径指官方模型已在真机执行过基本动作；行走稳定性、全部动作完整运行归 M5。起身恢复已达到基本完成要求（用户确认 2026-11-05），其稳定性/承重与不完美项归 M5。已知行走约 17.45 秒后停止、第二次摔倒见 [停机调查](docs/references/飞特策略模型上机核对/walk-crash-investigation-20261101.md) 与 [第二次事件](docs/references/飞特策略模型上机核对/walk-fall-second-20261102.md)，这些记录保留、不随 M2 关闭。
 
@@ -74,7 +74,7 @@
 3. 该策略上机执行一类基本动作；记录 `deployment_verified` 与失败边界。
 4. 训练、导出、部署链路有可复现记录，不混用外部模型权重。
 
-**当前状态**：进行中。`training/` 已有自建环境与 23 组 checkpoints，`training/logs/rsl_rl/duck_walk/` 保留运行，`model_9999.pt` 仍在；尚无自训策略上机记录。见 [training/README.md](training/README.md)、[training/MODELS.md](training/MODELS.md)、[real2sim2real 计划](docs/real2sim2real-toolchain-plan.md)。
+**当前状态**：进行中。训练侧现行实现、运行与能力边界以独立训练项目 [duck-robot-training](https://gitee.com/yilv1982/duck-robot-training/blob/main/README.md) 的 [六步流程](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/训练流程.md)、[训练进度](https://gitee.com/yilv1982/duck-robot-training/blob/main/PROGRESS.md) 和 [核心训练设计](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/modules/training/spec.md) 为准；尚无自训策略上机记录。拆分前 `training/` 的本机产物只作历史，不再作为当前入口。
 
 **下一步**：选定一个动作（建议先站立或行走），定义仿真验收指标，完成导出/契约/上机只读与带保护动作测试。
 
@@ -87,7 +87,7 @@
 3. 新旧模型的仿真与真机回归对比、失败样例和模型哈希/契约已记录。
 4. 完善躺姿起身恢复的稳定性、承重与异常回退（M2 已基本完成，不完美项在 M5 收口）。
 
-**状态**：未开始，依赖 M4。参考 [物理参数表](docs/references/动作训练软件研究/physical-params.md)、[BAM m6 参数](training/params/hd1910_bam_m6.json)。
+**状态**：未开始，依赖 M4。参考 [核心训练设计](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/modules/training/spec.md)、[HD-1910 参数来源](https://gitee.com/yilv1982/duck-robot-training/blob/main/training/mjlab_duck/robot/hd1910/README.md)。
 
 ## M6 语音识别与声纹
 

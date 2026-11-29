@@ -4,8 +4,7 @@
 
 | 目录 | 任务 | 状态 |
 |---|---|---|
-
-训练相关 spec（20261105-原地转圈策略、20261105-自主训练平台、20261106-训练可视化工具、20261107-步幅参数优化、20261109-训练工作台配色、20261109-训练档案与复训、20261110-回放加载优化、20261110-训练环境登记）已于 2026-11-10 迁至 [duck-robot-training](https://gitee.com/yilv1982/duck-robot-training/tree/main/docs/specs)。
+| [20261124-训练项目入口](20261124-训练项目入口/spec.md) | 明确 duck-robot-training 为机器人训练项目并更新主仓入口 | 已交付；只改文档，未启动训练、未提交 |
 | [20261104-hat-jlc-stock-redesign](20261104-hat-jlc-stock-redesign/spec.md) | 自主HAT Rev A.2嘉立创全现货改版及成本评估 | 方案待补C308/C309/C328误匹配选料、待用户批准实施；原PCB/订单资料未改，未付款 |
 | [20261101-webpad-walk-recovery](20261101-webpad-walk-recovery/spec.md) | 网页独立调用联合walk模型从躺姿恢复 | 已部署并通过只读验收；用户随后尝试恢复和行走并报告停机，11-02日志排查中，尚无成功起身验收；11-02 用户要求全量提交 |
 | [20261101-webpad-policy-enable](20261101-webpad-policy-enable/spec.md) | 网页手柄接通六模型加载 | 用户批准后已接通；六模型加载、五绑定无错，保持卸力，动作未测试；11-02 用户要求全量提交 |
@@ -18,3 +17,5 @@
 | [20261031-robotd-v03-unicast](20261031-robotd-v03-unicast/spec.md) | 安装 Studio/Python 3.13/robotd，适配当前 v0.3 IMU 单播 READ | 环境安装保留；v0.3 单播补丁 11-01 已撤回，原验收作为历史记录 |
 | [20261028-custom-hat](20261028-custom-hat/spec.md) | KiCad 自设计HAT主任务；[现行入口](../../hardware/custom_hat/README.md) | A.1原生连通/一致性检查已通过；5片Y6建单未付款，11-04转入全现货A.2改版方案；旧断线/无MPN/fiducial缺口不再列为现行问题 |
 | [20261027-sync-read-cascade](20261027-sync-read-cascade/spec.md) | SYNC_READ 主机侧缺席连锁错位缺陷（缺席 ID 之后全部应答被错位吃掉；实测坐实，含单舵机 294.7ms 逐项对账与 386 拍 bad_id 5786 精确吻合） | **待确定（未立项）**：排障期保持上游对照，暂不修；候选修复方向已列 |
+
+训练相关 spec（原地转圈策略、自主训练平台、训练可视化工具、步幅参数优化、训练工作台配色、训练档案与复训、回放加载优化、训练环境登记）已于 2026-11-10 迁至 duck-robot-training；该仓 2026-11-11 精简后已移除这些正文，仅保留其 Git 历史。现行训练规范见训练仓 [六步训练流程](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/训练流程.md)，不在本表维护。

@@ -1,0 +1,40 @@
+{
+  "local_time": "2026-11-02T01:32:25.108550+08:00",
+  "scope": "Read-only connectivity check for the newly reported test; no robot actions or restart",
+  "host": "192.168.1.35",
+  "ports": {
+    "22": {
+      "result": "timed out",
+      "elapsed_s": 3.329
+    },
+    "8000": {
+      "result": "timed out",
+      "elapsed_s": 3.329
+    },
+    "8080": {
+      "result": "timed out",
+      "elapsed_s": 3.329
+    }
+  },
+  "gateway_ping": {
+    "returncode": 0,
+    "output": "\r\nPinging 192.168.1.1 with 32 bytes of data:\r\nReply from 192.168.1.1: bytes=32 time=4ms TTL=64\r\n\r\nPing statistics for 192.168.1.1:\r\n    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),\r\nApproximate round trip times in milli-seconds:\r\n    Minimum = 4ms, Maximum = 4ms, Average = 4ms\r\n"
+  },
+  "robot_ping": {
+    "returncode": 1,
+    "output": "\r\nPinging 192.168.1.35 with 32 bytes of data:\r\nRequest timed out.\r\n\r\nPing statistics for 192.168.1.35:\r\n    Packets: Sent = 1, Received = 0, Lost = 1 (100% loss),\r\n"
+  },
+  "robot_arp": {
+    "returncode": 0,
+    "output": "No ARP Entries Found.\r\n"
+  },
+  "earlier_checks": {
+    "ssh_direct": "Connection timed out (ConnectTimeout=8)",
+    "ssh_alias": "Connection timed out (ConnectTimeout=5)",
+    "studio_http": "curl timeout after 8008 ms; HTTP 000",
+    "local_wlan_ip": "192.168.1.34",
+    "gateway_ping_rtt_ms": 3,
+    "neighbor_link_address": "00-00-00-00-00-00",
+    "local_latest_telemetry_time": "2026-11-02T01:11:10+08:00"
+  }
+}

@@ -6,7 +6,7 @@ MicroDuck 小型双足机器人的个人复刻项目。当前主线为**方案 C
 - **整机**：M1 已完成（用户确认 2026-11-05）：新单 3P 口 IMU 已换装、15 颗舵机标定完成；IMU 间歇缺答/行走摔倒转可靠性跟踪。
 - **自主 HAT**：B.0 / `84362651` 已付款5片；[工厂MK701/Y701方向确认](docs/references/扩展板乙版降本/engineering-feedback/research.md)已核对，待用户回复；**研发继续暂停**，未确认发货，首板未验收，原750元目标未达成。
 - **PCB 全流程**：M3 进行中，B.0 / `84362651`、Y10／SMT2611051346 已付款，等待回寄与上机测试。
-- **训练**：M2 已完成（官方模型上机+基本动作，用户确认）；M4 自训进行中，自训策略尚未上机。
+- **训练**：M2 已完成（官方模型上机+基本动作，用户确认）；M4 自训进行中，自训策略尚未上机。训练侧现行工作、流程与记录在独立项目 [duck-robot-training](https://gitee.com/yilv1982/duck-robot-training)。
 - **里程碑**：M1/M2 已闭环；M3 PCB 全流程进行中（已下单，待回寄/上机）；M4 自训进行中；见 [MILESTONES](MILESTONES.md)。
 
 详见 [PROGRESS](PROGRESS.md)；物料与缺口见 [BOM](BOM.md)。
@@ -25,7 +25,7 @@ MicroDuck 小型双足机器人的个人复刻项目。当前主线为**方案 C
 | [software/README.md](software/README.md) | 本机软件适配、robotd/Studio 与部署索引 |
 | [tools/README.md](tools/README.md) | 嘉立创下单、烧录依赖与开发辅助 |
 | [scripts/README.md](scripts/README.md) | 跨域维护与诊断脚本 |
-| [duck-robot-training](https://gitee.com/yilv1982/duck-robot-training) | 自建 real2sim2real 训练工程与资料（2026-11-10 拆分） |
+| [duck-robot-training](https://gitee.com/yilv1982/duck-robot-training) | 本项目机器人训练项目：训练代码、物理模型/任务、回放、工作台与六步训练流程（2026-11-10 拆分） |
 | [flash/README.md](flash/README.md) | IMU 固件与烧录 |
 | [references/README.md](references/README.md) | 三个上游参考库（只读） |
 
@@ -41,7 +41,7 @@ MicroDuck 小型双足机器人的个人复刻项目。当前主线为**方案 C
 
 ### 3. 软件适配与训练
 
-servo-web 工作副本在 [software/servo-web](software/servo-web/SOURCE.md)；robotd 补丁见 [software/robotd-recovery](software/robotd-recovery/README.md) 与 [software/robotd-v03](software/robotd-v03/README.md)（通信补丁已撤回，Studio 适配保留）。训练工程见 [training](training/README.md)，阶段计划见 [real2sim2real 工具链](docs/real2sim2real-toolchain-plan.md)。
+servo-web 工作副本在 [software/servo-web](software/servo-web/SOURCE.md)；robotd 补丁见 [software/robotd-recovery](software/robotd-recovery/README.md) 与 [software/robotd-v03](software/robotd-v03/README.md)（通信补丁已撤回，Studio 适配保留）。训练工程独立在同级 [`duck-robot-training`](../duck-robot-training/README.md)（[gitee](https://gitee.com/yilv1982/duck-robot-training)）：训练代码、物理模型/参数、任务、回放、工作台、六步流程与运行记录均在该仓维护，本仓不再跟踪或维护 `training/`；原 real2sim2real 工具链计划已随训练仓精简移除，仅保留 Git 历史。
 
 ## 并行参考库（只读）
 
@@ -58,7 +58,7 @@ servo-web 工作副本在 [software/servo-web](software/servo-web/SOURCE.md)；r
 
 ## 回退线与旁支
 
-- **A 线回退**：[阶段基线](docs/route-a-baseline-20260928.md)、[A 线 BOM](docs/bom-route-a-20260928.md)、[A 训练](https://gitee.com/yilv1982/duck-robot-training/blob/main/docs/a-training.md)、[A 验收数据](docs/a-training-validation.json)、[B 训练](docs/b-training.md)。仅回退时使用。
+- **A 线回退**：[阶段基线](docs/route-a-baseline-20260928.md)、[A 线 BOM](docs/bom-route-a-20260928.md)。A/B 训练说明与验收数据已随训练仓 2026-11-11 精简移除，仅存其 Git 历史，不再作为现行入口。
 - **旁支研究**：[消费电子玩具市场研究](docs/references/消费电子玩具市场研究/research.md)；资料保留，不列入硬件主线。
 - **历史事件**：[2026-10-31～11-02 事件摘录](docs/archive/readme-events-2026-11.md)；完整记录见 PROGRESS 与各专题。
 

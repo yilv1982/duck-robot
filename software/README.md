@@ -10,6 +10,7 @@
 | [robotd/](robotd/README.md) | robotd 补丁与版本入口索引 |
 | [studio/](https://gitee.com/yilv1982/duck-robot-training/tree/main/software/studio) | Studio 显示模型与适配索引（已随训练拆分迁入训练仓） |
 | [deploy/](deploy/README.md) | 板侧部署约定与服务入口 |
+| [blender-bridge/](blender-bridge/README.md) | 本机 Blender 5.3 控制通道（GUI/headless 的 JSON-lines 桥接），仅本机自动化使用 |
 | [policies/](policies/README.md) | 外部策略来源、契约与清单入口 |
 
 ## 边界
