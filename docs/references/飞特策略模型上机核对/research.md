@@ -1,5 +1,38 @@
 # 飞特已训练模型盘点与上机核对
 
+## 2026-12-01 三件套需求：现状盘点（需求确认阶段）
+
+- 用户提出三件事：①用本地收录的动作重新编写运控调度逻辑；②Studio 改造，控制器按钮与动作自定义映射；③仿真环境支持跑模拟运控。本轮仅需求确认前盘点，未动代码，未进方案。
+- [训练仓文档核对] 已收录可用的动作策略（checkpoint，均仅仿真验证）：独立倒地起身 `3f457e/model_100`（四向 192/192）；起身踏步收脚 `123ecb/model_700`（用户验收）与 `716b7d/model_0`；前进转向 `46f6b1/model_100`（808g 适配收录）；倒车转向 `ff371f/model_600`；前进倒车联合 `fa4bfa/model_250`；变速踏步 `05763c/model_849`（0.2–1.2 m/s）；前进阶梯 `75ace9/model_398`；两轮坐站 `02578f/model_7199` 及在研 `20672d`；低头踏步 `07ce14/model_0`。另有 11 项策略的 Studio 机械行程/808 g/BAM 执行器适配权重。
+- [交叉核对·关键约束] **观测维度不一致是第一道坎**：robotd 固定构造 61 维观测（native_preflight 硬检查 61/14/obs），而本地各任务策略观测维度不等（固定速度系 65/66 维、StandUp-Fall 75 维、坐站等另计）。"用本地动作重写调度"不是换模型文件，而是要为每个动作做与训练时逐维一致的观测构造适配层；逐任务维度与语义须在立项时逐项核对。
+- 三件事的依赖：动作集定义（①）是映射 UI（②）的对象；仿真运控（③）是①②的开发验证床。仓边界：robotd/Studio 改动走主仓补丁体系（参照 robotd-recovery 模式），仿真与策略归训练仓。
+- 待用户确认：①实现层（robotd 内改 / 独立调度程序 / 先仿真原型）；②第一版动作范围；③仿真路径（robotd 进仿真 / 调度逻辑仿真验证 / 假总线代理）；④实施顺序。确认后按规则 8 立 spec。
+
+## 2026-12-01 本地训练 Walk 策略替换路径核对
+
+- 范围：用户询问如何用 duck-robot-training 新训练的 Walk 策略替换板上 `1cbf8730…795f`。本轮纯文档/源码核对，未动板、未导出、未改配置。
+- [实测·2026-10-31 流程] 板上模型机制：运行引用路径在 `/home/radxa/studio-dev/state/models/<studio_id>/policy.onnx`，由 `/etc/robot/feetech-ft5/robotd.toml` 的 `policy.walk` 字段指定；模型包含 `policy.onnx + manifest.json + deployment-runtime.json + deployment-execution.json`（walk 槽多 execution）。Studio 导入时 native_preflight 校验 **observations=61、actions=14、输入名 obs**。安装走"上传 → Studio 导入 → 改配置（先备份）→ 重启 robotd"，见[模型上板](board-model-transfer-20261031.json)、[Studio 导入](board-reference-model-import-20261031.json)、[配置安装](board-reference-config-install-20261031.json)。
+- [源码核验] **恢复入口对模型 SHA 硬校验**：补丁 `control.rs recovery_available()` 要求 walk 模型 SHA 精确等于 `1cbf8730…` 且 uniform 执行参数 scale 1.0 / 头低通 0.5 / 腿低通 0.7，不匹配则网页"躺姿起身"入口拒绝（"已装walk模型或uniform执行参数不匹配"）。普通行走不受此限制。换新模型后躺姿起身入口自动失效——当前本地训练任务（行走/踏步/坐站等）无倒地恢复课程，本就不具备该入口所需能力，校验挡住属设计行为；将来训练出含恢复课程的模型时须改 `control.rs` SHA/参数并按 robotd-recovery 流程重新构建部署（属代码修改，走 spec 流程）。
+- [源码核验] 执行参数优先级：`control.rs` 只对 `Net::Walk` 应用模型包 `deployment-execution.json` 的 uniform 参数；新模型的 action_scale/低通必须与训练时一致并写入该文件，否则输出语义错误。
+- [实测·工作副本核对] 格式转换缺口：duck-robot-training 交付物为 `.pt` checkpoint（61 维观测/14 维动作），仓内无 ONNX 导出工具；参考训练系统工作副本 `replica-duck-training/scripts/export.py`（RSL-RL/mjlab 体系）可导出 ONNX，但只产 `policy.onnx` 单文件，manifest/deployment-* 需按板上模型包结构另做。
+- [推断] 两训练体系同源于 microduck-replica，观测/动作维度已对齐；但 61 维观测逐维语义、顺序与 `duck-control` 构造是否一致未逐项核对，上板前必须比对，接口维度匹配不等于语义一致。
+- 风险与授权边界：训练产物仅仿真验证（训练仓记录其 walk 策略在 1.2 速度档仿真中仍有摔倒），上实物属实物部署，须用户明确授权并按既有台架流程（卸力状态替换、备份、重启后只读验收、保留旧模型目录可回退）执行。
+- 下一步（若用户决定推进）：①在训练仓按六步流程⑥完成策略交付并选定 checkpoint；②用 export.py 导出 ONNX 并核对 61/14/obs 预检；③补齐模型包 sidecar；④走板上导入+配置+重启流程；⑤只读验收后另行授权动作测试。
+
+## 2026-12-01 起身后卸力逻辑核对
+
+- 范围：已归档部署版本 `control.47+duck-recovery.1` 的网页“躺姿起身”，与普通行走中的模型自恢复区分。
+- [源码核验] 来源：[固件补丁](../../../software/robotd-recovery/patches/firmware.patch)的 `Session::check`、`abort_walk_recovery!`；[Studio 补丁](../../../software/robotd-recovery/patches/studio.patch)的 `RecoveryCard`；[部署清单](../../../software/robotd-recovery/deployment-status.json)与[控制边界](../../../software/robotd-recovery/README.md)。
+- [源码核验] 从首次策略输出开始，尚未进入 `recovered_hold` 时最多尝试 8 秒，超时调用 `safety.set_torque(false)`。肉眼站起不等于判定成功：HOME 关节误差≤5°（不含嘴）、倾角≤10°及新鲜有效反馈须连续符合 1 秒。
+- [源码核验] 进入保持后不再检查 8 秒超时，继续零速度 Walk 策略，没有成功后固定延时卸力。保持期间姿态判据失效持续 1 秒、反馈无效、推理/写入失败及取消请求仍可触发卸力；1 秒并非所有异常的等待期。
+- [源码核验] 恢复及保持都依赖 500 ms 网页租约；窗口失焦、页面不可见、离开组件会取消，断连或心跳过期也会退出。Esc、空格、停止请求可触发恢复卸力。回读失败会报告“卸力未确认”，发出命令不等于硬件已失能。
+- [源码核验] “开始走”交接成功后退出恢复会话；普通行走中摔倒后的模型自恢复不自动套用这项 8 秒限制。[历史第二次事件](walk-fall-second-20261102.md)中策略关闭但扭矩仍开，停止策略不等于卸力。
+- [推断] 看似站起后软掉，可能是未满足判据而超时、保持失稳、网页取消/心跳丢失或反馈异常；没有本次日志，不能指定原因，也未排除供电或舵机自身保护。
+- [源码核验] 网页取消的精确构成（2026-12-01 补充，据上游 pad.js 快照 [webpad-models-snapshot-20261101.json](webpad-models-snapshot-20261101.json)）：心跳 tick 要求 `ACT.active` 且页面可见；`ACT.active = 路由为 / 或 /pad ∧ 页面可见 ∧ 手柄区在视口内`（IntersectionObserver 驱动）。因此**把页面滚到看不见手柄区**同样触发取消并卸力，与失焦、切标签页、息屏同类；恢复期间不要滚动页面或切走窗口。
+- [源码核验] 点"开始走"交接成功后，卸力边界换成普通运控（2026-12-01 补充）：反馈连续失败>3 周期只暂停推理并保持最后姿势，不卸力；HOME 保持（hold）下连续读失败≥25 次（`HOLD_READ_FAILURES`）才取消保持并卸力（[v0.3 原生源码摘录](studio-stand-limp-native-source-20261101.json)，现行版本沿用该机制族）；低电压 EMA≤6.6 V 触发的是默认系统关机而非卸力——robotd 停止后扭矩可能仍开着（Studio 日志原文"停掉 robotd 不会卸力，舵机可能还顶着"）。
+- 限制与失败：本轮未动作、未改运行配置。SSH 别名 `radxa` 解析到 `172.16.108.54`，连接超时；记录地址 `192.168.5.33` 也超时，无法确认当前板侧版本及状态。本地可再生 `.work/firmware/robotd/src/main.rs` 不存在，使用受跟踪补丁核验。落盘工具路径错误未写入文件，随后通过实际文件路径完成记录。
+- 下一步：读取实际事件的 `walk_recovery.phase/reason/elapsed_ms/torque_state_confirmed` 与日志区分原因；本轮未做实物复现。
+
 > **2026-11-05 M2 闭环（用户确认）**：官方模型已上机并完成基本动作，M2 按用户口径闭环。`deployment_verified=false` 是单模型自动标志，不替代本次用户验收；行走稳定性、全部动作完整运行、起身恢复的稳定性/承重完善与 IMU 间歇缺答转入 M5/可靠性跟踪。以下故障记录保留。
 
 ## 2026-11-02 01:08：第二次移动摔倒和起身失败

@@ -22,6 +22,11 @@
 
 | 文件 | 拍摄对象 | 收到日期 | 一句话说明 | 关联待办 |
 |---|---|---|---|---|
+| [手游摇杆参考图](joystick-reference-20261201.png) | 用户提供的外部参考图（非本机） | 2026-12-01 | 圆形底座+圆点的手游摇杆样式；用户澄清要的是交互不是红色；归档后据此做 three.js 摇杆 | [运控调度重构 spec](../specs/20261201-运控调度重构/spec.md) |
+| [Viser 操作台场景 bug](motion-viser-scene-bug-20261201.png) | 用户截图：Viser 版操作台 | 2026-12-01 | 网格竖直、机器人部件散落漂浮——手搓 mesh 场景三处错（局部偏移被覆盖等）；后整体换为 mjlab 官方 ViserMujocoScene | [运控调度重构 spec](../specs/20261201-运控调度重构/spec.md) |
+| [Chrome 操作台无响应](console-no-joystick-20261201.png) | 用户截图：three.js 操作台（Chrome） | 2026-12-01 | 机器人在右下角、状态 stand、上限已设但推摇杆不动——多窗口抢控制 + 机器人启动在 4 m 外；修单操作者与原点复位 | [运控调度重构 spec](../specs/20261201-运控调度重构/spec.md) |
+| [Chrome 操作台镜头未居中](console-chrome-stand-20261201.png) | 用户截图：three.js 操作台（Chrome，高分屏） | 2026-12-01 | 机器人在画面右下角、镜头跟随中——画布 CSS 尺寸未跟视口，dpr=2 时右下 3/4 被裁；修 #view width/height 100% | [运控调度重构 spec](../specs/20261201-运控调度重构/spec.md) |
+| [上限已设仍不动](console-limits-set-no-move-20261201.png) | 用户截图：three.js 操作台上限面板 | 2026-12-01 | 最大速度 0.3、转向 0.0——转向上限独立为 0 时纯转向输入无效；属设计，提示需两个上限都设 | [运控调度重构 spec](../specs/20261201-运控调度重构/spec.md) |
 | [U301四窗源图](../references/归档扩展板钢网分窗审查/buck-paste-front.png) | KiCad原生F.Paste/Fab派生，非实物 | 2026-11-02（生成） | b610f1dc，已打开；U301四窗69.63%。源图可见C307原Paste，实际制造导出排除，勿直接拿此源图当钢网交付 | [本轮报告](../references/归档扩展板钢网分窗审查/research.md) |
 | [本轮原厂/拼板/装配图清单](../references/归档扩展板钢网分窗审查/image-manifest.json) | Diodes/ADI/TI原件页与KiCad派生 | 2026-11-02（生成） | 原厂页包括SO8EP铜、ADI分窗参考及TI100%反例；项目选择不冒充Diodes工艺。面板/单元图镜像状态及打开检查在清单 | [当前交付](../../hardware/custom_hat/release-review/README.md) |
 | [TI修正后的B面钢网](../references/归档扩展板钢网与裸露焊盘/stencil-final-back.png) / [r13双联](../references/归档扩展板钢网与裸露焊盘/final/panel-r13-paste.png) | KiCad原生Paste/Fab派生，非实物 | 2026-11-02（生成） | 已打开，B面镜像；U701四窗/U702十六窗、可选中脚无Paste，J301 B面保持。主源最终4440b22f仅再修库说明，图形相同；双联同源 | [当前钢网报告](../references/归档扩展板钢网与裸露焊盘/research.md) |
