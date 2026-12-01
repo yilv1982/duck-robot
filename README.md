@@ -26,6 +26,7 @@ MicroDuck 小型双足机器人的个人复刻项目。当前主线为**方案 C
 | [tools/README.md](tools/README.md) | 嘉立创下单、烧录依赖与开发辅助 |
 | [scripts/README.md](scripts/README.md) | 跨域维护与诊断脚本 |
 | [duck-robot-training](https://gitee.com/yilv1982/duck-robot-training) | 本项目机器人训练项目：训练代码、物理模型/任务、回放、工作台与六步训练流程（2026-11-10 拆分） |
+| [replica-duck-training/](replica-duck-training/README.md) | 参考训练系统的工作副本（PPO/BAM/奖励/观测）；不是主训练仓，不驱动实物 |
 | [flash/README.md](flash/README.md) | IMU 固件与烧录 |
 | [references/README.md](references/README.md) | 三个上游参考库（只读） |
 
@@ -41,7 +42,7 @@ MicroDuck 小型双足机器人的个人复刻项目。当前主线为**方案 C
 
 ### 3. 软件适配与训练
 
-servo-web 工作副本在 [software/servo-web](software/servo-web/SOURCE.md)；robotd 补丁见 [software/robotd-recovery](software/robotd-recovery/README.md) 与 [software/robotd-v03](software/robotd-v03/README.md)（通信补丁已撤回，Studio 适配保留）。训练工程独立在同级 [`duck-robot-training`](../duck-robot-training/README.md)（[gitee](https://gitee.com/yilv1982/duck-robot-training)）：训练代码、物理模型/参数、任务、回放、工作台、六步流程与运行记录均在该仓维护，本仓不再跟踪或维护 `training/`；原 real2sim2real 工具链计划已随训练仓精简移除，仅保留 Git 历史。
+servo-web 工作副本在 [software/servo-web](software/servo-web/SOURCE.md)；robotd 补丁见 [software/robotd-recovery](software/robotd-recovery/README.md) 与 [software/robotd-v03](software/robotd-v03/README.md)（通信补丁已撤回，Studio 适配保留）。训练工程独立在同级 [`duck-robot-training`](../duck-robot-training/README.md)（[gitee](https://gitee.com/yilv1982/duck-robot-training)）：训练代码、物理模型/参数、任务、回放、工作台、六步流程与运行记录均在该仓维护，本仓不再跟踪或维护 `training/`；原 real2sim2real 工具链计划已随训练仓精简移除，仅保留 Git 历史。参考训练系统工作副本见 [replica-duck-training](replica-duck-training/README.md)，仅用于对照研究。
 
 ## 并行参考库（只读）
 

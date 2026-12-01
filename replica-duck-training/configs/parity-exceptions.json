@@ -1,0 +1,41 @@
+{
+  "reference": "references/microduck-replica/software/training",
+  "snapshot": {
+    "date": "2026-11-18",
+    "reference_git_head": "21e4aca0f426e2dd09e03e4abbd27ce441c63ba4",
+    "upstream_import": "fanhao375/microduck_rl@d9e1926c5220a0eb79fa5aab9df7b336f8e9a226",
+    "pollen_baseline": "pollen-robotics/microduck_rl@d424a0c899f6b33cbd3daeb279913134349c0b63"
+  },
+  "policy": "Only paths listed here may differ from the reference tree. Everything else must be byte-identical. Add an entry with a reason when a deliberate change is made.",
+  "exceptions": {
+    "pyproject.toml": "distribution renamed to replica-duck-training; description updated. Dependencies, entry points and package name mjlab_microduck are unchanged.",
+    ".gitignore": "exclude the local environment registry and generated dependency lock.",
+    "uv.lock": "root package name follows pyproject.toml; all resolved versions/hashes unchanged.",
+    "README.md": "replica-specific entry point, fidelity summary and run instructions.",
+    "AGENTS.md": "replica-specific working rules; reference instructions preserved at docs/reference/AGENTS.reference.md.",
+    "CLAUDE.md": "moved to docs/reference/CLAUDE.reference.md; no content change.",
+    "SOURCE.md": "provenance and delta record for this working copy.",
+    "NOTICE.md": "replica-level notice; points to the reference NOTICE for full attribution.",
+    "UPSTREAM.md": "one relative NOTICE link retargeted to the replica NOTICE; provenance text unchanged.",
+    "docs/parity.md": "component-by-component fidelity table.",
+    "docs/reference/AGENTS.reference.md": "original reference AGENTS.md, moved without content changes.",
+    "docs/reference/CLAUDE.reference.md": "original reference CLAUDE.md, moved without content changes.",
+    "docs/hd1910-baseline.md": "path note added for the replica location; original reference record retained.",
+    "src/mjlab_microduck/tasks/microduck_forward_env_cfg.py": "new flat forward-only walking task; BAM actuator, reference reward/termination/obs inherited.",
+    "src/mjlab_microduck/tasks/__init__.py": "registers Mjlab-Forward-Flat-MicroDuck-HD1910; reference task IDs unchanged.",
+    "tests/test_replica_contract.py": "new BAM fidelity contract tests for PPO/rewards/terminations/obs/tasks.",
+    "tests/test_forward_cfg.py": "new forward task contract tests.",
+    "scripts/spark_train.py": "new Spark wrapper that registers tasks without installing the package.",
+    "scripts/spark_play.py": "new Spark play/viser wrapper that registers tasks without installing the package.",
+    "scripts/spark/run_replica_rank.sh": "new single-rank Spark container launcher.",
+    "scripts/spark/launch_forward.sh": "new dual-Spark forward training launcher.",
+    "scripts/eval_forward.py": "new fixed-command forward evaluation script (DR/push disabled).",
+    "src/mjlab_microduck/tasks/microduck_turn_env_cfg.py": "new in-place turn task with yaw/linear curriculum and per-env origin-radius reward.",
+    "scripts/plot_gaussian_reward.py": "new documentation plot for the Gaussian tracking reward.",
+    "docs/figures/gaussian-reward-slope.png": "new explanatory figure referenced by forward-training.md.",
+    "scripts/audit_parity.py": "new source-level parity audit against the reference tree.",
+    "docs/training-environment.md": "new dual-DGX-Spark hardware/environment locating record.",
+    "docs/forward-training.md": "new forward-only task configuration and acceptance record.",
+    "configs/parity-exceptions.json": "this exception manifest."
+  }
+}

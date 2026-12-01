@@ -30,6 +30,7 @@
 | [`hardware/custom_hat/`](hardware/custom_hat/README.md) | 自主HAT工作目录；现行主工程原生连通/一致性检查通过，仍有电气设计、制造条件与首板验收待完成；旧生产文件停用，最新源版本、问题矩阵和副本检查流程见目录入口。 |
 | [`flash/`](flash/README.md) | 本项目 IMU 固件、烧录脚本、HEX 校验及验收工具。 |
 | [`duck-robot-training`](https://gitee.com/yilv1982/duck-robot-training)（本机同级目录 `../duck-robot-training`） | **本项目机器人训练项目（2026-11-10 拆分，2026-11-24 明确）**：独立仓库，维护训练代码、物理参数、任务、回放、工作台、六步训练流程/环境登记、训练记录及产物；规则以该仓 `AGENTS.md` 为准。本仓不再跟踪或维护 `training/`；若本机仍有未跟踪的 `training/`（2026-11-24 测得约 11.9 GB），仅为旧运行产物/缓存，不得作为现行训练源码或流程入口，提交时不得纳入暂存。训练只做仿真学习，不驱动实物。 |
+| [`replica-duck-training/`](replica-duck-training/README.md) | 参考训练系统（`references/microduck-replica/software/training`）的工作副本：保留 PPO、BAM、奖励、终止、61D/76D 观测和任务 ID，新增 BAM-only 前进任务与 viser 实时 checkpoint 播放器；有来源与逐文件差异审计。**不是主训练仓，不驱动实物**。 |
 | [`scripts/`](scripts/README.md) | 本项目辅助脚本：图片标注、诊断、历史训练脚本等；复用前核对路径和环境。 |
 | [`software/`](software/README.md) | 本机运行软件适配、补丁与部署索引；补丁目录不等于完整源码。 |
 | [`tools/`](tools/README.md) | 采购、烧录依赖与开发辅助；运行软件已迁 `software/`。 |

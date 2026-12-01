@@ -22,7 +22,7 @@
 - 流程与计划：[硬件模块研发流程](hardware-module-development-workflow.md)、[PCB 全流程运行手册](pcb-production-runbook.md)、[Spec 流程](spec-process.md)
 - 供电：[v2 架构](power-architecture-v2.md)（讨论基线）、[v1](power-architecture-v1.md)（历史）、[过流保护](overcurrent-protection.md)
 - 测试单：[HAT V1.2](hat-v1.2-test.md)（历史版）、[IMU 台架](imu-gd32-bench-test.md)（历史版）、[降压模块](buck-module-test.md)
-- 训练：训练代码、物理模型/任务、回放、工作台、六步流程与记录在独立项目 [duck-robot-training](https://gitee.com/yilv1982/duck-robot-training)；本仓 `training/`、A/B 训练说明与验收数据不再作为现行入口。
+- 训练：训练代码、物理模型/任务、回放、工作台、六步流程与记录在独立项目 [duck-robot-training](https://gitee.com/yilv1982/duck-robot-training)；本仓 `training/`、A/B 训练说明与验收数据不再作为现行入口。参考训练系统工作副本见 [replica-duck-training](../replica-duck-training/README.md)。
 - 工具/映射：[台架工具](bench-tools.md)、[舵机 ID 映射](servo-id-mapping.md)
 - 回退：[A 线基线](route-a-baseline-20260928.md)、[A 线 BOM](bom-route-a-20260928.md)
 
